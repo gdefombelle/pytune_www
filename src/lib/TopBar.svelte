@@ -7,7 +7,7 @@
   import { appHref } from '$lib/navigation/origins';
   import { publicPageTitle } from '$lib/navigation/publicRoutes';
 
-  const studioHref = appHref('/studio');
+  const studioHref = appHref('/');
   const accountHref = appHref('/user');
 
   let showLangMenu = false;

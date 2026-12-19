@@ -3,7 +3,7 @@ import { lang } from '$lib/i18n/langStore';
 
 /**
  * Small unauthenticated client used by the public contact forms.
- * Authentication belongs to pytune.com and must not be bundled into www.
+ * Authentication belongs to studio.pytune.com and must not be bundled into www.
  */
 export async function apiRequest(
   url: string,
