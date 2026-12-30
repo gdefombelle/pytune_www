@@ -13,7 +13,12 @@
     "PRO+": "Nom de formule Pro+",
     "PYTUNE · FAITH & HARMONY": "Marque et nom de formule Faith & Harmony",
     "Faith & Harmony": "Nom de formule Faith & Harmony",
-    "PYTUNE ™ ·": "Marque PyTune"
+    "PYTUNE ™ ·": "Marque PyTune",
+    "Gabriel de Fombelle": "Nom de personne",
+    "Dr Gregory Jevardat de Fombelle": "Nom de personne",
+    "Marie de Fombelle": "Nom de personne",
+    "Charlotte de Fombelle": "Nom de personne",
+    "Nicolas de Fombelle": "Nom de personne"
   },
   "same": {
     "plans.indy.solo.name": "Nom de formule",

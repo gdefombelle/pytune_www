@@ -1327,5 +1327,38 @@
     "tagline": "Supporting music in your community — respectfully, freely, and sustainably.",
     "directors": "Shared access for music directors & volunteers",
     "privacy": "No ads · respectful data policy · optional faith branding"
+  },
+  "about": {
+    "label": "PYTUNE ™ · FAMILY DRIVEN",
+    "title": "A Family Vision",
+    "intro": "PyTune is an independent initiative driven by deep technical expertise, scientific rigor, and a long-standing passion for the piano — designed to build a lasting platform for acoustic intelligence.",
+    "team": "The Team",
+    "founder": "Founder",
+    "bio": "Gabriel is the creator and sole builder of PyTune, leading the vision, architecture, and execution across the entire platform — from AI and acoustic science to software engineering and product design. His work builds on decades of hands-on experience in artificial intelligence, signal analysis, and complex systems. Deeply passionate about music, he plays several instruments including guitar, Hammond organ, and bass, has composed music, and has a strong grounding in theory and harmony, with a particular affinity for jazz.",
+    "gregory": {
+      "role": "Scientific Advisor",
+      "bio": "Gregory holds a PhD in computer science and brings strong experience in scientific software, large-scale data processing, and research-grade engineering. His background is especially valuable for PyTune’s scientific direction, helping strengthen the analytical framework, software rigor, and research perspective behind the platform."
+    },
+    "marie": {
+      "role": "Communication, Strategic Positioning & Media",
+      "bio": "Marie is co-founder of <a href='https://www.opnlab.ca/' target='_blank' rel='noopener noreferrer' class='text-[#a3ffb8] hover:text-white underline underline-offset-4'>OpnLab</a> and contributes to PyTune’s communication, positioning, and media strategy. Her perspective helps shape how the platform is presented with clarity, consistency, and impact across audiences."
+    },
+    "charlotte": {
+      "role": "Data, Analytics & Product Insight",
+      "bio": "Charlotte contributes perspective on data, analytics, and product insight, helping inform how PyTune can evolve with clarity, measurable signals, and real-world usage in mind."
+    },
+    "nicolas": {
+      "role": "Systems & Network Engineering",
+      "bio": "Supports infrastructure and system administration on selected aspects of the platform, while also bringing strong experience in user support and customer service."
+    },
+    "direction": "PyTune is not a short-term project — it is a long-term, deeply engineered platform at the intersection of AI, acoustic science, and real-world instrumentation. Built with rigor, precision, and persistence, it aims to define a new standard for how acoustic instruments are understood, analyzed, and serviced.",
+    "long": "A long-term vision — built to last.",
+    "goals": "Vision & Direction",
+    "identifyBody": "Build the most advanced AI-assisted system to identify, understand, and document acoustic pianos from minimal input — images, sound, or partial data.",
+    "diagnose": "Diagnose",
+    "diagnoseBody": "Develop a scientific and accessible diagnostic layer capable of analyzing tuning, inharmonicity, and acoustic behavior — bridging professional expertise and AI.",
+    "tune": "Tune",
+    "tuneBody": "Deliver a new generation of intelligent tuning assistance, combining real-time signal processing, adaptive models, and guided workflows for both professionals and individuals.",
+    "summary": "PyTune is designed as a unified system where identification, diagnosis, and tuning continuously reinforce each other — creating a data-driven understanding of acoustic instruments at scale."
   }
 }

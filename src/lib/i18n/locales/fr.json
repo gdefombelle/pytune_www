@@ -1327,5 +1327,38 @@
     "tagline": "Un soutien gratuit et durable à la musique, dans le respect de votre communauté.",
     "directors": "Accès partagé pour les responsables musicaux et les bénévoles",
     "privacy": "Sans publicité · Respect de vos données · Personnalisation aux couleurs de votre communauté en option"
+  },
+  "about": {
+    "label": "PYTUNE ™ · UN PROJET FAMILIAL",
+    "title": "Une vision familiale",
+    "intro": "PyTune est un projet indépendant. Il réunit expérience technique, rigueur scientifique et passion de longue date pour le piano, avec l’ambition de faire progresser durablement l’analyse acoustique.",
+    "team": "L’équipe",
+    "founder": "Fondateur",
+    "bio": "Gabriel a créé PyTune et en assure seul le développement, de la conception du produit à la programmation, en passant par l’intelligence artificielle et l’acoustique. Il s’appuie sur plusieurs décennies de pratique de l’IA, de l’analyse du signal et des systèmes complexes. Passionné de musique, il joue notamment de la guitare, de l’orgue Hammond et de la basse. Il a aussi composé et possède de solides connaissances en théorie musicale et en harmonie, avec un goût particulier pour le jazz.",
+    "gregory": {
+      "role": "Conseiller scientifique",
+      "bio": "Docteur en informatique, Gregory a une longue expérience des logiciels scientifiques, du traitement de données à grande échelle et des outils de recherche. Il conseille PyTune sur ses orientations scientifiques, ses méthodes d’analyse et la rigueur de ses logiciels."
+    },
+    "marie": {
+      "role": "Communication, positionnement et médias",
+      "bio": "Marie a cofondé <a href='https://www.opnlab.ca/' target='_blank' rel='noopener noreferrer' class='text-[#a3ffb8] hover:text-white underline underline-offset-4'>OpnLab</a>. Elle contribue à la communication, au positionnement et aux relations de PyTune avec les médias. Elle veille à présenter le projet de façon claire et cohérente à ses différents publics."
+    },
+    "charlotte": {
+      "role": "Données, analyse et usages",
+      "bio": "Charlotte analyse les données et les usages de PyTune. Elle aide à orienter l’évolution du produit à partir d’indicateurs mesurables et de l’expérience des utilisateurs."
+    },
+    "nicolas": {
+      "role": "Systèmes et réseaux",
+      "bio": "Nicolas intervient sur l’infrastructure et l’administration des systèmes. Il apporte également son expérience de l’assistance aux utilisateurs et du service client."
+    },
+    "direction": "PyTune est un projet de longue haleine qui associe l’IA, l’acoustique et les mesures sur les instruments. Notre ambition est de faire évoluer, avec rigueur et persévérance, la façon de comprendre, d’analyser et d’entretenir les instruments acoustiques.",
+    "long": "Une vision à long terme.",
+    "goals": "Nos objectifs",
+    "identifyBody": "Développer une IA capable d’identifier, de décrire et de documenter les pianos acoustiques à partir de quelques images, sons ou renseignements partiels.",
+    "diagnose": "Diagnostiquer",
+    "diagnoseBody": "Rendre le diagnostic acoustique accessible en associant l’expertise des professionnels à l’IA pour analyser l’accord, l’inharmonicité et le comportement de chaque piano.",
+    "tune": "Accorder",
+    "tuneBody": "Proposer aux professionnels et aux particuliers une aide à l’accordage qui combine l’analyse du son en temps réel, des modèles adaptatifs et un accompagnement pas à pas.",
+    "summary": "En rapprochant les données de l’identification, du diagnostic et de l’accordage, PyTune vise à mieux comprendre le comportement des instruments acoustiques à grande échelle."
   }
 }

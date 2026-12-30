@@ -1,3 +1,7 @@
+<script lang="ts">
+  import { t } from '$lib/i18n/langStore';
+</script>
+
 <div
   class="min-h-screen w-full bg-cover bg-center bg-no-repeat text-[#F1E8C7]"
   style="background-image: url('/assets/fond-5.webp');"
@@ -8,15 +12,15 @@
     <section class="max-w-[1400px] mx-auto px-6 pt-20 pb-16 text-center">
 
       <div class="text-[11px] tracking-[0.35em] uppercase text-[#F4E8C2]/60 mb-4">
-        PYTUNE ™ · FAMILY DRIVEN
+        {$t('about.label')}
       </div>
 
       <h1 class="text-4xl md:text-6xl font-light text-[#F4E8C2] mb-6">
-        A Family Vision
+        {$t('about.title')}
       </h1>
 
       <p class="text-lg md:text-xl text-[#F4E8C2]/80 max-w-[800px] mx-auto leading-relaxed">
-        PyTune is an independent initiative driven by deep technical expertise, scientific rigor, and a long-standing passion for the piano — designed to build a lasting platform for acoustic intelligence.
+        {$t('about.intro')}
       </p>
 
       <div class="h-px w-24 bg-[#a3ffb8]/50 mx-auto mt-8"></div>
@@ -27,7 +31,7 @@
     <section class="max-w-[1200px] mx-auto px-6 pb-24">
 
       <h2 class="text-3xl md:text-4xl font-light text-center mb-16 text-[#F4E8C2]">
-        The Team
+        {$t('about.team')}
       </h2>
 
       <!-- Gabriel -->
@@ -59,11 +63,11 @@
             </h3>
 
             <p class="text-[#a3ffb8] text-sm mb-3 tracking-wide">
-              Founder
+              {$t('about.founder')}
             </p>
 
             <p class="text-[#F4E8C2]/75 leading-relaxed max-w-[560px] text-[16px]">
-              Gabriel is the creator and sole builder of PyTune, leading the vision, architecture, and execution across the entire platform — from AI and acoustic science to software engineering and product design. His work builds on decades of hands-on experience in artificial intelligence, signal analysis, and complex systems. Deeply passionate about music, he plays several instruments including guitar, Hammond organ, and bass, has composed music, and has a strong grounding in theory and harmony, with a particular affinity for jazz.
+              {$t('about.bio')}
             </p>
           </div>
 
@@ -76,26 +80,26 @@
         {#each [
           {
             name: "Dr Gregory Jevardat de Fombelle",
-            role: "Scientific Advisor",
-            text: "Gregory holds a PhD in computer science and brings strong experience in scientific software, large-scale data processing, and research-grade engineering. His background is especially valuable for PyTune’s scientific direction, helping strengthen the analytical framework, software rigor, and research perspective behind the platform.",
+            role: $t('about.gregory.role'),
+            text: $t('about.gregory.bio'),
             image: "/assets/team/gregory.webp"
           },
           {
             name: "Marie de Fombelle",
-            role: "Communication, Strategic Positioning & Media",
-            text: "Marie is co-founder of <a href='https://www.opnlab.ca/' target='_blank' rel='noopener noreferrer' class='text-[#a3ffb8] hover:text-white underline underline-offset-4'>OpnLab</a> and contributes to PyTune’s communication, positioning, and media strategy. Her perspective helps shape how the platform is presented with clarity, consistency, and impact across audiences.",
+            role: $t('about.marie.role'),
+            text: $t('about.marie.bio'),
             image: "/assets/team/marie.webp"
           },
           {
             name: "Charlotte de Fombelle",
-            role: "Data, Analytics & Product Insight",
-            text: "Charlotte contributes perspective on data, analytics, and product insight, helping inform how PyTune can evolve with clarity, measurable signals, and real-world usage in mind.",
+            role: $t('about.charlotte.role'),
+            text: $t('about.charlotte.bio'),
             image: "/assets/team/charlotte.webp"
           },
           {
             name: "Nicolas de Fombelle",
-            role: "Systems & Network Engineering",
-            text: "Supports infrastructure and system administration on selected aspects of the platform, while also bringing strong experience in user support and customer service.",
+            role: $t('about.nicolas.role'),
+            text: $t('about.nicolas.bio'),
             image: "/assets/team/nicolas.webp"
           }
         ] as person}
@@ -158,11 +162,11 @@
                   shadow-[0_0_40px_rgba(0,0,0,0.8)]">
 
         <p class="text-lg md:text-xl text-[#F4E8C2]/85 leading-relaxed">
-          PyTune is not a short-term project — it is a long-term, deeply engineered platform at the intersection of AI, acoustic science, and real-world instrumentation. Built with rigor, precision, and persistence, it aims to define a new standard for how acoustic instruments are understood, analyzed, and serviced.
+          {$t('about.direction')}
         </p>
 
         <p class="mt-6 text-[#a3ffb8] font-medium">
-          A long-term vision — built to last.
+          {$t('about.long')}
         </p>
 
       </div>
@@ -173,36 +177,36 @@
     <section class="max-w-[1000px] mx-auto px-6 pb-28 text-center">
 
       <h2 class="text-3xl md:text-4xl font-light text-[#F4E8C2] mb-10">
-        Vision & Direction
+        {$t('about.goals')}
       </h2>
 
       <div class="grid md:grid-cols-3 gap-6 text-left">
 
         <div class="p-6 rounded-2xl bg-[#020509] border border-[#0f1d15]">
-          <h3 class="text-[#a3ffb8] font-medium mb-2">Identify</h3>
+          <h3 class="text-[#a3ffb8] font-medium mb-2">{$t('for.piano_owners.tools.identify')}</h3>
           <p class="text-[#F4E8C2]/75 text-sm leading-relaxed">
-            Build the most advanced AI-assisted system to identify, understand, and document acoustic pianos from minimal input — images, sound, or partial data.
+            {$t('about.identifyBody')}
           </p>
         </div>
 
         <div class="p-6 rounded-2xl bg-[#020509] border border-[#0f1d15]">
-          <h3 class="text-[#a3ffb8] font-medium mb-2">Diagnose</h3>
+          <h3 class="text-[#a3ffb8] font-medium mb-2">{$t('about.diagnose')}</h3>
           <p class="text-[#F4E8C2]/75 text-sm leading-relaxed">
-            Develop a scientific and accessible diagnostic layer capable of analyzing tuning, inharmonicity, and acoustic behavior — bridging professional expertise and AI.
+            {$t('about.diagnoseBody')}
           </p>
         </div>
 
         <div class="p-6 rounded-2xl bg-[#020509] border border-[#0f1d15]">
-          <h3 class="text-[#a3ffb8] font-medium mb-2">Tune</h3>
+          <h3 class="text-[#a3ffb8] font-medium mb-2">{$t('about.tune')}</h3>
           <p class="text-[#F4E8C2]/75 text-sm leading-relaxed">
-            Deliver a new generation of intelligent tuning assistance, combining real-time signal processing, adaptive models, and guided workflows for both professionals and individuals.
+            {$t('about.tuneBody')}
           </p>
         </div>
 
       </div>
 
       <p class="mt-12 text-[#F4E8C2]/70 text-sm max-w-[700px] mx-auto leading-relaxed">
-        PyTune is designed as a unified system where identification, diagnosis, and tuning continuously reinforce each other — creating a data-driven understanding of acoustic instruments at scale.
+        {$t('about.summary')}
       </p>
 
     </section>
