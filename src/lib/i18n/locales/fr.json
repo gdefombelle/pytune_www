@@ -1180,5 +1180,26 @@
       "open": "Ouvrir {pocket}",
       "tuner": "Accordeur"
     }
+  },
+  "indyPage": {
+    "intro": "Pour les passionnés qui prennent soin de leur piano et veulent aller plus loin.",
+    "solo": "Pour les pianistes curieux et les passionnés",
+    "multi": "Pour les collectionneurs et les propriétaires attentifs",
+    "why": "✨ Pourquoi choisir Indy ?",
+    "know": "Découvrez votre piano",
+    "knowBody": "Les diagnostics et les analyses de l’IA vous aident à comprendre son histoire, sa valeur et son caractère.",
+    "learn": "Approfondissez vos connaissances",
+    "learnBody": "Retrouvez les conseils et les données historiques que l’IA de PyTune sélectionne pour votre instrument.",
+    "independent": "Gardez votre indépendance",
+    "independentBody": "Sans publicité ni commission. Explorez les possibilités de votre piano et prenez-en soin librement.",
+    "compare": "🎹 Comparer Indy Solo et Indy Multi",
+    "count": "Nombre de pianos",
+    "photos": "Identification par photo",
+    "assistant": "Assistant d’accordage par IA",
+    "priority": "Assistance prioritaire",
+    "join": "Rejoignez la communauté PyTune Indy",
+    "joinBody": "Apprenez à mieux connaître votre piano et redécouvrez sa sonorité.",
+    "cta": "Rejoindre Indy",
+    "collector": "💎 Vous avez un ou plusieurs pianos et souhaitez mieux les connaître et les entretenir."
   }
 }

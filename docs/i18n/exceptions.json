@@ -6,7 +6,9 @@
     "🎼 Studio / School": "Nom de formule Studio / School",
     "🎓 Conservatory+": "Nom de formule Conservatory+",
     "🏢 Education Enterprise": "Nom de formule Education Enterprise",
-    "PYTUNE ™ · PRO": "Marque PyTune Pro"
+    "PYTUNE ™ · PRO": "Marque PyTune Pro",
+    "PYTUNE · INDY": "Marque PyTune Indy",
+    "INDY MULTI": "Nom de formule Indy Multi"
   },
   "same": {
     "plans.indy.solo.name": "Nom de formule",

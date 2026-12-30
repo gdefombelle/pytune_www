@@ -1180,5 +1180,26 @@
       "open": "Open {pocket}",
       "tuner": "Tuner"
     }
+  },
+  "indyPage": {
+    "intro": "For piano lovers who care for their instrument — and want to go further.",
+    "solo": "For curious pianists and enthusiasts",
+    "multi": "For collectors and dedicated piano owners",
+    "why": "✨ Why choose Indy?",
+    "know": "Connect with your piano",
+    "knowBody": "Understand its story, value, and unique character through precision AI diagnostics and insights.",
+    "learn": "Grow your expertise",
+    "learnBody": "Receive recommendations and historical data about your instrument — curated by PyTune AI.",
+    "independent": "Stay independent",
+    "independentBody": "No ads, no commissions — just you and your piano, with tools to explore and care freely.",
+    "compare": "🎹 Indy Solo vs Indy Multi",
+    "count": "Number of pianos",
+    "photos": "Photo identification",
+    "assistant": "AI tuning assistant",
+    "priority": "Priority support",
+    "join": "Join the PyTune Indy community",
+    "joinBody": "Learn more about your piano and rediscover its sound.",
+    "cta": "Join now",
+    "collector": "💎 You are a collector or dedicated piano owner who wants deeper insights and care."
   }
 }

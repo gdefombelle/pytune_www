@@ -15,7 +15,7 @@
         <p class="eyebrow">PYTUNE · INDY</p>
         <h1 class="title">PyTune Indy</h1>
         <p class="tagline">
-          For piano lovers who care for their instrument — and want to go further.
+          {$t('indyPage.intro')}
         </p>
       </header>
 
@@ -29,11 +29,11 @@
 
           badge={{
             label: 'INDY',
-            pill: 'For curious pianists and enthusiasts',
+            pill: $t('indyPage.solo'),
             accent: 'indy'
           }}
 
-          persona="🎹 You are an independent musician or piano lover exploring your sound."
+          persona={$t('plans.indy.multi.persona')}
           tagline={$t('plans.indy.solo.tagline')}
 
           features={[
@@ -59,11 +59,11 @@
 
           badge={{
             label: 'INDY MULTI',
-            pill: 'For collectors and dedicated piano owners',
+            pill: $t('indyPage.multi'),
             accent: 'gold'
           }}
 
-          persona="💎 You are a collector or dedicated piano owner who wants deeper insights and care."
+          persona={$t('indyPage.collector')}
           tagline={$t('plans.indy.multi.tagline')}
 
           features={[
@@ -83,29 +83,26 @@
       <!-- BENEFITS -->
       <section class="benefits">
         <div class="benefits-inner">
-          <h2>✨ Why choose Indy?</h2>
+          <h2>{$t('indyPage.why')}</h2>
           <div class="benefits-grid">
             <article class="benefit-card">
-              <h3>Connect with your piano</h3>
+              <h3>{$t('indyPage.know')}</h3>
               <p>
-                Understand its story, value, and unique character through precision AI diagnostics
-                and insights.
+                {$t('indyPage.knowBody')}
               </p>
             </article>
 
             <article class="benefit-card">
-              <h3>Grow your expertise</h3>
+              <h3>{$t('indyPage.learn')}</h3>
               <p>
-                Receive recommendations and historical data about your instrument — curated by
-                PyTune AI.
+                {$t('indyPage.learnBody')}
               </p>
             </article>
 
             <article class="benefit-card">
-              <h3>Stay independent</h3>
+              <h3>{$t('indyPage.independent')}</h3>
               <p>
-                No ads, no commissions — just you and your piano, with tools to explore and care
-                freely.
+                {$t('indyPage.independentBody')}
               </p>
             </article>
           </div>
@@ -115,22 +112,22 @@
       <!-- COMPARE TABLE -->
       <section class="compare">
         <div class="compare-inner">
-          <h2>🎹 Indy Solo vs Indy Multi</h2>
+          <h2>{$t('indyPage.compare')}</h2>
           <div class="table-wrapper">
             <table>
               <thead>
                 <tr>
-                  <th>Feature</th>
-                  <th>Indy Solo</th>
-                  <th>Indy Multi</th>
+                  <th>{$t('plans.compare.feature')}</th>
+                  <th>{$t('plans.indy.solo.name')}</th>
+                  <th>{$t('plans.indy.multi.name')}</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><td>Number of pianos</td><td>1</td><td>3</td></tr>
-                <tr><td>PDF reports</td><td>–</td><td>✅</td></tr>
-                <tr><td>Photo identification</td><td>✅</td><td>✅</td></tr>
-                <tr><td>AI tuning assistant</td><td>–</td><td>✅</td></tr>
-                <tr><td>Priority support</td><td>–</td><td>–</td></tr>
+                <tr><td>{$t('indyPage.count')}</td><td>1</td><td>3</td></tr>
+                <tr><td>{$t('plans.compare.pdf')}</td><td>–</td><td>✅</td></tr>
+                <tr><td>{$t('indyPage.photos')}</td><td>✅</td><td>✅</td></tr>
+                <tr><td>{$t('indyPage.assistant')}</td><td>–</td><td>✅</td></tr>
+                <tr><td>{$t('indyPage.priority')}</td><td>–</td><td>–</td></tr>
               </tbody>
             </table>
           </div>
@@ -140,11 +137,11 @@
       <!-- FINAL CTA -->
       <section class="indy-cta">
         <div class="indy-cta-inner">
-          <h2>Join the PyTune Indy community</h2>
+          <h2>{$t('indyPage.join')}</h2>
           <p>
-            Start tuning, learning, and rediscovering your piano — the smart, emotional way.
+            {$t('indyPage.joinBody')}
           </p>
-          <a href={appHref('/subscribe?plan=indy')} class="cta-main" target="_blank" rel="noopener noreferrer">Join now</a>
+          <a href={appHref('/subscribe?plan=indy')} class="cta-main" target="_blank" rel="noopener noreferrer">{$t('indyPage.cta')}</a>
         </div>
       </section>
     </main>
