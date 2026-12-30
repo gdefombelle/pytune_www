@@ -736,7 +736,67 @@
         "body": "Phone in hand, tablet on the piano, workshop display. As many views as needed, all in sync."
       }
     },
-    "cross_link": "Do you also restore or sell pianos? See PyTune for restorers and sellers →"
+    "cross_link": "Do you also restore or sell pianos? See PyTune for restorers and sellers →",
+    "field": "Structured tools for real piano field work.",
+    "exchange": {
+      "eyebrow": "ONE PLATFORM · TWO SIDES",
+      "title": "Indy activity becomes Pro opportunities.",
+      "intro": "Owners run private sessions. Pros get contextual leads — only when shared.",
+      "run": "Runs a session",
+      "identify": "• Identify / Diagnosis",
+      "free": "• 1 piano free forever",
+      "private": "• Private by default",
+      "platform": "Platform",
+      "store": "Stores & structures",
+      "record": "• Session + instrument record",
+      "history": "• Measurements & history",
+      "link": "• Shareable link (optional)",
+      "receive": "Gets a lead",
+      "anonymous": "• Sees anonymized context",
+      "advice": "• Sends advice / offer",
+      "email": "• Contact via PyTune email",
+      "loop": "Loop",
+      "repeat": "Repeat work",
+      "follow": "• Reminders & follow-up",
+      "listings": "• Listings & visibility",
+      "tips": "• Tips (pro content)"
+    },
+    "privacy": {
+      "title": "Privacy first",
+      "body": "Indy sessions stay private — pros only see what the owner shares.",
+      "anonymous": "Anonymous by default",
+      "share": "Share link opt-in",
+      "contact": "Contact via PyTune"
+    },
+    "workspace": {
+      "leads": "Leads",
+      "leadText": "Access nearby diagnostics, review session data and audio samples, and decide whether to respond or archive.",
+      "reminders": "Reminders",
+      "reminderText": "Track maintenance history, last interventions and follow-ups for each client.",
+      "listings": "Listings",
+      "listingText": "Publish listings, monitor views and inquiries, and update content when needed.",
+      "operations": "Operations",
+      "operationText": "Review identifications, diagnosis sessions and tuning history with consistent reporting per instrument."
+    },
+    "tools": {
+      "eyebrow": "PRECISION TOOLS",
+      "title": "Identify · Diagnose",
+      "body": "Each module connects to measurable acoustic sessions: identification, diagnosis and tuning data remain linked to the instrument record.",
+      "label": "AI IDENTIFICATION",
+      "identifyText": "Turn photos into structured piano records. Age estimation, model hypothesis and technical baseline — ready for service or listing.",
+      "demo": "Demo · Real session · English",
+      "watch": "Watch Identify demo",
+      "presentation": "View full Identify presentation",
+      "diagnosis": "Diagnostics",
+      "diagnosisText": "Chromatic sweep analysis. Inharmonicity mapping. Visual deviation charts and shareable reports for clients.",
+      "ai": "AI",
+      "aiText": "AI-assisted analysis, structured session memory and instrument knowledge graph. Designed to connect diagnostics, reports and long-term acoustic profiles into a continuous technical intelligence layer."
+    },
+    "closing": {
+      "title": "See the full platform in action.",
+      "body": "The complete “How it works” page shows the full PyTune ecosystem: presentations, demos, architecture, workflows and concrete usage examples for technicians, workshops and piano owners.",
+      "cta": "Create your professional account"
+    }
   },
   "plans": {
     "header": {

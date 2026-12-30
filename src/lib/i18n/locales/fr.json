@@ -736,7 +736,67 @@
         "body": "Téléphone en main, tablette sur le piano, écran de l’atelier. Autant de vues que nécessaire, toutes synchronisées."
       }
     },
-    "cross_link": "Vous restaurez ou vendez aussi des pianos ? Voir PyTune pour les restaurateurs et revendeurs →"
+    "cross_link": "Vous restaurez ou vendez aussi des pianos ? Voir PyTune pour les restaurateurs et revendeurs →",
+    "field": "Des outils pour le travail sur le terrain.",
+    "exchange": {
+      "eyebrow": "UNE PLATEFORME, DEUX POINTS DE VUE",
+      "title": "Des propriétaires de pianos qui font appel à vous.",
+      "intro": "Les séances des particuliers restent privées. Vous recevez une demande détaillée uniquement si le propriétaire choisit de la partager.",
+      "run": "Lance une séance",
+      "identify": "• Identification / Diagnostic",
+      "free": "• 1 piano gratuit à vie",
+      "private": "• Privé par défaut",
+      "platform": "Plateforme",
+      "store": "Classe et conserve",
+      "record": "• Séance et fiche du piano",
+      "history": "• Mesures et historique",
+      "link": "• Lien de partage facultatif",
+      "receive": "Reçoit une demande",
+      "anonymous": "• Consulte les données anonymisées",
+      "advice": "• Propose un conseil ou une offre",
+      "email": "• Échange par e-mail via PyTune",
+      "loop": "Suivi",
+      "repeat": "Intervient à nouveau",
+      "follow": "• Rappels et suivi",
+      "listings": "• Annonces et visibilité",
+      "tips": "• Conseils de professionnels"
+    },
+    "privacy": {
+      "title": "La confidentialité avant tout",
+      "body": "Les séances Indy restent privées. Le professionnel ne voit que ce que le propriétaire partage.",
+      "anonymous": "Anonyme par défaut",
+      "share": "Partage par lien au choix",
+      "contact": "Échanges via PyTune"
+    },
+    "workspace": {
+      "leads": "Demandes",
+      "leadText": "Consultez les diagnostics proches de chez vous, les mesures et les extraits sonores. Choisissez de répondre ou d’archiver la demande.",
+      "reminders": "Rappels",
+      "reminderText": "Retrouvez pour chaque client l’historique de l’entretien, vos dernières interventions et les suites à donner.",
+      "listings": "Annonces",
+      "listingText": "Publiez vos annonces, suivez les consultations et les demandes, puis actualisez le contenu si nécessaire.",
+      "operations": "Interventions",
+      "operationText": "Retrouvez les identifications, les diagnostics et les accordages dans des rapports présentés de la même façon pour chaque instrument."
+    },
+    "tools": {
+      "eyebrow": "OUTILS DE PRÉCISION",
+      "title": "Identifier et diagnostiquer",
+      "body": "Les mesures de chaque séance, l’identification, le diagnostic et les données d’accord restent associés à la fiche de l’instrument.",
+      "label": "IDENTIFICATION PAR IA",
+      "identifyText": "Créez une fiche à partir de photos. L’âge estimé, le modèle probable et les caractéristiques techniques vous aident à préparer une intervention ou une annonce.",
+      "demo": "Démonstration · Séance réelle · En anglais",
+      "watch": "Voir la démonstration d’Identify",
+      "presentation": "Voir la présentation complète d’Identify",
+      "diagnosis": "Diagnostic",
+      "diagnosisText": "Analyse chromatique, courbe d’inharmonicité, graphiques des écarts et rapports à partager avec vos clients.",
+      "ai": "IA",
+      "aiText": "L’IA vous aide à analyser les mesures. Vous retrouvez les diagnostics, les rapports et l’évolution acoustique de chaque piano au fil des séances."
+    },
+    "closing": {
+      "title": "Découvrez PyTune en pratique.",
+      "body": "La page « Comment ça marche ? » réunit des présentations, des démonstrations et des exemples d’utilisation pour les techniciens, les ateliers et les propriétaires de pianos.",
+      "cta": "Créer votre compte professionnel"
+    }
   },
   "plans": {
     "header": {

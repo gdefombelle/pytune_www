@@ -52,7 +52,7 @@
               PYTUNE ™ · PRO
             </div>
             <div class="text-2xl md:text-4xl font-semibold text-[#F4E8C2] leading-tight">
-              Structured tools for real piano field work.
+              {$t('pro.field')}
             </div>
           </div>
         </div>
@@ -298,13 +298,13 @@
   <section class="max-w-[1200px] mx-auto px-6 pb-24">
     <div class="text-center mb-10">
       <p class="text-xs tracking-[0.35em] uppercase text-[#5fd4ff]/70 mb-3">
-        ONE PLATFORM · TWO SIDES
+        {$t('pro.exchange.eyebrow')}
       </p>
       <h2 class="text-2xl md:text-3xl font-light text-[#F4E8C2]">
-        Indy activity becomes Pro opportunities.
+        {$t('pro.exchange.title')}
       </h2>
       <p class="text-[#F4E8C2]/70 mt-3 text-[15px] max-w-[860px] mx-auto">
-        Owners run private sessions. Pros get contextual leads — only when shared.
+        {$t('pro.exchange.intro')}
       </p>
     </div>
 
@@ -320,11 +320,11 @@
           </div>
           <div class="text-xs tracking-[0.3em] uppercase text-[#1fb6ff]/80">Indy</div>
         </div>
-        <div class="text-lg font-medium text-[#F4E8C2] mb-2">Runs a session</div>
+        <div class="text-lg font-medium text-[#F4E8C2] mb-2">{$t('pro.exchange.run')}</div>
         <ul class="text-[#F4E8C2]/75 text-[13px] space-y-1">
-          <li>• Identify / Diagnosis / Tuner</li>
-          <li>• 1 piano free forever</li>
-          <li>• Private by default</li>
+          <li>{$t('pro.exchange.identify')}</li>
+          <li>{$t('pro.exchange.free')}</li>
+          <li>{$t('pro.exchange.private')}</li>
         </ul>
       </div>
 
@@ -336,13 +336,13 @@
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
             </svg>
           </div>
-          <div class="text-xs tracking-[0.3em] uppercase text-[#5fd4ff]/80">Platform</div>
+          <div class="text-xs tracking-[0.3em] uppercase text-[#5fd4ff]/80">{$t('pro.exchange.platform')}</div>
         </div>
-        <div class="text-lg font-medium text-[#F4E8C2] mb-2">Stores & structures</div>
+        <div class="text-lg font-medium text-[#F4E8C2] mb-2">{$t('pro.exchange.store')}</div>
         <ul class="text-[#F4E8C2]/75 text-[13px] space-y-1">
-          <li>• Session + instrument record</li>
-          <li>• Measurements & history</li>
-          <li>• Shareable link (optional)</li>
+          <li>{$t('pro.exchange.record')}</li>
+          <li>{$t('pro.exchange.history')}</li>
+          <li>{$t('pro.exchange.link')}</li>
         </ul>
       </div>
 
@@ -358,11 +358,11 @@
           </div>
           <div class="text-xs tracking-[0.3em] uppercase text-[#2dc34a]/85">Pro</div>
         </div>
-        <div class="text-lg font-medium text-[#F4E8C2] mb-2">Gets a lead</div>
+        <div class="text-lg font-medium text-[#F4E8C2] mb-2">{$t('pro.exchange.receive')}</div>
         <ul class="text-[#F4E8C2]/75 text-[13px] space-y-1">
-          <li>• Sees anonymized context</li>
-          <li>• Sends advice / offer</li>
-          <li>• Contact via PyTune email</li>
+          <li>{$t('pro.exchange.anonymous')}</li>
+          <li>{$t('pro.exchange.advice')}</li>
+          <li>{$t('pro.exchange.email')}</li>
         </ul>
       </div>
 
@@ -375,13 +375,13 @@
               <path d="M20 14l.8 2.6L23 17.4l-2.2.8L20 21l-.8-2.8L17 17.4l2.2-.8z"/>
             </svg>
           </div>
-          <div class="text-xs tracking-[0.3em] uppercase text-[#a3ffb8]/80">Loop</div>
+          <div class="text-xs tracking-[0.3em] uppercase text-[#a3ffb8]/80">{$t('pro.exchange.loop')}</div>
         </div>
-        <div class="text-lg font-medium text-[#F4E8C2] mb-2">Repeat work</div>
+        <div class="text-lg font-medium text-[#F4E8C2] mb-2">{$t('pro.exchange.repeat')}</div>
         <ul class="text-[#F4E8C2]/75 text-[13px] space-y-1">
-          <li>• Reminders & follow-up</li>
-          <li>• Listings & visibility</li>
-          <li>• Tips (pro content)</li>
+          <li>{$t('pro.exchange.follow')}</li>
+          <li>{$t('pro.exchange.listings')}</li>
+          <li>{$t('pro.exchange.tips')}</li>
         </ul>
       </div>
     </div>
@@ -396,15 +396,15 @@
             </svg>
           </div>
           <div>
-            <div class="text-sm text-[#F4E8C2]">Privacy first</div>
-            <div class="text-xs text-[#F4E8C2]/65">Indy sessions stay private — pros only see what the owner shares.</div>
+            <div class="text-sm text-[#F4E8C2]">{$t('pro.privacy.title')}</div>
+            <div class="text-xs text-[#F4E8C2]/65">{$t('pro.privacy.body')}</div>
           </div>
         </div>
 
         <div class="flex flex-wrap gap-2 justify-start md:justify-end">
-          <span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[#F4E8C2]/80">Anonymous by default</span>
-          <span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[#F4E8C2]/80">Share link opt-in</span>
-          <span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[#F4E8C2]/80">Contact via PyTune</span>
+          <span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[#F4E8C2]/80">{$t('pro.privacy.anonymous')}</span>
+          <span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[#F4E8C2]/80">{$t('pro.privacy.share')}</span>
+          <span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[#F4E8C2]/80">{$t('pro.privacy.contact')}</span>
         </div>
       </div>
     </div>
@@ -414,30 +414,30 @@
   <section class="max-w-[1200px] mx-auto px-6 pb-14">
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
       <div class="rounded-3xl p-8 bg-black/40 border border-white/15 backdrop-blur-xl">
-        <h3 class="text-xl md:text-2xl font-light text-[#F4E8C2] mb-3">Leads</h3>
+        <h3 class="text-xl md:text-2xl font-light text-[#F4E8C2] mb-3">{$t('pro.workspace.leads')}</h3>
         <p class="text-[#F4E8C2]/80 leading-relaxed text-[15px]">
-          Access nearby diagnostics, review session data and audio samples, and decide whether to respond or archive.
+          {$t('pro.workspace.leadText')}
         </p>
       </div>
 
       <div class="rounded-3xl p-8 bg-black/40 border border-white/15 backdrop-blur-xl">
-        <h3 class="text-xl md:text-2xl font-light text-[#F4E8C2] mb-3">Reminders</h3>
+        <h3 class="text-xl md:text-2xl font-light text-[#F4E8C2] mb-3">{$t('pro.workspace.reminders')}</h3>
         <p class="text-[#F4E8C2]/80 leading-relaxed text-[15px]">
-          Track maintenance history, last interventions and follow-ups for each client.
+          {$t('pro.workspace.reminderText')}
         </p>
       </div>
 
       <div class="rounded-3xl p-8 bg-black/40 border border-white/15 backdrop-blur-xl">
-        <h3 class="text-xl md:text-2xl font-light text-[#F4E8C2] mb-3">Listings</h3>
+        <h3 class="text-xl md:text-2xl font-light text-[#F4E8C2] mb-3">{$t('pro.workspace.listings')}</h3>
         <p class="text-[#F4E8C2]/80 leading-relaxed text-[15px]">
-          Publish listings, monitor views and inquiries, and update content when needed.
+          {$t('pro.workspace.listingText')}
         </p>
       </div>
 
       <div class="rounded-3xl p-8 bg-black/40 border border-white/15 backdrop-blur-xl">
-        <h3 class="text-xl md:text-2xl font-light text-[#F4E8C2] mb-3">Operations</h3>
+        <h3 class="text-xl md:text-2xl font-light text-[#F4E8C2] mb-3">{$t('pro.workspace.operations')}</h3>
         <p class="text-[#F4E8C2]/80 leading-relaxed text-[15px]">
-          Review identifications, diagnosis sessions and tuning history with consistent reporting per instrument.
+          {$t('pro.workspace.operationText')}
         </p>
       </div>
     </div>
@@ -447,13 +447,13 @@
   <section class="max-w-[1200px] mx-auto px-6 pb-20">
     <div class="mb-10 text-center">
       <p class="text-xs tracking-[0.3em] uppercase text-[#1fb6ff]/70 mb-3">
-        PRECISION TOOLS
+        {$t('pro.tools.eyebrow')}
       </p>
       <h2 class="text-2xl md:text-3xl font-light text-[#F4E8C2]">
-        Identify · Diagnose · Tune
+        {$t('pro.tools.title')}
       </h2>
       <p class="text-[#F4E8C2]/70 mt-4 max-w-[820px] mx-auto text-[15px] leading-relaxed">
-        Each module connects to measurable acoustic sessions: identification, diagnosis and tuning data remain linked to the instrument record.
+        {$t('pro.tools.body')}
       </p>
     </div>
 
@@ -463,19 +463,18 @@
         <div class="absolute top-5 right-6 text-6xl font-bold text-[#1fb6ff]/40 pointer-events-none select-none">1</div>
 
         <div class="text-[10px] uppercase tracking-[0.25em] text-[#5fd4ff]/70 mb-1">
-          AI IDENTIFICATION
+          {$t('pro.tools.label')}
         </div>
 
-        <h3 class="text-xl font-light text-[#1fb6ff] mb-3">Identify</h3>
+        <h3 class="text-xl font-light text-[#1fb6ff] mb-3">{$t('for.piano_owners.tools.identify')}</h3>
 
         <p class="text-[#F4E8C2]/80 text-[15px] leading-relaxed">
-          Turn photos into structured piano records.
-          Age estimation, model hypothesis and technical baseline — ready for service or listing.
+          {$t('pro.tools.identifyText')}
         </p>
 
         <div class="mt-6">
           <div class="mt-6 flex items-center gap-2 text-[11px] tracking-wide uppercase text-[#5fd4ff]/70">
-            Demo · Real session · English
+            {$t('pro.tools.demo')}
           </div>
 
           <a
@@ -485,7 +484,7 @@
             class="inline-flex items-center gap-2 text-sm font-medium text-[#1fb6ff] hover:text-white transition-colors duration-300"
           >
             <span class="text-lg">▶</span>
-            Watch Identify demo
+            {$t('pro.tools.watch')}
           </a>
 
           <a
@@ -495,7 +494,7 @@
             class="mt-2 inline-flex items-center gap-2 text-sm font-medium text-[#5fd4ff] hover:text-white transition-colors duration-300"
           >
             <span class="text-lg">🖥</span>
-            View full Identify presentation
+            {$t('pro.tools.presentation')}
           </a>
         </div>
       </div>
@@ -503,31 +502,27 @@
       <!-- DIAGNOSTICS -->
       <div class="relative overflow-hidden rounded-3xl p-8 bg-black/40 border border-white/15 backdrop-blur-xl hover:shadow-[0_0_34px_rgba(95,212,255,0.12)] transition-all duration-500">
         <div class="absolute top-5 right-6 text-6xl font-bold text-[#5fd4ff]/40 pointer-events-none select-none">2</div>
-        <h3 class="text-xl font-light text-[#5fd4ff] mb-3">Diagnostics</h3>
+        <h3 class="text-xl font-light text-[#5fd4ff] mb-3">{$t('pro.tools.diagnosis')}</h3>
         <p class="text-[#F4E8C2]/80 text-[15px] leading-relaxed">
-          Chromatic sweep analysis. Inharmonicity mapping.
-          Visual deviation charts and shareable reports for clients.
+          {$t('pro.tools.diagnosisText')}
         </p>
       </div>
 
       <!-- TUNER -->
       <div class="relative overflow-hidden rounded-3xl p-8 bg-black/40 border border-white/15 backdrop-blur-xl hover:shadow-[0_0_34px_rgba(45,195,74,0.12)] transition-all duration-500">
         <div class="absolute top-5 right-6 text-6xl font-bold text-[#2dc34a]/45 pointer-events-none select-none">3</div>
-        <h3 class="text-xl font-light text-[#2dc34a] mb-3">Tuner</h3>
+        <h3 class="text-xl font-light text-[#2dc34a] mb-3">{$t('apps.pocket.tuner')}</h3>
         <p class="text-[#F4E8C2]/80 text-[15px] leading-relaxed">
-          High-precision tuning curves, guided adjustments,
-          and session continuity across interventions.
+          {$t('apps.pocket.coming', { pocket: $t('apps.pocket.name') })}
         </p>
       </div>
 
       <!-- AI -->
       <div class="relative overflow-hidden rounded-3xl p-8 bg-black/40 border border-white/15 backdrop-blur-xl hover:shadow-[0_0_34px_rgba(163,255,184,0.10)] transition-all duration-500">
         <div class="absolute top-5 right-6 text-6xl font-bold text-[#a3ffb8]/45 pointer-events-none select-none">4</div>
-        <h3 class="text-xl font-light text-[#a3ffb8] mb-3">AI</h3>
+        <h3 class="text-xl font-light text-[#a3ffb8] mb-3">{$t('pro.tools.ai')}</h3>
         <p class="text-[#F4E8C2]/80 text-[15px] leading-relaxed">
-          AI-assisted analysis, structured session memory and instrument knowledge graph.
-          Designed to connect diagnostics, reports and long-term acoustic profiles
-          into a continuous technical intelligence layer.
+          {$t('pro.tools.aiText')}
         </p>
       </div>
     </div>
@@ -547,13 +542,11 @@
 
       <div class="relative z-10 text-left">
         <h2 class="text-2xl md:text-3xl font-light text-[#F4E8C2] mb-4">
-          See the full platform in action.
+          {$t('pro.closing.title')}
         </h2>
 
         <p class="text-white/80 max-w-[860px] leading-relaxed text-[15px]">
-          The complete “How it works” page shows the full PyTune ecosystem:
-          presentations, demos, architecture, workflows and concrete usage examples
-          for technicians, workshops and piano owners.
+          {$t('pro.closing.body')}
         </p>
 
         <div class="mt-8 flex flex-col sm:flex-row gap-4">
@@ -566,7 +559,7 @@
                    text-[#a3ffb8] font-semibold
                    hover:bg-[#2dc34a]/25 transition"
           >
-            Create your professional account
+            {$t('pro.closing.cta')}
           </a>
 
           <a
@@ -575,7 +568,7 @@
                    border border-[#1fb6ff] text-[#1fb6ff]
                    hover:bg-[#1fb6ff]/15 transition font-semibold"
           >
-            See how it works
+            {$t('for.piano_owners.hero.how')}
           </a>
         </div>
       </div>
