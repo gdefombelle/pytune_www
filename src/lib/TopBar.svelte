@@ -1,11 +1,13 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
+  import { languages, localeHref, saveLanguage, withoutLanguage } from '$lib/i18n/languages';
   import { scale } from 'svelte/transition';
   import { onMount, onDestroy } from 'svelte';
-  import { page } from '$app/state';
-  import { lang, availableLangs, setLang, t } from '$lib/i18n/langStore';
+  import { page } from '$app/stores';
+  import { lang, t } from '$lib/i18n/langStore';
   import { browser } from '$app/environment';
   import { appHref } from '$lib/navigation/origins';
-  import { publicPageTitle } from '$lib/navigation/publicRoutes';
+  import { publicPageKey } from '$lib/navigation/publicRoutes';
 
   const studioHref = appHref('/');
   const accountHref = appHref('/user');
@@ -17,7 +19,7 @@
   let mobileMenuEl: HTMLElement | null = null;
 
   const isActive = (path: string) =>
-    page.url.pathname === path || page.url.pathname.startsWith(path + '/');
+    withoutLanguage($page.url.pathname) === path || withoutLanguage($page.url.pathname).startsWith(path + '/');
 
   // Handlers defined once (no document usage here)
   const handleClickOutside = (e: MouseEvent) => {
@@ -56,6 +58,7 @@
     showLangMenu = !showLangMenu;
   }
   function onLangKeydown(e: KeyboardEvent) {
+    if (e.target !== e.currentTarget) return;
     if (e.key === 'Enter' || e.key === ' ') toggleLangMenu(e);
     else if (e.key === 'Escape') showLangMenu = false;
   }
@@ -71,7 +74,7 @@
   <!-- LEFT -->
   <div class="nav-left">
     <a
-      href="/"
+      href={$href('/')}
       class="nav-link nav-main hide-sm"
       class:active={isActive('/')}
     >
@@ -86,7 +89,7 @@
     </a>
 
 
-    <a href="/plans" class="nav-link nav-secondary hide-sm" class:active={isActive('/plans')}>
+    <a href={$href('/plans')} class="nav-link nav-secondary hide-sm" class:active={isActive('/plans')}>
       {$t('navbar.pricing')}
     </a>
 
@@ -108,7 +111,7 @@
         class="mobile-menu"
         transition:scale|local={{ duration: 150, start: 0.9, opacity: 0.9 }}
       >
-        <a href="/" class="mobile-item" on:click={() => (showMobileMenu = false)}>
+        <a href={$href('/')} class="mobile-item" on:click={() => (showMobileMenu = false)}>
           Home
         </a>
 
@@ -120,7 +123,7 @@
           Studio
         </a>
 
-        <a href="/plans" class="mobile-item" on:click={() => (showMobileMenu = false)}>
+        <a href={$href('/plans')} class="mobile-item" on:click={() => (showMobileMenu = false)}>
           Pricing
         </a>
       </div>
@@ -131,7 +134,7 @@
   <!-- CENTER -->
   <div class="nav-center">
     <h1 class="welcome">
-      {publicPageTitle(page.url.pathname)}
+      {$t(publicPageKey(withoutLanguage($page.url.pathname)) + '.title')}
     </h1>
   </div>
 
@@ -175,24 +178,20 @@
           role="menu"
           transition:scale|local={{ duration: 150, start: 0.9, opacity: 0.9 }}
         >
-          {#each availableLangs as code}
-            <button
-              type="button"
+          {#each languages as { code, name, flag }}
+            <a
               class="flag-btn"
               role="menuitem"
-              tabindex="0"
-              aria-label={`Switch to ${code}`}
-              on:click={() => {
-                setLang(code);
+              hreflang={code}
+              lang={code}
+              href={localeHref(withoutLanguage($page.url.pathname), code) + $page.url.search + $page.url.hash}
+              aria-label={name}
+              on:click|stopPropagation={() => {
+                saveLanguage(code, true);
                 showLangMenu = false;
               }}
               style="opacity: {$lang === code ? 1 : 0.5};"
-            >
-              {#if code === 'en'}🇺🇸{/if}
-              {#if code === 'fr'}🇫🇷{/if}
-              {#if code === 'de'}🇩🇪{/if}
-              {#if code === 'el'}🇬🇷{/if}
-            </button>
+            >{flag}</a>
           {/each}
         </div>
       {/if}

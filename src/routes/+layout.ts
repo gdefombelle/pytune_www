@@ -1,8 +1,6 @@
 import type { LayoutLoad } from './$types';
-import { initI18n } from '$lib/i18n/langStore';
+import { pathLanguage } from '$lib/i18n/languages';
 
-export const load: LayoutLoad = async ({ depends }) => {
-  depends('app:i18n');
-  await initI18n();
-  return {};
-};
+export const load: LayoutLoad = ({ url, data }) => ({
+  language: pathLanguage(url.pathname) ?? data.language
+});

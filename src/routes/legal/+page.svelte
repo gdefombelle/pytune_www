@@ -1,14 +1,13 @@
-<svelte:head>
-  <title>Legal information · PyTune</title>
-  <meta name="description" content="PyTune legal information and policies." />
-</svelte:head>
+<script lang="ts">
+  import { href } from '$lib/i18n/langStore';
+</script>
 
 <section class="legal-page">
   <h1>Legal information</h1>
   <p>Find the documents that govern the public PyTune website and service.</p>
   <div class="links">
-    <a href="/privacy">Privacy policy</a>
-    <a href="/terms">Terms of service</a>
+    <a href={$href('/privacy')}>Privacy policy</a>
+    <a href={$href('/terms')}>Terms of service</a>
   </div>
 </section>
 

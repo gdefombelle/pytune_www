@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import PlanCard from '$lib/Plans/PlanCard.svelte';
   import { t } from '$lib/i18n/langStore';
 </script>
@@ -43,7 +44,7 @@
 
           cta={{
             label: $t('plans.pro.enterprise.cta'),
-            href: '/contacts/enterprise',
+            href: $href('/contacts/enterprise'),
             primary: true
           }}
         />
@@ -147,7 +148,7 @@
           <p>
             We work with selected partners to design pilot programs, co-branded service experiences and long-term digital strategies around PyTune.
           </p>
-          <a href="/contacts/enterprise" class="cta-main">
+          <a href={$href('/contacts/enterprise')} class="cta-main">
             Contact sales
           </a>
         </div>

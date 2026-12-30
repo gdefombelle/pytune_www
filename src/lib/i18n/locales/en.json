@@ -899,5 +899,96 @@
         "body": "An absent student, a visiting expert, a second site: the session can be followed from anywhere, with nothing to install."
       }
     }
+  },
+  "seo": {
+    "home": {
+      "document": "PyTune — Piano intelligence for acoustic pianos",
+      "title": "PyTune",
+      "description": "Identify your piano, check its condition and track changes over time with PyTune."
+    },
+    "discover": {
+      "title": "Discover PyTune",
+      "description": "Explore PyTune tools for piano owners, technicians, workshops and schools."
+    },
+    "about": {
+      "title": "Who we are",
+      "description": "Meet the people behind PyTune and learn about their backgrounds."
+    },
+    "how-it-works": {
+      "title": "How it works",
+      "description": "Watch how to identify your piano and check its condition with PyTune."
+    },
+    "plans": {
+      "title": "Plans",
+      "description": "Compare PyTune plans for your piano, workshop or institution."
+    },
+    "plan-indy": {
+      "title": "Individual",
+      "description": "Explore Indy plans for looking after one or more acoustic pianos."
+    },
+    "plan-pro": {
+      "title": "Pro",
+      "description": "Compare PyTune Pro plans for piano tuners, technicians and workshops."
+    },
+    "plan-enterprise": {
+      "title": "Enterprise",
+      "description": "Explore PyTune solutions for managing a fleet of pianos and integrating your tools."
+    },
+    "plan-faith": {
+      "title": "Faith & Community",
+      "description": "Discover the Faith & Harmony plan for pianos in churches and community spaces."
+    },
+    "for-piano-owners": {
+      "title": "PyTune for Piano Owners",
+      "description": "Identify your piano from photos and check its tuning with PyTune."
+    },
+    "for-technicians-workshops": {
+      "title": "PyTune Pro — Technicians & Workshops",
+      "description": "Receive requests from owners with a piano diagnosis and track your work."
+    },
+    "for-restorer-sellers": {
+      "title": "PyTune for Restorers & Sellers",
+      "description": "Show the pianos you restore or sell with photos and a report on their condition."
+    },
+    "for-manufacturers": {
+      "title": "PyTune for Manufacturers & Distributors",
+      "description": "See how PyTune works with acoustic piano manufacturers and distributors."
+    },
+    "for-churches-community": {
+      "title": "PyTune for Churches & Community",
+      "description": "Check the pianos at your church or community venue and plan their care."
+    },
+    "for-schools": {
+      "title": "PyTune for Schools & Conservatories",
+      "description": "Track the condition of pianos at your school or conservatory and plan maintenance."
+    },
+    "for-investors": {
+      "title": "PyTune for Investors",
+      "description": "Learn about PyTune and contact the team to discuss investment."
+    },
+    "contacts-community": {
+      "title": "Community contact",
+      "description": "Tell PyTune about your community and its pianos to request access."
+    },
+    "contacts-enterprise": {
+      "title": "Enterprise contact",
+      "description": "Tell the PyTune Enterprise team about your piano fleet and your needs."
+    },
+    "contacts-investor": {
+      "title": "Investor contact",
+      "description": "Contact the PyTune team to discuss investment opportunities."
+    },
+    "legal": {
+      "title": "Legal information",
+      "description": "Find legal information and the policies that apply to the PyTune website and service."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "Read the PyTune privacy policy and learn how your personal data is handled."
+    },
+    "terms": {
+      "title": "Terms of service",
+      "description": "Read the terms of service that apply when you use PyTune."
+    }
   }
 }

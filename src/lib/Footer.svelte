@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import { t } from '$lib/i18n/langStore';
 
   // 👇 permet d’avoir 2 types de footer
@@ -15,20 +16,20 @@
 
   <!-- 🔗 liens importants -->
   <div class="links">
-    <a href="/about">About</a>
-    <a href="/legal">Legal</a>
-    <a href="/privacy">Privacy</a>
-    <a href="/terms">Terms</a>
-    <a href="/for/investors">{$t('footer.investors_link')}</a>
+    <a href={$href('/about')}>About</a>
+    <a href={$href('/legal')}>Legal</a>
+    <a href={$href('/privacy')}>Privacy</a>
+    <a href={$href('/terms')}>Terms</a>
+    <a href={$href('/for/investors')}>{$t('footer.investors_link')}</a>
   </div>
 
   <!-- 🔗 segments professionnels secondaires -->
   <div class="links-section">
     <p class="links-title">{$t('footer.professionals.title')}</p>
     <div class="links">
-      <a href="/for/schools">{$t('footer.professionals.schools')}</a>
-      <a href="/for/manufacturers">{$t('footer.professionals.manufacturers')}</a>
-      <a href="/for/restorer-sellers">{$t('footer.professionals.restorers')}</a>
+      <a href={$href('/for/schools')}>{$t('footer.professionals.schools')}</a>
+      <a href={$href('/for/manufacturers')}>{$t('footer.professionals.manufacturers')}</a>
+      <a href={$href('/for/restorer-sellers')}>{$t('footer.professionals.restorers')}</a>
     </div>
   </div>
 

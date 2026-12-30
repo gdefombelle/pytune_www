@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import PlanCard from '$lib/Plans/PlanCard.svelte';
 </script>
 
@@ -43,7 +44,7 @@
 
           cta={{
             label: 'Request access',
-            href: '/contacts/community',
+            href: $href('/contacts/community'),
             primary: true
           }}
         />
@@ -104,7 +105,7 @@
         <div class="fh-cta-inner">
           <h2>Join Faith &amp; Harmony</h2>
           <p>Let’s make your music ministry even more inspiring.</p>
-          <a href="/contacts/community" class="cta-main">
+          <a href={$href('/contacts/community')} class="cta-main">
             Request free access
           </a>
         </div>

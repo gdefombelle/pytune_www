@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import { t } from '$lib/i18n/langStore';
   import { appHref } from '$lib/navigation/origins';
 </script>
@@ -59,7 +60,7 @@
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
       <a
-        href="/for/piano-owners"
+        href={$href('/for/piano-owners')}
         class="group h-full flex flex-col rounded-3xl p-8 bg-[#020509]
                border border-[#0f1d15]
                hover:border-[#2dc34a]/70
@@ -82,7 +83,7 @@
       </a>
 
       <a
-        href="/for/technicians-workshops"
+        href={$href('/for/technicians-workshops')}
         class="group h-full flex flex-col rounded-3xl p-8 bg-[#020509]
                border border-[#1a3040]
                hover:border-[#1fb6ff]/70
@@ -105,7 +106,7 @@
       </a>
 
       <a
-        href="/for/churches-community"
+        href={$href('/for/churches-community')}
         class="group h-full flex flex-col rounded-3xl p-8 bg-[#020509]
                border border-[#0c141b]
                hover:border-[#aaf0c1]/60

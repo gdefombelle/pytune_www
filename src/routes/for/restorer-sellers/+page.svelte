@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import { t } from '$lib/i18n/langStore';
 	import { appHref } from '$lib/navigation/origins';
 </script>
@@ -55,7 +56,7 @@
         </a>
 
         <a
-          href="/how-it-works"
+          href={$href('/how-it-works')}
           class="px-10 py-3.5 rounded-xl w-full sm:w-auto
                  border border-[#1fb6ff] text-[#1fb6ff] font-medium text-center
                  hover:bg-[#1fb6ff]/15 hover:shadow-[0_0_18px_#1fb6ff66]
@@ -213,7 +214,7 @@
 
   <!-- CROSS LINK -->
   <p class="text-center text-[#F4E8C2]/60 text-sm mb-10">
-    <a href="/for/technicians-workshops" class="underline decoration-white/30 hover:text-[#F4E8C2]">
+    <a href={$href('/for/technicians-workshops')} class="underline decoration-white/30 hover:text-[#F4E8C2]">
       {$t('for.restorer_sellers.cross_link')}
     </a>
   </p>

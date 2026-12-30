@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import { t } from '$lib/i18n/langStore';
 </script>
 
@@ -37,7 +38,7 @@
 
       <div class="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
         <a
-          href="/contacts/investor"
+          href={$href('/contacts/investor')}
           class="px-10 py-3.5 rounded-xl w-full sm:w-auto
                  bg-[#1fb6ff]/18 border border-[#1fb6ff]
                  text-[#1fb6ff] font-medium text-center
@@ -49,7 +50,7 @@
         </a>
 
         <a
-          href="/how-it-works"
+          href={$href('/how-it-works')}
           class="px-10 py-3.5 rounded-xl w-full sm:w-auto
                  border border-white/40 text-[#F4E8C2] font-medium text-center
                  hover:bg-white/10 hover:shadow-[0_0_18px_rgba(0,0,0,0.55)]
@@ -209,7 +210,7 @@
 
       <div class="md:w-1/4 flex md:justify-end w-full">
         <a
-          href="/contacts/investor"
+          href={$href('/contacts/investor')}
           class="px-8 py-3.5 rounded-xl bg-[#1fb6ff]/20 border border-[#1fb6ff]
                  text-[#1fb6ff] font-medium text-center w-full
                  hover:bg-[#1fb6ff]/30 hover:shadow-[0_0_26px_#1fb6ff66]

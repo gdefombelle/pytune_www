@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import { appHref } from '$lib/navigation/origins';
 </script>
 
@@ -81,7 +82,7 @@
       </a>
 
       <a
-        href="/how-it-works"
+        href={$href('/how-it-works')}
         class="px-10 py-3 rounded-md
                border border-[#1fb6ff]
                text-[#1fb6ff]
@@ -285,7 +286,7 @@
           </a>
 
           <a
-            href="/plans"
+            href={$href('/plans')}
             class="px-8 py-3 rounded-md
                   border border-white/15 text-white/75
                   hover:bg-white/5 transition">

@@ -1,5 +1,6 @@
 
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import { t } from '$lib/i18n/langStore';
   import { appHref } from '$lib/navigation/origins';
 </script>
@@ -71,7 +72,7 @@
 
       <!-- Secondary -->
       <a
-        href="/discover"
+        href={$href('/discover')}
         class="px-10 py-2.5 rounded-full
                border border-[#5fd4ff]/40
                text-[#7ee6ff] text-sm font-medium

@@ -1,8 +1,3 @@
-<svelte:head>
-  <title>Privacy policy · PyTune</title>
-  <meta name="description" content="PyTune privacy policy." />
-</svelte:head>
-
 <section class="legal-page">
   <h1>Privacy policy</h1>
   <p>The current PyTune privacy policy is available in the official document below.</p>

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import { appHref } from '$lib/navigation/origins';
   import PlanCard from '$lib/Plans/PlanCard.svelte';
   import { t } from '$lib/i18n/langStore';
@@ -78,7 +79,7 @@
 
           cta={{
             label: 'Talk to us',
-            href: '/contacts/enterprise',
+            href: $href('/contacts/enterprise'),
             primary: false
           }}
         />

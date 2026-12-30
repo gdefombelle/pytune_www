@@ -899,5 +899,96 @@
         "body": "Un élève empêché, un intervenant extérieur, un second site : la séance se suit d’où que ce soit, sans rien installer."
       }
     }
+  },
+  "seo": {
+    "home": {
+      "document": "PyTune — Identifier et suivre votre piano acoustique",
+      "title": "PyTune",
+      "description": "Identifiez votre piano, mesurez son état et suivez son évolution avec PyTune."
+    },
+    "discover": {
+      "title": "Découvrir PyTune",
+      "description": "Découvrez les outils de PyTune pour les propriétaires de pianos, les professionnels et les écoles."
+    },
+    "about": {
+      "title": "Qui sommes-nous ?",
+      "description": "Faites connaissance avec les personnes qui développent PyTune et découvrez leur parcours."
+    },
+    "how-it-works": {
+      "title": "Comment ça marche ?",
+      "description": "Suivez en vidéo les étapes de l’identification et du diagnostic de votre piano avec PyTune."
+    },
+    "plans": {
+      "title": "Formules",
+      "description": "Comparez les formules PyTune pour votre piano, votre atelier ou votre établissement."
+    },
+    "plan-indy": {
+      "title": "Particuliers",
+      "description": "Découvrez les formules Indy pour suivre un ou plusieurs pianos acoustiques."
+    },
+    "plan-pro": {
+      "title": "Pro",
+      "description": "Comparez les formules PyTune Pro pour les accordeurs, les techniciens et les ateliers."
+    },
+    "plan-enterprise": {
+      "title": "Entreprises",
+      "description": "Découvrez les solutions PyTune pour gérer un parc de pianos et intégrer vos outils."
+    },
+    "plan-faith": {
+      "title": "Églises et associations",
+      "description": "Découvrez la formule Faith & Harmony pour les pianos de votre église ou de votre association."
+    },
+    "for-piano-owners": {
+      "title": "PyTune pour les propriétaires de pianos",
+      "description": "Identifiez votre piano à partir de photos et vérifiez l’état de son accord avec PyTune."
+    },
+    "for-technicians-workshops": {
+      "title": "PyTune Pro — Techniciens et ateliers",
+      "description": "Recevez des demandes de propriétaires avec le diagnostic de leur piano et suivez vos interventions."
+    },
+    "for-restorer-sellers": {
+      "title": "PyTune pour les restaurateurs et revendeurs",
+      "description": "Présentez les pianos que vous restaurez ou vendez avec leurs photos et leur diagnostic."
+    },
+    "for-manufacturers": {
+      "title": "PyTune pour les fabricants et distributeurs",
+      "description": "Découvrez comment PyTune accompagne les fabricants et distributeurs de pianos acoustiques."
+    },
+    "for-churches-community": {
+      "title": "PyTune pour les églises et associations",
+      "description": "Suivez l’état des pianos de votre église ou association et préparez leur entretien."
+    },
+    "for-schools": {
+      "title": "PyTune pour les écoles et conservatoires",
+      "description": "Suivez l’état des pianos de votre école ou conservatoire et organisez leur entretien."
+    },
+    "for-investors": {
+      "title": "PyTune pour les investisseurs",
+      "description": "Découvrez le projet PyTune et prenez contact avec son équipe pour parler d’investissement."
+    },
+    "contacts-community": {
+      "title": "Contact pour les associations",
+      "description": "Présentez votre association et vos pianos à l’équipe PyTune pour demander un accès."
+    },
+    "contacts-enterprise": {
+      "title": "Contact pour les entreprises",
+      "description": "Décrivez votre parc de pianos et vos besoins à l’équipe PyTune Entreprise."
+    },
+    "contacts-investor": {
+      "title": "Contact pour les investisseurs",
+      "description": "Écrivez à l’équipe PyTune pour échanger sur les possibilités d’investissement."
+    },
+    "legal": {
+      "title": "Mentions légales",
+      "description": "Consultez les informations légales et les documents qui régissent l’utilisation de PyTune."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "description": "Consultez la politique de confidentialité de PyTune et les informations sur vos données personnelles."
+    },
+    "terms": {
+      "title": "Conditions d’utilisation",
+      "description": "Consultez les conditions qui régissent l’utilisation des services de PyTune."
+    }
   }
 }

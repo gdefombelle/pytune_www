@@ -1,4 +1,5 @@
 <script>
+  import { href } from '$lib/i18n/langStore';
  export const error = null;
  export let status;
 
@@ -19,7 +20,7 @@
   <div class="error-overlay">
     <h1>{status}</h1>
     <p>{message}</p>
-    <a href="/" class="btn">Go Back Home</a>
+    <a href={$href('/')} class="btn">Go Back Home</a>
 
   </div>
 </div>

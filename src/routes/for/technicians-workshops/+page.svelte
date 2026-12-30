@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import { appHref } from '$lib/navigation/origins';
   import { t } from '$lib/i18n/langStore';
 </script>
@@ -111,7 +112,7 @@
           </a>
 
           <a
-            href="/plans"
+            href={$href('/plans')}
             class="px-10 py-4 rounded-md
                    border border-[#1fb6ff]
                    text-[#1fb6ff]
@@ -217,7 +218,7 @@
     </div>
 
     <a
-      href="/plans?tab=pros"
+      href={$href('/plans?tab=pros')}
       class="inline-block px-10 py-4 rounded-md
              bg-[#2dc34a]/20 border border-[#2dc34a]
              text-[#a3ffb8]
@@ -534,7 +535,7 @@
 
   <!-- CROSS LINK -->
   <p class="text-center text-[#F4E8C2]/60 text-sm pt-6">
-    <a href="/for/restorer-sellers" class="underline decoration-white/30 hover:text-[#F4E8C2]">
+    <a href={$href('/for/restorer-sellers')} class="underline decoration-white/30 hover:text-[#F4E8C2]">
       {$t('pro.cross_link')}
     </a>
   </p>
@@ -569,7 +570,7 @@
           </a>
 
           <a
-            href="/how-it-works"
+            href={$href('/how-it-works')}
             class="px-8 py-3 rounded-md
                    border border-[#1fb6ff] text-[#1fb6ff]
                    hover:bg-[#1fb6ff]/15 transition font-semibold"

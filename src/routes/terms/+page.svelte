@@ -1,8 +1,3 @@
-<svelte:head>
-  <title>Terms of service · PyTune</title>
-  <meta name="description" content="PyTune terms of service." />
-</svelte:head>
-
 <section class="legal-page">
   <h1>Terms of service</h1>
   <p>The current PyTune terms of service are available in the official document below.</p>

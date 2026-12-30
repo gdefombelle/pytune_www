@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import ComparePlansModal from '$lib/Plans/ComparePlansModal.svelte';
   import { appHref } from '$lib/navigation/origins';
   import { page } from '$app/state';
@@ -21,7 +22,7 @@
 
   function setTab(tab: PlansTab) {
     activeTab = tab;
-    goto(`/plans?tab=${tab}`, {
+    goto($href(`/plans?tab=${tab}`), {
       replaceState: true,
       noScroll: true,
       keepFocus: true
@@ -181,7 +182,7 @@
                 <li>{$t('plans.indy.multi.feat3')}</li>
                 </ul>
 
-                <a href="/plan-indy" class="cta">View Indy Plans</a>
+                <a href={$href('/plan-indy')} class="cta">View Indy Plans</a>
             </div>
             </article>
         {/if}
@@ -245,7 +246,7 @@
                         <li>{$t('plans.pro.main.feat5')}</li>
                       </ul>
 
-                      <a href="/plan-pro" class="cta main-cta">Discover Pro</a>
+                      <a href={$href('/plan-pro')} class="cta main-cta">Discover Pro</a>
                     </div>
                   </article>
 
@@ -276,7 +277,7 @@
                         <li>{$t('plans.pro.enterprise.feat4')}</li>
                       </ul>
 
-                      <a href="/plan-enterprise" class="cta">View Enterprise</a>
+                      <a href={$href('/plan-enterprise')} class="cta">View Enterprise</a>
                     </div>
                   </article>
                 {/if}
@@ -310,7 +311,7 @@
                         <li>Teacher / technician collaboration</li>
                       </ul>
 
-                      <a href="/contacts/enterprise" class="cta main-cta">Talk to us</a>
+                      <a href={$href('/contacts/enterprise')} class="cta main-cta">Talk to us</a>
                     </div>
                   </article>
 
@@ -342,7 +343,7 @@
                         <li>White-label / institutional exports</li>
                       </ul>
 
-                      <a href="/contacts/enterprise" class="cta">Contact sales</a>
+                      <a href={$href('/contacts/enterprise')} class="cta">Contact sales</a>
                     </div>
                   </article>
 
@@ -370,7 +371,7 @@
                         <li>Deployment support</li>
                       </ul>
 
-                      <a href="/contacts/enterprise" class="cta">Discuss project</a>
+                      <a href={$href('/contacts/enterprise')} class="cta">Discuss project</a>
                     </div>
                   </article>
                 {/if}
@@ -402,7 +403,7 @@
                 <li>Custom faith-based branding available</li>
                 </ul>
 
-                <a href="/plan-faith" class="cta faith-cta">Discover Faith &amp; Harmony</a>
+                <a href={$href('/plan-faith')} class="cta faith-cta">Discover Faith &amp; Harmony</a>
             </div>
             </article>
         {/if}

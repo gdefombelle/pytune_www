@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { href } from '$lib/i18n/langStore';
   import { t } from '$lib/i18n/langStore';
 </script>
 
@@ -40,7 +41,7 @@
       >
         <!-- svelte-ignore a11y_invalid_attribute -->
         <a
-          href="/contacts/community"
+          href={$href('/contacts/community')}
           class="px-10 py-3.5 rounded-xl w-full sm:w-auto
                  bg-[#2dc34a]/18 border border-[#2dc34a]
                  text-[#2dc34a] font-medium text-center
@@ -53,7 +54,7 @@
         </a>
 
         <a
-          href="/how-it-works"
+          href={$href('/how-it-works')}
           class="px-10 py-3.5 rounded-xl w-full sm:w-auto
                  border border-[#1fb6ff] text-[#1fb6ff] font-medium text-center
                  hover:bg-[#1fb6ff]/20 hover:shadow-[0_0_22px_#1fb6ff99]
@@ -173,7 +174,7 @@
   <section class="text-center pb-32">
     <!-- svelte-ignore a11y_invalid_attribute -->
      <a
-          href="/contacts/community"
+          href={$href('/contacts/community')}
           class="px-10 py-3.5 rounded-xl w-full sm:w-auto
                  bg-[#2dc34a]/18 border border-[#2dc34a]
                  text-[#2dc34a] font-medium text-center

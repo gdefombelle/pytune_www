@@ -1,25 +1,267 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.pytune.com/</loc></url>
-  <url><loc>https://www.pytune.com/discover</loc></url>
-  <url><loc>https://www.pytune.com/how-it-works</loc></url>
-  <url><loc>https://www.pytune.com/about</loc></url>
-  <url><loc>https://www.pytune.com/plans</loc></url>
-  <url><loc>https://www.pytune.com/plan-indy</loc></url>
-  <url><loc>https://www.pytune.com/plan-pro</loc></url>
-  <url><loc>https://www.pytune.com/plan-enterprise</loc></url>
-  <url><loc>https://www.pytune.com/plan-faith</loc></url>
-  <url><loc>https://www.pytune.com/for/piano-owners</loc></url>
-  <url><loc>https://www.pytune.com/for/technicians-workshops</loc></url>
-  <url><loc>https://www.pytune.com/for/restorer-sellers</loc></url>
-  <url><loc>https://www.pytune.com/for/manufacturers</loc></url>
-  <url><loc>https://www.pytune.com/for/churches-community</loc></url>
-  <url><loc>https://www.pytune.com/for/schools</loc></url>
-  <url><loc>https://www.pytune.com/for/investors</loc></url>
-  <url><loc>https://www.pytune.com/contacts/community</loc></url>
-  <url><loc>https://www.pytune.com/contacts/enterprise</loc></url>
-  <url><loc>https://www.pytune.com/contacts/investor</loc></url>
-  <url><loc>https://www.pytune.com/legal</loc></url>
-  <url><loc>https://www.pytune.com/privacy</loc></url>
-  <url><loc>https://www.pytune.com/terms</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.pytune.com/fr</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/discover</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/discover" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/discover" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/discover" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/discover</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/discover" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/discover" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/discover" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/how-it-works</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/how-it-works" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/how-it-works" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/how-it-works" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/how-it-works</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/how-it-works" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/how-it-works" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/how-it-works" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/about" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/about" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/plans</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/plans" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/plans" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/plans" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/plans</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/plans" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/plans" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/plans" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/plan-indy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/plan-indy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/plan-indy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/plan-indy" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/plan-indy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/plan-indy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/plan-indy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/plan-indy" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/plan-pro</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/plan-pro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/plan-pro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/plan-pro" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/plan-pro</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/plan-pro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/plan-pro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/plan-pro" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/plan-enterprise</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/plan-enterprise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/plan-enterprise" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/plan-enterprise" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/plan-enterprise</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/plan-enterprise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/plan-enterprise" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/plan-enterprise" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/plan-faith</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/plan-faith" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/plan-faith" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/plan-faith" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/plan-faith</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/plan-faith" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/plan-faith" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/plan-faith" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/for/piano-owners</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/piano-owners" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/piano-owners" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/piano-owners" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/for/piano-owners</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/piano-owners" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/piano-owners" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/piano-owners" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/for/technicians-workshops</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/technicians-workshops" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/technicians-workshops" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/technicians-workshops" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/for/technicians-workshops</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/technicians-workshops" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/technicians-workshops" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/technicians-workshops" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/for/restorer-sellers</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/restorer-sellers" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/restorer-sellers" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/restorer-sellers" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/for/restorer-sellers</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/restorer-sellers" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/restorer-sellers" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/restorer-sellers" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/for/manufacturers</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/manufacturers" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/manufacturers" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/manufacturers" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/for/manufacturers</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/manufacturers" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/manufacturers" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/manufacturers" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/for/churches-community</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/churches-community" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/churches-community" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/churches-community" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/for/churches-community</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/churches-community" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/churches-community" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/churches-community" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/for/schools</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/schools" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/schools" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/schools" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/for/schools</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/schools" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/schools" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/schools" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/for/investors</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/investors" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/investors" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/investors" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/for/investors</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/for/investors" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/for/investors" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/for/investors" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/contacts/community</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/contacts/community" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/contacts/community" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/contacts/community" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/contacts/community</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/contacts/community" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/contacts/community" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/contacts/community" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/contacts/enterprise</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/contacts/enterprise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/contacts/enterprise" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/contacts/enterprise" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/contacts/enterprise</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/contacts/enterprise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/contacts/enterprise" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/contacts/enterprise" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/contacts/investor</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/contacts/investor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/contacts/investor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/contacts/investor" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/contacts/investor</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/contacts/investor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/contacts/investor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/contacts/investor" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/legal</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/legal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/legal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/legal" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/legal</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/legal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/legal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/legal" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/privacy" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/privacy" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/fr/terms</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/terms" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/terms</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/terms" />
+  </url>
 </urlset>

@@ -4,7 +4,28 @@
 
   import TopBar from '$lib/TopBar.svelte';
   import Footer from '$lib/Footer.svelte';
-  import { publicDocumentTitle } from '$lib/navigation/publicRoutes';
+  import { publicPageKey } from '$lib/navigation/publicRoutes';
+
+  import { lang, t, intl } from '$lib/i18n/langStore';
+  import { languages, localeHref, saveLanguage, withoutLanguage } from '$lib/i18n/languages';
+  import { browser } from '$app/environment';
+  import type { LayoutData } from './$types';
+
+  export let data: LayoutData;
+  // Set synchronously before rendering the slot, including on each server request.
+  $: {
+    lang.set(data.language);
+    if (browser) {
+      document.documentElement.lang = data.language;
+      saveLanguage(data.language);
+    }
+  }
+  const origin = 'https://www.pytune.com';
+  $: path = withoutLanguage($page.url.pathname);
+  $: key = publicPageKey(path);
+  $: title = path === '/' ? $t('seo.home.document') : $t(key + '.title') + ' · PyTune';
+  $: description = $t(key + '.description');
+  $: canonical = origin + localeHref(path, data.language);
 
   // ✅ routes où l’on affiche le footer compact
   const COMPACT_FOOTER_ROUTES = [
@@ -28,18 +49,27 @@
   ];
 
   // ✅ affichage du footer
-  $: showFooter = $page.url.pathname !== '/';
+  $: showFooter = path !== '/';
 
   // ✅ version compacte du footer sur certaines routes
   $: useCompactFooter = COMPACT_FOOTER_ROUTES.some((route) =>
-    $page.url.pathname === route || $page.url.pathname.startsWith(`${route}/`)
+    path === route || path.startsWith(`${route}/`)
   );
 
 </script>
 
 <svelte:head>
-  <title>{publicDocumentTitle($page.url.pathname)}</title>
-  <link rel="canonical" href={`https://www.pytune.com${$page.url.pathname}`} />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  {#each languages as language}
+    <link rel="alternate" hreflang={language.code} href={origin + localeHref(path, language.code)} />
+  {/each}
+  <link rel="alternate" hreflang="x-default" href={origin + path} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:locale" content={$intl.replace('-', '_')} />
   <meta name="robots" content="index, follow" />
 </svelte:head>
 
