@@ -58,66 +58,69 @@
   }
 
   // Vidéo de démonstration par étape (étape 4 : pas de média, texte seul)
-  const step1Media: MediaItem = {
+  let step1Media: MediaItem;
+  $: step1Media = {
     id: 'video-5',
-    title: 'PyTune ID',
+    title: $t('how.media.original0'),
     type: 'video',
     url: 'https://youtu.be/8lZ8qsUsydg',
     lang: 'EN'
   };
-  const step2Media: MediaItem = {
+  let step2Media: MediaItem;
+  $: step2Media = {
     id: 'video-3',
-    title: 'PyTune Tuner',
+    title: $t('how.media.original1'),
     type: 'video',
     url: 'https://youtu.be/mEOgLIMPfr4',
     lang: 'EN'
   };
-  const step3Media: MediaItem = {
+  let step3Media: MediaItem;
+  $: step3Media = {
     id: 'video-5.1',
-    title: 'PyTune ID-Pro',
+    title: $t('how.media.original2'),
     type: 'video',
     url: 'https://youtu.be/m_zckiJWZVY',
     lang: 'EN'
   };
 
   // Section pédagogique — contenus en français uniquement (pas de version anglaise vide)
-  const learnItems: MediaItem[] = [
+  $: learnItems = [
     {
       id: 'video-7',
-      title: 'L’art de l’accord du piano',
+      title: $t('how.media.original3'),
       type: 'video',
       url: 'https://youtu.be/LkgOlQ6snlw',
       lang: 'FR'
     },
     {
       id: 'video-8',
-      title: 'La stabilité de l’accord',
+      title: $t('how.media.original4'),
       type: 'video',
       url: 'https://youtu.be/MylaWB1-mTI',
       lang: 'FR'
     },
     {
       id: 'video-6',
-      title: 'Ce que contient une seule note',
+      title: $t('how.media.original5'),
       type: 'video',
       url: 'https://youtu.be/v4p3iNtuzEs',
       lang: 'FR'
     },
     {
       id: 'video-4',
-      title: 'La science cachée du piano',
+      title: $t('how.media.original6'),
       type: 'video',
       url: 'https://youtu.be/1Ys0bgE7zq8',
       lang: 'FR'
     },
     {
       id: 'video-13',
-      title: 'L’art de l’accordage',
+      title: $t('how.media.original7'),
       type: 'video',
       url: 'https://youtu.be/cnV3zAqj4X4',
       lang: 'FR'
     }
-  ];
+  ] satisfies MediaItem[];
 </script>
 
 <!-- HEADER -->
@@ -153,7 +156,7 @@
         type="button"
         class="media-card w-full rounded-2xl border border-white/10 bg-white/5 backdrop-blur-xl p-2 hover:border-[#1fb6ff] transition cursor-pointer text-left"
         on:click={() => openMedia(step1Media)}
-        aria-label={`Open ${step1Media.title}`}
+        aria-label={$t('how.media.open', { title: step1Media.title, language: $t('how.media.' + step1Media.lang) })}
       >
         <div class="aspect-video rounded-lg bg-black/50 overflow-hidden">
           <div class="media-preview">
@@ -168,6 +171,7 @@
             <span class="play-badge" aria-hidden="true">▶</span>
           </div>
         </div>
+      <span class="block mt-2 text-sm text-[#F4E8C2]">{step1Media.title} · {$t('how.media.' + step1Media.lang)}</span>
       </button>
     </div>
   </div>
@@ -188,7 +192,7 @@
         type="button"
         class="media-card w-full rounded-2xl border border-white/10 bg-white/5 backdrop-blur-xl p-2 hover:border-[#1fb6ff] transition cursor-pointer text-left"
         on:click={() => openMedia(step2Media)}
-        aria-label={`Open ${step2Media.title}`}
+        aria-label={$t('how.media.open', { title: step2Media.title, language: $t('how.media.' + step2Media.lang) })}
       >
         <div class="aspect-video rounded-lg bg-black/50 overflow-hidden">
           <div class="media-preview">
@@ -203,6 +207,7 @@
             <span class="play-badge" aria-hidden="true">▶</span>
           </div>
         </div>
+      <span class="block mt-2 text-sm text-[#F4E8C2]">{step2Media.title} · {$t('how.media.' + step2Media.lang)}</span>
       </button>
     </div>
   </div>
@@ -236,7 +241,7 @@
         type="button"
         class="media-card w-full rounded-2xl border border-white/10 bg-white/5 backdrop-blur-xl p-2 hover:border-[#1fb6ff] transition cursor-pointer text-left"
         on:click={() => openMedia(step3Media)}
-        aria-label={`Open ${step3Media.title}`}
+        aria-label={$t('how.media.open', { title: step3Media.title, language: $t('how.media.' + step3Media.lang) })}
       >
         <div class="aspect-video rounded-lg bg-black/50 overflow-hidden">
           <div class="media-preview">
@@ -251,6 +256,7 @@
             <span class="play-badge" aria-hidden="true">▶</span>
           </div>
         </div>
+      <span class="block mt-2 text-sm text-[#F4E8C2]">{step3Media.title} · {$t('how.media.' + step3Media.lang)}</span>
       </button>
     </div>
   </div>
@@ -286,7 +292,7 @@
         type="button"
         class="media-card rounded-2xl border border-white/10 bg-white/5 backdrop-blur-xl p-4 hover:border-[#1fb6ff] transition cursor-pointer text-left"
         on:click={() => openMedia(item)}
-        aria-label={`Open ${item.title}`}
+        aria-label={$t('how.media.open', { title: item.title, language: $t('how.media.' + item.lang) })}
       >
 
         <div class="aspect-video rounded-lg bg-black/50 flex items-center justify-center overflow-hidden">
@@ -305,7 +311,7 @@
 
         <div class="mt-4">
           <h3 class="text-[#F4E8C2] text-sm font-medium">
-            {item.title}
+            {item.title} · {$t('how.media.' + item.lang)}
           </h3>
         </div>
 
@@ -360,7 +366,7 @@
     >
       <!-- Header -->
       <div class="absolute top-0 left-0 right-0 h-12 bg-black/60 backdrop-blur flex items-center justify-between px-4 z-10">
-        <div class="text-[#F4E8C2] text-sm truncate">{activeMedia.title}</div>
+        <div class="text-[#F4E8C2] text-sm truncate">{activeMedia.title} · {$t('how.media.' + activeMedia.lang)}</div>
         <button
           class="text-[#F4E8C2]/80 hover:text-white text-sm px-3 py-1 rounded bg-white/10"
           on:click={closeModal}

@@ -17,7 +17,24 @@
   "same": {
     "plans.indy.solo.name": "Nom de formule",
     "plans.indy.multi.name": "Nom de formule",
-    "plans.indy.solo.scale": "Même mot dans les deux langues"
+    "plans.indy.solo.scale": "Même mot dans les deux langues",
+    "how.media.original0": "Titre original de la vidéo",
+    "how.media.original1": "Titre original de la vidéo",
+    "how.media.original2": "Titre original de la vidéo",
+    "how.media.original3": "Titre original de la vidéo",
+    "how.media.original4": "Titre original de la vidéo",
+    "how.media.original5": "Titre original de la vidéo",
+    "how.media.original6": "Titre original de la vidéo",
+    "how.media.original7": "Titre original de la vidéo"
   },
-  "originals": []
+  "originals": [
+    "PyTune ID",
+    "PyTune Tuner",
+    "PyTune ID-Pro",
+    "L’art de l’accord du piano",
+    "La stabilité de l’accord",
+    "Ce que contient une seule note",
+    "La science cachée du piano",
+    "L’art de l’accordage"
+  ]
 }

@@ -1051,6 +1051,19 @@
       "title": "Commencez par identifier votre piano.",
       "cta": "Identifier mon piano",
       "reassurance": "Votre premier piano est gratuit — pour toujours."
+    },
+    "media": {
+      "open": "Ouvrir {title} ({language})",
+      "EN": "En anglais",
+      "FR": "En français",
+      "original0": "PyTune ID",
+      "original1": "PyTune Tuner",
+      "original2": "PyTune ID-Pro",
+      "original3": "L’art de l’accord du piano",
+      "original4": "La stabilité de l’accord",
+      "original5": "Ce que contient une seule note",
+      "original6": "La science cachée du piano",
+      "original7": "L’art de l’accordage"
     }
   },
   "schools": {
