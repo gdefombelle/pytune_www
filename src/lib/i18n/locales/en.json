@@ -726,7 +726,15 @@
     "tabs": {
       "indy": "Indy",
       "pro": "Professionals",
-      "community": "Community"
+      "community": "Community",
+      "label": "Plans tabs",
+      "ownersIntro": "Personal piano care, at your pace.",
+      "proIntro": "Professional tools for real-world piano work.",
+      "communityIntro": "Supporting shared instruments and collective spaces.",
+      "workshops": "Technicians & Workshops",
+      "schools": "Schools & Conservatories",
+      "workshopsIntro": "Independent technicians, workshops and growing professional practices.",
+      "schoolsIntro": "Shared access, structured follow-up and pedagogical environments."
     },
     "indy": {
       "intro": "For owners and enthusiasts. Caring for your piano, at your pace.",
@@ -741,7 +749,9 @@
         "feat3": "Full history of your instrument",
         "feat4": "Share your reports with a professional",
         "feat5": "Maintenance guidance",
-        "cta": "Start free"
+        "cta": "Start free",
+        "strip": "HOME",
+        "persona": "👤 You are a piano owner curious to discover PyTune."
       },
       "multi": {
         "name": "Indy Multi",
@@ -751,8 +761,11 @@
         "feat1": "Everything in Indy Solo, for three pianos",
         "feat2": "Detailed PDF reports",
         "feat3": "Tuning assistant",
-        "cta": "Choose Indy Multi"
-      }
+        "cta": "Choose Indy Multi",
+        "strip": "INDY PLANS",
+        "persona": "🎹 You are an independent musician or piano lover exploring your sound."
+      },
+      "view": "View Indy Plans"
     },
     "pro": {
       "intro": "For tuners, technicians and workshops. Qualified requests, and clients who come back.",
@@ -763,7 +776,9 @@
         "tagline": "Time enough to see what PyTune brings you.",
         "feat1": "All Pro features",
         "feat2": "No credit card",
-        "cta": "Start free trial"
+        "cta": "Start free trial",
+        "strip": "PRO STARTER",
+        "persona": "🎓 You are a piano technician exploring PyTune before growing your professional activity."
       },
       "main": {
         "badge": "MOST CHOSEN",
@@ -774,7 +789,10 @@
         "feat3": "Full history per instrument",
         "feat4": "Reports under your brand and colours",
         "feat5": "Local visibility on PyTune",
-        "cta": "Create my professional account"
+        "cta": "Create my professional account",
+        "strip": "PRO FULL ACCESS",
+        "persona": "🧰 You are a piano technician, teacher or workshop professional who wants the full PyTune experience from day one.",
+        "price": "€5/month or €45/year"
       },
       "enterprise": {
         "name": "Enterprise",
@@ -784,8 +802,12 @@
         "feat2": "Fleet tracking at scale, across all your sites",
         "feat3": "A platform under your brand",
         "feat4": "Integration with your own tools",
-        "cta": "Let’s talk about your project"
-      }
+        "cta": "Let’s talk about your project",
+        "networks": "Networks & brands",
+        "persona": "🌍 You support a premium piano brand, a dealer network or institutional partners and want a more consistent service experience around the instrument.",
+        "view": "View Enterprise"
+      },
+      "view": "Discover Pro"
     },
     "compare": {
       "cta": "Compare all plans",
@@ -800,6 +822,56 @@
     "footer": {
       "title": "More than tuning — PyTune looks after your piano.",
       "body": "Precision diagnosis, instrument memory and expert guidance, in one place."
+    },
+    "partners": "PARTNERS",
+    "school": {
+      "strip": "EDUCATION",
+      "access": "Shared access",
+      "persona": "🏫 You manage teachers, rooms and student instruments in a structured music environment.",
+      "price": "From €19/month",
+      "tagline": "Built for pedagogy, shared pianos and multi-user access.",
+      "workspace": "Shared team workspace",
+      "history": "Instrument history per room or class",
+      "diagnosis": "Diagnosis & tuning follow-up",
+      "reports": "Branded school reports",
+      "team": "Teacher / technician collaboration",
+      "contact": "Talk to us"
+    },
+    "conservatory": {
+      "strip": "CONSERVATORY",
+      "level": "Advanced",
+      "persona": "🎹 You operate a larger institution with many pianos, multiple stakeholders and reporting needs.",
+      "price": "Custom / annual",
+      "tagline": "For conservatories, academies and structured multi-site programs.",
+      "included": "Everything in Studio / School",
+      "sites": "Multi-site support",
+      "roles": "Advanced role management",
+      "support": "Priority support & onboarding",
+      "export": "White-label / institutional exports",
+      "contact": "Contact sales"
+    },
+    "education": {
+      "persona": "🌍 For large institutions, networks and advanced deployments.",
+      "price": "Custom pricing",
+      "dedicated": "Dedicated environment",
+      "organization": "Advanced organization management",
+      "integration": "API / integration options",
+      "branding": "Institutional branding",
+      "support": "Deployment support",
+      "contact": "Discuss project"
+    },
+    "community": {
+      "strip": "COMMUNITY",
+      "name": "⛪ Church & Community",
+      "persona": "🎵 You are a church, choir, or community group keeping pianos alive for worship and harmony.",
+      "price": "Free (upon approval)",
+      "tagline": "Faith & Harmony Edition — supporting music in your community.",
+      "pianos": "Unlimited pianos within your venue or organization",
+      "pro": "All Pro tools (diagnosis, reports, dashboard)",
+      "access": "Shared access for directors & volunteers",
+      "privacy": "No ads · respectful data policy",
+      "brand": "Custom faith-based branding available",
+      "view": "Discover Faith & Harmony"
     }
   },
   "discover": {

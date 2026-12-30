@@ -2,7 +2,7 @@
   import { href } from '$lib/i18n/langStore';
   import ComparePlansModal from '$lib/Plans/ComparePlansModal.svelte';
   import { appHref } from '$lib/navigation/origins';
-  import { page } from '$app/state';
+  import { page } from '$app/stores';
   import { goto } from '$app/navigation';
   import { t } from '$lib/i18n/langStore';
   
@@ -14,7 +14,7 @@
   let activeProsTab: ProsSubTab = 'technicians';
 
   $: {
-    const tabParam = page.url.searchParams.get('tab');
+    const tabParam = $page.url.searchParams.get('tab');
     if (tabParam === 'pros' || tabParam === 'owners' || tabParam === 'community') {
       activeTab = tabParam;
     }
@@ -49,7 +49,7 @@
 
       <!-- TABS -->
     <nav class="tabs-wrap">
-        <div class="tabs" role="tablist" aria-label="Plans tabs">
+        <div class="tabs" role="tablist" aria-label={$t('plans.tabs.label')}>
             <button
             type="button"
             class="tab {activeTab === 'owners' ? 'is-active' : ''}"
@@ -80,11 +80,11 @@
 
         <p class="tabs-subtitle">
             {#if activeTab === 'owners'}
-            Personal piano care, at your pace.
+            {$t('plans.tabs.ownersIntro')}
             {:else if activeTab === 'pros'}
-            Professional tools for real-world piano work.
+            {$t('plans.tabs.proIntro')}
             {:else}
-            Supporting shared instruments and collective spaces.
+            {$t('plans.tabs.communityIntro')}
             {/if}
         </p>
                 {#if activeTab === 'pros'}
@@ -94,7 +94,7 @@
                       class="pros-subtab {activeProsTab === 'technicians' ? 'is-active' : ''}"
                       on:click={() => (activeProsTab = 'technicians')}
                     >
-                      Technicians & Workshops
+                      {$t('plans.tabs.workshops')}
                     </button>
 
                     <button
@@ -102,15 +102,15 @@
                       class="pros-subtab {activeProsTab === 'schools' ? 'is-active' : ''}"
                       on:click={() => (activeProsTab = 'schools')}
                     >
-                      Schools & Conservatories
+                      {$t('plans.tabs.schools')}
                     </button>
                   </div>
 
                   <p class="tabs-subtitle tabs-subtitle-pro">
                     {#if activeProsTab === 'technicians'}
-                      Independent technicians, workshops and growing professional practices.
+                      {$t('plans.tabs.workshopsIntro')}
                     {:else}
-                      Shared access, structured follow-up and pedagogical environments.
+                      {$t('plans.tabs.schoolsIntro')}
                     {/if}
                   </p>
                 {/if}
@@ -126,13 +126,13 @@
             <div class="card-inner">
                 <div class="plan-top">
                 <div class="plan-strip plan-strip-free">
-                    <span class="strip-label">HOME</span>
+                    <span class="strip-label">{$t('plans.indy.solo.strip')}</span>
                     <span class="strip-pill">🎁 {$t('plans.indy.solo.badge')}</span>
                 </div>
                 <h2 class="plan-name">{$t('plans.indy.solo.name')}</h2>
                 <p class="plan-scale">{$t('plans.indy.solo.scale')}</p>
                 <p class="plan-persona">
-                    👤 You are a piano owner curious to discover PyTune.
+                    {$t('plans.indy.solo.persona')}
                 </p>
                 <p class="plan-price">{$t('plans.indy.solo.price')}</p>
                 <p class="plan-tagline">
@@ -166,12 +166,12 @@
             <div class="card-inner">
                 <div class="plan-top">
                 <div class="plan-strip">
-                    <span class="strip-label">INDY PLANS</span>
+                    <span class="strip-label">{$t('plans.indy.multi.strip')}</span>
                 </div>
                 <h2 class="plan-name">🎶 {$t('plans.indy.multi.name')}</h2>
                 <p class="plan-scale">{$t('plans.indy.multi.scale')}</p>
                 <p class="plan-persona">
-                    🎹 You are an independent musician or piano lover exploring your sound.
+                    {$t('plans.indy.multi.persona')}
                 </p>
                 <p class="plan-price">{$t('plans.indy.multi.price')}</p>
                 </div>
@@ -182,7 +182,7 @@
                 <li>{$t('plans.indy.multi.feat3')}</li>
                 </ul>
 
-                <a href={$href('/plan-indy')} class="cta">View Indy Plans</a>
+                <a href={$href('/plan-indy')} class="cta">{$t('plans.indy.view')}</a>
             </div>
             </article>
         {/if}
@@ -194,12 +194,12 @@
                     <div class="card-inner">
                       <div class="plan-top">
                         <div class="plan-strip">
-                          <span class="strip-label">PRO STARTER</span>
+                          <span class="strip-label">{$t('plans.pro.starter.strip')}</span>
                           <span class="strip-pill">{$t('plans.pro.starter.badge')}</span>
                         </div>
                         <h2 class="plan-name">🧭 {$t('plans.pro.starter.name')}</h2>
                         <p class="plan-persona">
-                          🎓 You are a piano technician exploring PyTune before growing your professional activity.
+                          {$t('plans.pro.starter.persona')}
                         </p>
                         <p class="plan-price">{$t('plans.pro.starter.price')}</p>
                         <p class="plan-tagline">
@@ -225,14 +225,14 @@
                     <div class="card-inner">
                       <div class="plan-top">
                         <div class="plan-strip plan-strip-pro">
-                          <span class="strip-label">PRO FULL ACCESS</span>
+                          <span class="strip-label">{$t('plans.pro.main.strip')}</span>
                           <span class="strip-pill">{$t('plans.pro.main.badge')}</span>
                         </div>
                         <h2 class="plan-name">🎹 {$t('plans.pro.main.name')}</h2>
                         <p class="plan-persona">
-                          🧰 You are a piano technician, teacher or workshop professional who wants the full PyTune experience from day one.
+                          {$t('plans.pro.main.persona')}
                         </p>
-                        <p class="plan-price">€5/month or €45/year</p>
+                        <p class="plan-price">{$t('plans.pro.main.price')}</p>
                         <p class="plan-tagline">
                           {$t('plans.pro.main.tagline')}
                         </p>
@@ -246,7 +246,7 @@
                         <li>{$t('plans.pro.main.feat5')}</li>
                       </ul>
 
-                      <a href={$href('/plan-pro')} class="cta main-cta">Discover Pro</a>
+                      <a href={$href('/plan-pro')} class="cta main-cta">{$t('plans.pro.view')}</a>
                     </div>
                   </article>
 
@@ -257,12 +257,12 @@
                     <div class="card-inner">
                       <div class="plan-top">
                         <div class="plan-strip plan-strip-enterprise">
-                          <span class="strip-label">PARTNERS</span>
-                          <span class="strip-pill">Networks &amp; brands</span>
+                          <span class="strip-label">{$t('plans.partners')}</span>
+                          <span class="strip-pill">{$t('plans.pro.enterprise.networks')}</span>
                         </div>
                         <h2 class="plan-name">🏢 {$t('plans.pro.enterprise.name')}</h2>
                         <p class="plan-persona plan-persona-blue">
-                          🌍 You support a premium piano brand, a dealer network or institutional partners and want a more consistent service experience around the instrument.
+                          {$t('plans.pro.enterprise.persona')}
                         </p>
                         <p class="plan-price">{$t('plans.pro.enterprise.price')}</p>
                         <p class="plan-tagline">
@@ -277,7 +277,7 @@
                         <li>{$t('plans.pro.enterprise.feat4')}</li>
                       </ul>
 
-                      <a href={$href('/plan-enterprise')} class="cta">View Enterprise</a>
+                      <a href={$href('/plan-enterprise')} class="cta">{$t('plans.pro.enterprise.view')}</a>
                     </div>
                   </article>
                 {/if}
@@ -290,28 +290,28 @@
                     <div class="card-inner">
                       <div class="plan-top">
                         <div class="plan-strip plan-strip-schools">
-                          <span class="strip-label">EDUCATION</span>
-                          <span class="strip-pill">Shared access</span>
+                          <span class="strip-label">{$t('plans.school.strip')}</span>
+                          <span class="strip-pill">{$t('plans.school.access')}</span>
                         </div>
                         <h2 class="plan-name">🎼 Studio / School</h2>
                         <p class="plan-persona plan-persona-schools">
-                          🏫 You manage teachers, rooms and student instruments in a structured music environment.
+                          {$t('plans.school.persona')}
                         </p>
-                        <p class="plan-price">From €19/month</p>
+                        <p class="plan-price">{$t('plans.school.price')}</p>
                         <p class="plan-tagline">
-                          Built for pedagogy, shared pianos and multi-user access.
+                          {$t('plans.school.tagline')}
                         </p>
                       </div>
 
                       <ul class="features">
-                        <li>Shared team workspace</li>
-                        <li>Instrument history per room or class</li>
-                        <li>Diagnosis &amp; tuning follow-up</li>
-                        <li>Branded school reports</li>
-                        <li>Teacher / technician collaboration</li>
+                        <li>{$t('plans.school.workspace')}</li>
+                        <li>{$t('plans.school.history')}</li>
+                        <li>{$t('plans.school.diagnosis')}</li>
+                        <li>{$t('plans.school.reports')}</li>
+                        <li>{$t('plans.school.team')}</li>
                       </ul>
 
-                      <a href={$href('/contacts/enterprise')} class="cta main-cta">Talk to us</a>
+                      <a href={$href('/contacts/enterprise')} class="cta main-cta">{$t('plans.school.contact')}</a>
                     </div>
                   </article>
 
@@ -322,28 +322,28 @@
                     <div class="card-inner">
                       <div class="plan-top">
                         <div class="plan-strip plan-strip-conservatory">
-                          <span class="strip-label">CONSERVATORY</span>
-                          <span class="strip-pill">Advanced</span>
+                          <span class="strip-label">{$t('plans.conservatory.strip')}</span>
+                          <span class="strip-pill">{$t('plans.conservatory.level')}</span>
                         </div>
                         <h2 class="plan-name">🎓 Conservatory+</h2>
                         <p class="plan-persona plan-persona-schools">
-                          🎹 You operate a larger institution with many pianos, multiple stakeholders and reporting needs.
+                          {$t('plans.conservatory.persona')}
                         </p>
-                        <p class="plan-price">Custom / annual</p>
+                        <p class="plan-price">{$t('plans.conservatory.price')}</p>
                         <p class="plan-tagline">
-                          For conservatories, academies and structured multi-site programs.
+                          {$t('plans.conservatory.tagline')}
                         </p>
                       </div>
 
                       <ul class="features">
-                        <li>Everything in Studio / School</li>
-                        <li>Multi-site support</li>
-                        <li>Advanced role management</li>
-                        <li>Priority support &amp; onboarding</li>
-                        <li>White-label / institutional exports</li>
+                        <li>{$t('plans.conservatory.included')}</li>
+                        <li>{$t('plans.conservatory.sites')}</li>
+                        <li>{$t('plans.conservatory.roles')}</li>
+                        <li>{$t('plans.conservatory.support')}</li>
+                        <li>{$t('plans.conservatory.export')}</li>
                       </ul>
 
-                      <a href={$href('/contacts/enterprise')} class="cta">Contact sales</a>
+                      <a href={$href('/contacts/enterprise')} class="cta">{$t('plans.conservatory.contact')}</a>
                     </div>
                   </article>
 
@@ -354,24 +354,24 @@
                     <div class="card-inner">
                       <div class="plan-top">
                         <div class="plan-strip plan-strip-enterprise">
-                          <span class="strip-label">PARTNERS</span>
+                          <span class="strip-label">{$t('plans.partners')}</span>
                         </div>
                         <h2 class="plan-name">🏢 Education Enterprise</h2>
                         <p class="plan-persona plan-persona-blue">
-                          🌍 For large institutions, networks and advanced deployments.
+                          {$t('plans.education.persona')}
                         </p>
-                        <p class="plan-price">Custom pricing</p>
+                        <p class="plan-price">{$t('plans.education.price')}</p>
                       </div>
 
                       <ul class="features">
-                        <li>Dedicated environment</li>
-                        <li>Advanced organization management</li>
-                        <li>API / integration options</li>
-                        <li>Institutional branding</li>
-                        <li>Deployment support</li>
+                        <li>{$t('plans.education.dedicated')}</li>
+                        <li>{$t('plans.education.organization')}</li>
+                        <li>{$t('plans.education.integration')}</li>
+                        <li>{$t('plans.education.branding')}</li>
+                        <li>{$t('plans.education.support')}</li>
                       </ul>
 
-                      <a href={$href('/contacts/enterprise')} class="cta">Discuss project</a>
+                      <a href={$href('/contacts/enterprise')} class="cta">{$t('plans.education.contact')}</a>
                     </div>
                   </article>
                 {/if}
@@ -383,27 +383,27 @@
             <div class="card-inner">
                 <div class="plan-top">
                 <div class="plan-strip plan-strip-faith">
-                    <span class="strip-label">COMMUNITY</span>
+                    <span class="strip-label">{$t('plans.community.strip')}</span>
                 </div>
-                <h2 class="plan-name">⛪ Church &amp; Community</h2>
+                <h2 class="plan-name">{$t('plans.community.name')}</h2>
                 <p class="plan-persona plan-persona-faith">
-                    🎵 You are a church, choir, or community group keeping pianos alive for worship and harmony.
+                    {$t('plans.community.persona')}
                 </p>
-                <p class="plan-price">Free (upon approval)</p>
+                <p class="plan-price">{$t('plans.community.price')}</p>
                 <p class="plan-tagline">
-                    Faith &amp; Harmony Edition — supporting music in your community.
+                    {$t('plans.community.tagline')}
                 </p>
                 </div>
 
                 <ul class="features">
-                <li>Unlimited pianos within your venue or organization</li>
-                <li>All Pro tools (diagnosis, reports, dashboard)</li>
-                <li>Shared access for directors &amp; volunteers</li>
-                <li>No ads · respectful data policy</li>
-                <li>Custom faith-based branding available</li>
+                <li>{$t('plans.community.pianos')}</li>
+                <li>{$t('plans.community.pro')}</li>
+                <li>{$t('plans.community.access')}</li>
+                <li>{$t('plans.community.privacy')}</li>
+                <li>{$t('plans.community.brand')}</li>
                 </ul>
 
-                <a href={$href('/plan-faith')} class="cta faith-cta">Discover Faith &amp; Harmony</a>
+                <a href={$href('/plan-faith')} class="cta faith-cta">{$t('plans.community.view')}</a>
             </div>
             </article>
         {/if}

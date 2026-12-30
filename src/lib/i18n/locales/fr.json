@@ -726,7 +726,15 @@
     "tabs": {
       "indy": "Indy",
       "pro": "Professionnels",
-      "community": "Communautés"
+      "community": "Communautés",
+      "label": "Choix des formules",
+      "ownersIntro": "Prenez soin de votre piano à votre rythme.",
+      "proIntro": "Des outils professionnels adaptés au travail sur le terrain.",
+      "communityIntro": "Pour les pianos partagés et les lieux qui les accueillent.",
+      "workshops": "Techniciens et ateliers",
+      "schools": "Écoles et conservatoires",
+      "workshopsIntro": "Pour les techniciens indépendants, les ateliers et les professionnels qui développent leur activité.",
+      "schoolsIntro": "Des accès partagés et un suivi adapté à l’enseignement."
     },
     "indy": {
       "intro": "Pour les propriétaires et les passionnés. Le soin de votre piano, à votre rythme.",
@@ -741,7 +749,9 @@
         "feat3": "Historique complet de votre instrument",
         "feat4": "Partage de vos rapports avec un professionnel",
         "feat5": "Conseils d’entretien",
-        "cta": "Commencer gratuitement"
+        "cta": "Commencer gratuitement",
+        "strip": "À LA MAISON",
+        "persona": "👤 Vous avez un piano et souhaitez découvrir PyTune."
       },
       "multi": {
         "name": "Indy Multi",
@@ -751,8 +761,11 @@
         "feat1": "Tout Indy Solo, pour trois pianos",
         "feat2": "Rapports PDF détaillés",
         "feat3": "Assistant d’accordage",
-        "cta": "Choisir Indy Multi"
-      }
+        "cta": "Choisir Indy Multi",
+        "strip": "FORMULES INDY",
+        "persona": "🎹 Musicien indépendant ou amateur de piano, vous cherchez votre son."
+      },
+      "view": "Voir les formules Indy"
     },
     "pro": {
       "intro": "Pour les accordeurs, techniciens et ateliers. Des demandes qualifiées, et des clients qui reviennent.",
@@ -763,7 +776,9 @@
         "tagline": "Le temps de voir ce que PyTune vous apporte.",
         "feat1": "Toutes les fonctions Pro",
         "feat2": "Sans carte bancaire",
-        "cta": "Essayer gratuitement"
+        "cta": "Essayer gratuitement",
+        "strip": "PRO DÉCOUVERTE",
+        "persona": "🎓 Vous êtes technicien et souhaitez découvrir PyTune avant de développer votre activité."
       },
       "main": {
         "badge": "LE PLUS CHOISI",
@@ -774,7 +789,10 @@
         "feat3": "Historique complet par instrument",
         "feat4": "Rapports à votre marque et à vos couleurs",
         "feat5": "Visibilité locale sur PyTune",
-        "cta": "Créer mon compte professionnel"
+        "cta": "Créer mon compte professionnel",
+        "strip": "ACCÈS PRO COMPLET",
+        "persona": "🧰 Technicien, professeur ou artisan en atelier, vous souhaitez utiliser toutes les fonctions de PyTune dès le premier jour.",
+        "price": "5 €/mois ou 45 €/an"
       },
       "enterprise": {
         "name": "Entreprise",
@@ -784,8 +802,12 @@
         "feat2": "Suivi de parc à l’échelle, sur tous vos sites",
         "feat3": "Plateforme à votre marque",
         "feat4": "Intégration à vos outils",
-        "cta": "Parlons de votre projet"
-      }
+        "cta": "Parlons de votre projet",
+        "networks": "Réseaux et marques",
+        "persona": "🌍 Vous accompagnez une marque de pianos haut de gamme, un réseau de revendeurs ou des institutions. Vous souhaitez offrir la même qualité de service pour chaque piano.",
+        "view": "Voir la formule Entreprise"
+      },
+      "view": "Découvrir Pro"
     },
     "compare": {
       "cta": "Comparer toutes les formules",
@@ -800,6 +822,56 @@
     "footer": {
       "title": "Plus qu’un accordage — PyTune veille sur votre piano.",
       "body": "Diagnostic de précision, mémoire de l’instrument et conseil d’expert, au même endroit."
+    },
+    "partners": "PARTENAIRES",
+    "school": {
+      "strip": "ENSEIGNEMENT",
+      "access": "Accès partagé",
+      "persona": "🏫 Vous gérez les salles, les instruments des élèves et l’équipe enseignante d’un établissement musical.",
+      "price": "À partir de 19 €/mois",
+      "tagline": "Pour enseigner à plusieurs et partager les pianos.",
+      "workspace": "Espace de travail partagé",
+      "history": "Historique par salle ou par classe",
+      "diagnosis": "Suivi des diagnostics et des accordages",
+      "reports": "Rapports aux couleurs de l’école",
+      "team": "Collaboration entre professeurs et techniciens",
+      "contact": "Nous contacter"
+    },
+    "conservatory": {
+      "strip": "CONSERVATOIRE",
+      "level": "Avancé",
+      "persona": "🎹 Vous gérez un grand établissement, avec de nombreux pianos, plusieurs intervenants et des bilans à établir.",
+      "price": "Sur mesure, à l’année",
+      "tagline": "Pour les conservatoires, les académies et les formations réparties sur plusieurs sites.",
+      "included": "Tout ce que comprend Studio / School",
+      "sites": "Gestion de plusieurs sites",
+      "roles": "Gestion avancée des rôles",
+      "support": "Assistance et accompagnement prioritaires",
+      "export": "Exports en marque blanche ou aux couleurs de l’établissement",
+      "contact": "Contacter le service commercial"
+    },
+    "education": {
+      "persona": "🌍 Pour les grands établissements, les réseaux et les déploiements complexes.",
+      "price": "Tarif sur mesure",
+      "dedicated": "Environnement dédié",
+      "organization": "Gestion avancée de l’organisation",
+      "integration": "Options d’intégration et API",
+      "branding": "Personnalisation aux couleurs de l’établissement",
+      "support": "Aide à la mise en service",
+      "contact": "Parler de votre projet"
+    },
+    "community": {
+      "strip": "VIE ASSOCIATIVE",
+      "name": "⛪ Églises et associations",
+      "persona": "🎵 Votre église, votre chorale ou votre association entretient des pianos pour les offices et la pratique musicale.",
+      "price": "Gratuit sur demande, après accord",
+      "tagline": "L’édition Faith & Harmony soutient la musique dans votre communauté.",
+      "pianos": "Pianos illimités dans votre établissement ou association",
+      "pro": "Tous les outils Pro (diagnostic, rapports, tableau de bord)",
+      "access": "Accès partagé pour les responsables et les bénévoles",
+      "privacy": "Sans publicité, dans le respect de vos données",
+      "brand": "Personnalisation possible aux couleurs de votre communauté",
+      "view": "Découvrir Faith & Harmony"
     }
   },
   "discover": {
