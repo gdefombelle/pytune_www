@@ -1,9 +1,14 @@
+<script lang="ts">
+  import { lang, t } from '$lib/i18n/langStore';
+</script>
+
 <section class="legal-page">
-  <h1>Privacy policy</h1>
-  <p>The current PyTune privacy policy is available in the official document below.</p>
+  <h1>{$t('seo.privacy.title')}</h1>
+  <p>{$t('contacts.legal.privacy')}</p>
   <a class="document-link" href="/documents/PyTune_Privacy_Policy_English.pdf" target="_blank" rel="noopener noreferrer">
-    Open the privacy policy (PDF)
+    {$t('contacts.legal.openPrivacy')}
   </a>
+  {#if $lang !== 'en'}<span> ({$t('contacts.legal.language')})</span>{/if}
 </section>
 
 <style>

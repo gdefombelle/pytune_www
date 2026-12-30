@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '$lib/i18n/langStore';
   import { lang } from '$lib/i18n/langStore';
   import { get } from 'svelte/store';
   import { joinCommunityRequest } from '../../../services/contactService';
@@ -38,7 +39,7 @@ let numberOfPianos = '';
 
     // 1. Validation du téléphone avant envoi
     if (phone && !isPhoneValid) {
-        error = "Numéro de téléphone invalide.";
+        error = 'contacts.phoneError';
         return;
     }
 
@@ -89,7 +90,7 @@ let numberOfPianos = '';
       submitted = true;
 
     } catch (e) {
-      error = 'Something went wrong.';
+      error = 'contacts.error';
     } finally {
       loading = false;
     }
@@ -102,64 +103,60 @@ let numberOfPianos = '';
     {#if !submitted}
       <div class="hero">
         <h1>
-          Supporting Music in Communities
+          {$t('contacts.community.title')}
         </h1>
 
         <p class="hero-sub">
-          PyTune offers churches, choirs and nonprofit organizations
-          access to all major professional features —
-          freely provided for community use, within reasonable needs.
+          {$t('contacts.community.intro')}
         </p>
       </div>
 
       <div class="collab-note">
         <p>
-          We are also happy, if appropriate, to reference your concerts
-          or initiatives on our community page.
+          {$t('contacts.community.events')}
         </p>
 
         <p class="collab-soft">
-          Entirely optional — never required.
+          {$t('contacts.community.optional')}
         </p>
       </div>
 
       <p class="foundation-note">
-        We believe that music in communities deserves
-        the highest level of care and respect.
+        {$t('contacts.community.belief')}
       </p>
 
       <div class="form">
 
         <div class="grid">
-          <input placeholder="Your name"
+          <input placeholder={$t('contacts.name')}
             bind:value={name} required />
 
           <input type="email"
-            placeholder="Email address"
+            placeholder={$t('contacts.email')}
             bind:value={email} required />
         </div>
 
-        <input placeholder="Organization name"
+        <input placeholder={$t('contacts.organization')}
           bind:value={organization} required />
 
         <select bind:value={orgType}>
-          <option value="">Select organization type</option>
-          <option value="church">Church</option>
-          <option value="choir">Choir</option>
-          <option value="school">Music School</option>
-          <option value="nonprofit">Nonprofit</option>
-          <option value="other">Other</option>
+          <option value="">{$t('contacts.type')}</option>
+          <option value="church">{$t('contacts.church')}</option>
+          <option value="choir">{$t('contacts.choir')}</option>
+          <option value="school">{$t('contacts.school')}</option>
+          <option value="nonprofit">{$t('contacts.nonprofit')}</option>
+          <option value="other">{$t('contacts.other')}</option>
         </select>
         <div class="grid">
         <input
-          placeholder="Official website (optional)"
+          placeholder={$t('contacts.website')}
           bind:value={orgWebsite}
         />
 
         <input
           type="number"
           min="1"
-          placeholder="Number of locations"
+          placeholder={$t('contacts.locations')}
           bind:value={numberOfLocations}
         />
       </div>
@@ -168,18 +165,18 @@ let numberOfPianos = '';
         <input
           type="number"
           min="1"
-          placeholder="Approximate number of pianos"
+          placeholder={$t('contacts.pianos')}
           bind:value={numberOfPianos}
         />
 
         <input
-          placeholder="Instagram / Social media (optional)"
+          placeholder={$t('contacts.instagram')}
           bind:value={instagram}
         />
       </div>
 
       <input
-        placeholder="YouTube or Facebook page (optional)"
+        placeholder={$t('contacts.youtube')}
         bind:value={youtube}
       />
 
@@ -197,7 +194,7 @@ let numberOfPianos = '';
 
         <!-- svelte-ignore element_invalid_self_closing_tag -->
         <textarea
-          placeholder="Tell us about your instruments, venues, number of pianos, musicians involved, and any relevant details."
+          placeholder={$t('contacts.community.message')}
           bind:value={message}
         />
 
@@ -208,8 +205,7 @@ let numberOfPianos = '';
           class="hidden-field"
         />
         <p class="legal-note">
-          Your information will only be used to review your request.
-          We never sell or share contact data.
+          {$t('contacts.privacy')}
         </p>
 
         <button
@@ -217,11 +213,11 @@ let numberOfPianos = '';
           on:click={submit}
           disabled={loading}
         >
-          {loading ? 'Sending...' : 'Request Free Access'}
+          {loading ? $t('contacts.sending') : $t('contacts.community.request')}
         </button>
 
         {#if error}
-          <div class="error">{error}</div>
+          <div class="error">{$t(error)}</div>
         {/if}
 
       </div>
@@ -229,11 +225,11 @@ let numberOfPianos = '';
     {:else}
 
       <h2 class="pytune-card-title">
-        You're on the list ✨
+        {$t('contacts.community.received')}
       </h2>
 
       <p class="pytune-muted">
-        We'll review your request and contact you shortly.
+        {$t('contacts.community.confirmation')}
       </p>
 
     {/if}

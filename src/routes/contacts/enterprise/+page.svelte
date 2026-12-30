@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '$lib/i18n/langStore';
   import { lang } from '$lib/i18n/langStore';
   import { get } from 'svelte/store';
   import { joinEnterpriseRequest } from '../../../services/contactService';
@@ -35,7 +36,7 @@
     if (website) return; // honeypot
 
     if (phone && !isPhoneValid) {
-      error = "Invalid phone number.";
+      error = 'contacts.phoneError';
       return;
     }
 
@@ -89,7 +90,7 @@
       submitted = true;
 
     } catch (e) {
-      error = 'Something went wrong.';
+      error = 'contacts.error';
     } finally {
       loading = false;
     }
@@ -103,28 +104,25 @@
       <!-- HERO -->
       <div class="hero">
         <h1>
-          Enterprise Solutions for Manufacturers, Importers & Distributors
+          {$t('contacts.enterprise.title')}
         </h1>
 
         <p class="hero-sub">
-          Advanced diagnostic, acoustic profiling and fleet-level instrument
-          management tools for manufacturers, importers, distributors
-          and multi-site piano organizations.
+          {$t('contacts.enterprise.intro')}
         </p>
       </div>
 
       <div class="collab-note">
         <p>
-          Built for organizations managing multiple instruments,
-          locations, teams and technical workflows.
+          {$t('contacts.enterprise.audience')}
         </p>
         <p class="collab-soft">
-          Designed for operational visibility. Built for scale.
+          {$t('contacts.enterprise.scale')}
         </p>
       </div>
 
       <p class="foundation-note">
-        We help enterprise piano organizations structure operations, reporting and technical continuity.
+        {$t('contacts.enterprise.support')}
       </p>
 
       <!-- FORM -->
@@ -133,14 +131,14 @@
         <!-- CONTACT -->
         <div class="grid">
           <input
-            placeholder="Your name"
+            placeholder={$t('contacts.name')}
             bind:value={name}
             required
           />
 
           <input
             type="email"
-            placeholder="Email address"
+            placeholder={$t('contacts.email')}
             bind:value={email}
             required
           />
@@ -148,32 +146,32 @@
 
         <!-- ORGANIZATION -->
         <input
-          placeholder="Organization name"
+          placeholder={$t('contacts.organization')}
           bind:value={organization}
           required
         />
 
         <select bind:value={orgType}>
-          <option value="">Select organization type</option>
-          <option value="workshop">Piano Workshop / Atelier</option>
-          <option value="restoration">Restoration Specialist</option>
-          <option value="retailer">Retail Store</option>
-          <option value="wholesaler">Distributor / Wholesaler</option>
-          <option value="manufacturer">Manufacturer</option>
-          <option value="other">Other</option>
+          <option value="">{$t('contacts.type')}</option>
+          <option value="workshop">{$t('contacts.workshop')}</option>
+          <option value="restoration">{$t('contacts.restoration')}</option>
+          <option value="retailer">{$t('contacts.retailer')}</option>
+          <option value="wholesaler">{$t('contacts.wholesaler')}</option>
+          <option value="manufacturer">{$t('contacts.manufacturer')}</option>
+          <option value="other">{$t('contacts.other')}</option>
         </select>
 
         <!-- BUSINESS INFO -->
         <div class="grid">
           <input
-            placeholder="Official website (optional)"
+            placeholder={$t('contacts.website')}
             bind:value={orgWebsite}
           />
 
           <input
             type="number"
             min="1"
-            placeholder="Number of locations"
+            placeholder={$t('contacts.locations')}
             bind:value={numberOfLocations}
           />
         </div>
@@ -182,24 +180,24 @@
           <input
             type="number"
             min="1"
-            placeholder="Approximate number of pianos managed"
+            placeholder={$t('contacts.managedPianos')}
             bind:value={numberOfPianos}
           />
 
           <input
             type="number"
             min="1"
-            placeholder="Team size"
+            placeholder={$t('contacts.teamSize')}
             bind:value={teamSize}
           />
         </div>
 
         <!-- API ACCESS -->
         <select bind:value={apiInterest}>
-          <option value="">Interested in API access?</option>
-          <option value="yes">Yes – integration required</option>
-          <option value="maybe">Possibly in the future</option>
-          <option value="no">No</option>
+          <option value="">{$t('contacts.api')}</option>
+          <option value="yes">{$t('contacts.required')}</option>
+          <option value="maybe">{$t('contacts.maybe')}</option>
+          <option value="no">{$t('contacts.no')}</option>
         </select>
 
         <!-- ADDRESS + PHONE -->
@@ -215,7 +213,7 @@
 
         <!-- MESSAGE -->
         <textarea
-          placeholder="Tell us about your operations: annual instrument volume, services offered (tuning, restoration, resale), diagnostic needs, workflow automation, etc."
+          placeholder={$t('contacts.enterprise.message')}
           bind:value={message}
         ></textarea>
 
@@ -228,8 +226,7 @@
         />
 
         <p class="legal-note">
-          Your information will only be used to review your request.
-          We never sell or share contact data.
+          {$t('contacts.privacy')}
         </p>
 
         <button
@@ -237,11 +234,11 @@
           on:click={submit}
           disabled={loading}
         >
-          {loading ? 'Sending...' : 'Request Enterprise Access'}
+          {loading ? $t('contacts.sending') : $t('contacts.enterprise.request')}
         </button>
 
         {#if error}
-          <div class="error">{error}</div>
+          <div class="error">{$t(error)}</div>
         {/if}
 
       </div>
@@ -251,12 +248,11 @@
       <!-- SUCCESS STATE -->
 
       <h2 class="pytune-card-title">
-        Request received ✔
+        {$t('contacts.enterprise.received')}
       </h2>
 
       <p class="pytune-muted">
-        Our professional solutions team will review your enterprise request
-        and contact you within the next business days.
+        {$t('contacts.enterprise.confirmation')}
       </p>
 
     {/if}

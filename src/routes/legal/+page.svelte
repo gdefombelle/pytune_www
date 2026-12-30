@@ -1,13 +1,14 @@
 <script lang="ts">
+  import { t } from '$lib/i18n/langStore';
   import { href } from '$lib/i18n/langStore';
 </script>
 
 <section class="legal-page">
-  <h1>Legal information</h1>
-  <p>Find the documents that govern the public PyTune website and service.</p>
+  <h1>{$t('seo.legal.title')}</h1>
+  <p>{$t('contacts.legal.body')}</p>
   <div class="links">
-    <a href={$href('/privacy')}>Privacy policy</a>
-    <a href={$href('/terms')}>Terms of service</a>
+    <a href={$href('/privacy')}>{$t('seo.privacy.title')}</a>
+    <a href={$href('/terms')}>{$t('seo.terms.title')}</a>
   </div>
 </section>
 

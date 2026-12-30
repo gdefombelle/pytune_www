@@ -128,6 +128,7 @@ export const joinEnterpriseRequest = async (
 };
 
 export interface InvestorContactRequest {
+  lang: string;
   name: string;
   email: string;
   organization?: string;

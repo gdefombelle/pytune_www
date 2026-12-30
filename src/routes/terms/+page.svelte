@@ -1,9 +1,14 @@
+<script lang="ts">
+  import { lang, t } from '$lib/i18n/langStore';
+</script>
+
 <section class="legal-page">
-  <h1>Terms of service</h1>
-  <p>The current PyTune terms of service are available in the official document below.</p>
+  <h1>{$t('seo.terms.title')}</h1>
+  <p>{$t('contacts.legal.terms')}</p>
   <a class="document-link" href="/documents/PyTune_Terms_of_Service.pdf" target="_blank" rel="noopener noreferrer">
-    Open the terms of service (PDF)
+    {$t('contacts.legal.openTerms')}
   </a>
+  {#if $lang !== 'en'}<span> ({$t('contacts.legal.language')})</span>{/if}
 </section>
 
 <style>

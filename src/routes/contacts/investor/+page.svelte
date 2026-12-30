@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '$lib/i18n/langStore';
   import { lang } from '$lib/i18n/langStore';
   import { get } from 'svelte/store';
   import { joinEnterpriseRequest, sendInvestorContact } from '../../../services/contactService';
@@ -25,6 +26,7 @@ async function submit() {
   try {
     await sendInvestorContact({
       name,
+      lang: $lang,
       email,
       organization,
       role,
@@ -36,7 +38,7 @@ async function submit() {
     submitted = true;
 
   } catch {
-    error = "Something went wrong.";
+    error = 'contacts.error';
   } finally {
     loading = false;
   }
@@ -49,10 +51,9 @@ async function submit() {
     {#if !submitted}
 
       <div class="hero">
-        <h1>Investor Contact</h1>
+        <h1>{$t('contacts.investor.title')}</h1>
         <p class="hero-sub">
-          If you're interested in PyTune’s vision, roadmap, or strategic alignment,
-          we’d be happy to connect and share our current materials.
+          {$t('contacts.investor.intro')}
         </p>
       </div>
 
@@ -61,14 +62,14 @@ async function submit() {
         <!-- CONTACT -->
         <div class="grid">
           <input
-            placeholder="Full name"
+            placeholder={$t('contacts.fullName')}
             bind:value={name}
             required
           />
 
           <input
             type="email"
-            placeholder="Professional email"
+            placeholder={$t('contacts.professionalEmail')}
             bind:value={email}
             required
           />
@@ -77,12 +78,12 @@ async function submit() {
         <!-- ORGANIZATION -->
         <div class="grid">
           <input
-            placeholder="Company / Fund name"
+            placeholder={$t('contacts.fund')}
             bind:value={organization}
           />
 
           <input
-            placeholder="Role / Title"
+            placeholder={$t('contacts.role')}
             bind:value={role}
           />
         </div>
@@ -90,24 +91,23 @@ async function submit() {
         <!-- INVESTMENT PROFILE -->
         <div class="grid">
           <input
-            placeholder="Investment focus (AI, Music, SaaS, DeepTech…)"
+            placeholder={$t('contacts.focus')}
             bind:value={focus}
           />
 
           <input
-            placeholder="Stage (Pre-seed, Seed, Series A...)"
+            placeholder={$t('contacts.stage')}
             bind:value={stage}
           />
         </div>
 
         <textarea
-          placeholder="Tell us about your investment thesis and what you're looking for."
+          placeholder={$t('contacts.investor.message')}
           bind:value={message}
         ></textarea>
 
         <p class="legal-note">
-          Your message is sent directly to the PyTune founders.
-          We do not store investor contact details.
+          {$t('contacts.investor.privacy')}
         </p>
 
         <button
@@ -115,11 +115,11 @@ async function submit() {
           on:click={submit}
           disabled={loading}
         >
-          {loading ? "Sending..." : "Request investor overview"}
+          {loading ? $t('contacts.sending') : $t('contacts.investor.request')}
         </button>
 
         {#if error}
-          <div class="error">{error}</div>
+          <div class="error">{$t(error)}</div>
         {/if}
 
       </div>
@@ -127,12 +127,11 @@ async function submit() {
     {:else}
 
       <h2 class="pytune-card-title">
-        Thank you ✨
+        {$t('contacts.investor.received')}
       </h2>
 
       <p class="pytune-muted">
-        We appreciate your interest.  
-        We'll review your message and get back to you shortly.
+        {$t('contacts.investor.confirmation')}
       </p>
 
     {/if}
