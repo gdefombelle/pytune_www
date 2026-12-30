@@ -9,3 +9,5 @@ export const appOrigin = (
 export function appHref(path: string): string {
   return `${appOrigin}${path.startsWith('/') ? path : `/${path}`}`;
 }
+
+export const pocketOrigin = 'https://pocket.pytune.com';

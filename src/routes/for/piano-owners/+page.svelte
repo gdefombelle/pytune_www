@@ -1,6 +1,7 @@
 <script lang="ts">
+  import { t } from '$lib/i18n/langStore';
   import { href } from '$lib/i18n/langStore';
-  import { appHref } from '$lib/navigation/origins';
+  import { appHref, pocketOrigin } from '$lib/navigation/origins';
 </script>
 
 <div
@@ -29,7 +30,7 @@
         <source srcset="/assets/logo-dog-BEST-FRIEND-GOLD.avif" type="image/avif" />
         <img
           src="/assets/logo-dog-BEST-FRIEND-GOLD.webp"
-          alt="PyTune Logo"
+          alt={$t('for.piano_owners.logo')}
           width="841"
           height="858"
           fetchpriority="high"
@@ -52,17 +53,15 @@
   >
 
     <div class="text-xs tracking-[0.35em] uppercase text-white/60">
-      PYTUNE ™ · FOR PIANO OWNERS
+      {$t('for.piano_owners.hero.badge')}
     </div>
 
     <h1 class="text-3xl md:text-5xl font-semibold leading-tight text-[#F4E8C2]">
-      Take better care of your piano.
+      {$t('for.piano_owners.hero.care')}
     </h1>
 
     <p class="text-lg text-white/85 font-light max-w-[640px]">
-      Identify it. Measure its health. Tune it with guidance —
-      <span class="text-[#a3ffb8] font-semibold">free</span>,
-      and built for real acoustic pianos.
+      {@html $t('for.piano_owners.hero.measure')}
     </p>
 
     <div class="flex flex-col sm:flex-row gap-4 pt-2 justify-center md:justify-start">
@@ -78,7 +77,7 @@
                hover:shadow-[0_0_30px_#2dc34aAA]
                transition font-semibold text-center"
       >
-        Create my free account
+        {$t('for.piano_owners.hero.cta_primary')}
       </a>
 
       <a
@@ -89,12 +88,12 @@
                hover:bg-[#1fb6ff]/20
                transition font-semibold text-center"
       >
-        See how it works
+        {$t('for.piano_owners.hero.how')}
       </a>
     </div>
 
     <div class="text-[12px] text-[#5fd4ff]/90">
-      Free · No credit card · First piano free forever · AI Guided Tuner included
+      {$t('for.piano_owners.hero.free')}
     </div>
 
   </div>
@@ -111,7 +110,7 @@
     </div>
 
     <h2 class="relative text-xl md:text-2xl font-light text-[#F4E8C2]">
-      Three things you can do right now
+      {$t('for.piano_owners.tools.title')}
     </h2>
   </div>
 
@@ -139,16 +138,15 @@
       <div class="relative z-10">
 
         <div class="text-sm tracking-[0.35em] uppercase text-[#1fb6ff] mb-3 font-semibold">
-          Identify
+          {$t('for.piano_owners.tools.identify')}
         </div>
 
         <h3 class="text-2xl font-semibold mb-3 text-[#F4E8C2]">
-          Know what it is.
+          {$t('for.piano_owners.tools.identifyTitle')}
         </h3>
 
         <p class="text-[#F4E8C2]/80 leading-relaxed text-[15px]">
-          Take a few photos. Get brand/model hints, size,
-          and a clean profile you can keep.
+          {$t('for.piano_owners.tools.identifyText')}
         </p>
 
         <div class="mt-6">
@@ -156,7 +154,7 @@
              href={appHref('/piano-identify')}
              target="_blank"
              rel="noopener noreferrer">
-            Try Identify →
+            {$t('for.piano_owners.tools.identifyAction')}
           </a>
         </div>
 
@@ -183,16 +181,15 @@
       <div class="relative z-10">
 
         <div class="text-sm tracking-[0.35em] uppercase text-[#5fd4ff] mb-3 font-semibold">
-          Diagnosis
+          {$t('for.piano_owners.tools.diagnosis')}
         </div>
 
         <h3 class="text-2xl font-semibold mb-3 text-[#F4E8C2]">
-          Measure its health.
+          {$t('for.piano_owners.tools.diagnosisTitle')}
         </h3>
 
         <p class="text-[#F4E8C2]/80 leading-relaxed text-[15px]">
-          Real acoustic measurements: pitch deviation,
-          stability, inharmonicity insights — readable.
+          {$t('for.piano_owners.tools.diagnosisText')}
         </p>
 
         <div class="mt-6">
@@ -200,7 +197,7 @@
              href={appHref('/diag')}
              target="_blank"
              rel="noopener noreferrer">
-            Start a diagnosis →
+            {$t('for.piano_owners.tools.diagnosisAction')}
           </a>
         </div>
 
@@ -227,22 +224,15 @@
       <div class="relative z-10">
 
         <div class="text-sm tracking-[0.35em] uppercase text-[#2dc34a] mb-2 font-semibold">
-          AI Guided Tuner
+          {$t('apps.pocket.tuner')}
         </div>
-
-        <div class="text-[11px] text-[#2dc34a]/80 mb-4 tracking-wide">
-          Included for Indy users
-        </div>
-
         <h3 class="text-2xl font-semibold mb-3 text-[#F4E8C2]">
-          Tune with guidance —
-          <span class="text-[#a3ffb8]">free</span>.
+          {$t('apps.pocket.coming', { pocket: $t('apps.pocket.name') })}
         </h3>
-
-        <p class="text-white/80 leading-relaxed text-[15px]">
-          Step-by-step targets, real-time pitch feedback,
-          and progress tracking — no technical skills required.
-        </p>
+        <a class="text-[#a3ffb8] text-sm font-semibold hover:underline"
+           href={pocketOrigin} target="_blank" rel="noopener noreferrer">
+          {$t('apps.pocket.open', { pocket: $t('apps.pocket.name') })}
+        </a>
 
       </div>
     </div>
@@ -265,12 +255,11 @@
       <div class="relative z-10 text-left">
 
         <h2 class="text-2xl md:text-3xl font-light text-[#F4E8C2] mb-4">
-          You’re not alone with your piano.
+          {$t('for.piano_owners.help.title')}
         </h2>
 
         <p class="text-white/80 max-w-[800px] leading-relaxed text-[15px]">
-          PyTune helps you understand what’s happening — and when you need a professional,
-          you can share your piano’s data and history so they can act fast and accurately.
+          {$t('for.piano_owners.help.body')}
         </p>
 
         <div class="mt-8 flex flex-col sm:flex-row gap-4">
@@ -282,7 +271,7 @@
                   bg-[#2dc34a]/15 border border-[#2dc34a]
                   text-[#a3ffb8] font-semibold
                   hover:bg-[#2dc34a]/25 transition">
-            Create my free account
+            {$t('for.piano_owners.hero.cta_primary')}
           </a>
 
           <a
@@ -290,7 +279,7 @@
             class="px-8 py-3 rounded-md
                   border border-white/15 text-white/75
                   hover:bg-white/5 transition">
-            See plans →
+            {$t('for.piano_owners.help.plans')}
           </a>
         </div>
 

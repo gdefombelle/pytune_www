@@ -57,7 +57,11 @@
         ],
         "cta_primary": "Create my free account",
         "cta_secondary": "See how PyTune works",
-        "footnote": "No credit card required · Cancel anytime · Your first piano is free — forever"
+        "footnote": "No credit card required · Cancel anytime · Your first piano is free — forever",
+        "care": "Take better care of your piano.",
+        "how": "See how it works",
+        "free": "Free · No credit card · First piano free forever",
+        "measure": "Identify it. Measure its health. <span class=\"text-[#a3ffb8] font-semibold\">Free</span>, and built for real acoustic pianos."
       },
       "what": {
         "title": "What PyTune does for your piano",
@@ -133,6 +137,23 @@
           "Optional sharing with technicians, teachers, or advanced users.",
           "Access from all your devices — browser or PyTune app."
         ]
+      },
+      "logo": "PyTune Logo",
+      "tools": {
+        "title": "Three things you can do right now",
+        "identify": "Identify",
+        "identifyTitle": "Know what it is.",
+        "identifyText": "Take a few photos. Get brand/model hints, size, and a clean profile you can keep.",
+        "identifyAction": "Try Identify →",
+        "diagnosis": "Diagnosis",
+        "diagnosisTitle": "Measure its health.",
+        "diagnosisText": "Real acoustic measurements: pitch deviation, stability, inharmonicity insights — readable.",
+        "diagnosisAction": "Start a diagnosis →"
+      },
+      "help": {
+        "title": "You’re not alone with your piano.",
+        "body": "PyTune helps you understand what’s happening — and when you need a professional, you can share your piano’s data and history so they can act fast and accurately.",
+        "plans": "See plans →"
       }
     },
     "technicians": {
@@ -1091,5 +1112,13 @@
     "notFound": "Oops! The page you're looking for doesn't exist.",
     "denied": "Access denied. You're not allowed to see this page.",
     "home": "Go Back Home"
+  },
+  "apps": {
+    "pocket": {
+      "name": "PyTune Pocket",
+      "coming": "The tuner is coming to {pocket}.",
+      "open": "Open {pocket}",
+      "tuner": "Tuner"
+    }
   }
 }

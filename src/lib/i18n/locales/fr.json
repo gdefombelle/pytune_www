@@ -57,7 +57,11 @@
         ],
         "cta_primary": "Créer mon compte gratuit",
         "cta_secondary": "Voir comment fonctionne PyTune",
-        "footnote": "Aucune carte bancaire requise · Résiliation à tout moment · Votre premier piano est gratuit — pour toujours"
+        "footnote": "Aucune carte bancaire requise · Résiliation à tout moment · Votre premier piano est gratuit — pour toujours",
+        "care": "Prenez soin de votre piano.",
+        "how": "Voir comment ça marche",
+        "free": "Gratuit · Sans carte bancaire · Premier piano gratuit à vie",
+        "measure": "Identifiez votre piano acoustique et mesurez son état <span class=\"text-[#a3ffb8] font-semibold\">gratuitement</span>."
       },
       "what": {
         "title": "Ce que PyTune fait pour votre piano",
@@ -133,6 +137,23 @@
           "Partage facultatif avec des techniciens, professeurs ou utilisateurs avancés.",
           "Accès depuis tous vos appareils — navigateur ou application PyTune."
         ]
+      },
+      "logo": "Logo PyTune",
+      "tools": {
+        "title": "Trois possibilités dès aujourd’hui",
+        "identify": "Identification",
+        "identifyTitle": "Faites connaissance avec votre piano.",
+        "identifyText": "Prenez quelques photos. Retrouvez dans une fiche la marque et le modèle probables de votre piano, ainsi que ses dimensions.",
+        "identifyAction": "Essayer l’identification →",
+        "diagnosis": "Diagnostic",
+        "diagnosisTitle": "Mesurez l’état de votre piano.",
+        "diagnosisText": "Des mesures acoustiques faciles à lire pour comprendre les écarts de hauteur, la stabilité de l’accord et l’inharmonicité.",
+        "diagnosisAction": "Lancer un diagnostic →"
+      },
+      "help": {
+        "title": "Vous n’êtes pas seul pour entretenir votre piano.",
+        "body": "PyTune vous aide à comprendre ce qui se passe. Si vous avez besoin d’un professionnel, partagez avec lui les données et l’historique de votre piano pour l’aider à intervenir rapidement et avec précision.",
+        "plans": "Voir les formules →"
       }
     },
     "technicians": {
@@ -1091,5 +1112,13 @@
     "notFound": "Cette page n’existe pas.",
     "denied": "Vous n’avez pas accès à cette page.",
     "home": "Retour à l’accueil"
+  },
+  "apps": {
+    "pocket": {
+      "name": "PyTune Pocket",
+      "coming": "L’accordeur arrive dans {pocket}.",
+      "open": "Ouvrir {pocket}",
+      "tuner": "Accordeur"
+    }
   }
 }
