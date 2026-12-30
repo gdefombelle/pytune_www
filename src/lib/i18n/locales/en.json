@@ -1066,7 +1066,28 @@
         "title": "Remotely",
         "body": "An absent student, a visiting expert, a second site: the session can be followed from anywhere, with nothing to install."
       }
-    }
+    },
+    "label": "PYTUNE ™ · EDUCATION",
+    "title": "Keep every piano ready for students.",
+    "intro": "Fleet monitoring, scheduled reminders, consistent tuning standards and shareable reports — built for schools, conservatories and music departments.",
+    "plans": "See Pro plans",
+    "dashboard": "School Dashboard",
+    "fleet": "Fleet view",
+    "fleetText": "See all instruments at a glance: status, last service, priority, and room/location.",
+    "reminders": "Scheduled reminders",
+    "reminderText": "Automatic follow-ups for tuning & maintenance cycles — per piano, per room, per semester.",
+    "reports": "Reports & continuity",
+    "reportText": "Shareable service reports for administration and teachers, with measurable acoustic data.",
+    "register": "1) Register instruments",
+    "registerText": "Identify pianos (photos + data) and build a clean inventory.",
+    "history": "2) Track service history",
+    "historyText": "Attach diagnostics and tuning sessions, keep everything consistent year to year.",
+    "quality": "3) Keep quality stable",
+    "qualityText": "Reminders + prioritization so practice rooms stay reliable all semester.",
+    "ready": "Ready to manage a piano fleet the pro way?",
+    "readyText": "Start with a few instruments, then scale to the whole school. We’ll add deeper features (multi-user roles, room plans, budgeting reports) as the platform grows.",
+    "contact": "Contact / Pricing",
+    "explore": "Explore School Dashboard"
   },
   "seo": {
     "home": {

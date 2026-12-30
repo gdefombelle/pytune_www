@@ -10,16 +10,15 @@
   <!-- ================= HERO ================= -->
   <section class="max-w-[1400px] mx-auto pt-24 md:pt-32 pb-14 px-6 text-center">
     <p class="text-xs tracking-[0.35em] uppercase text-[#ffd87a]/70 mb-6">
-      PYTUNE ™ · EDUCATION
+      {$t('schools.label')}
     </p>
 
     <h1 class="text-3xl md:text-5xl font-semibold text-[#F4E8C2] leading-tight mb-6">
-      Keep every piano ready for students.
+      {$t('schools.title')}
     </h1>
 
     <p class="text-lg md:text-xl text-[#F4E8C2]/80 font-light max-w-[900px] mx-auto">
-      Fleet monitoring, scheduled reminders, consistent tuning standards and shareable reports —
-      built for schools, conservatories and music departments.
+      {$t('schools.intro')}
     </p>
 
     <div class="mt-10 flex flex-wrap items-center justify-center gap-3">
@@ -28,14 +27,14 @@
         class="rounded-full px-5 py-2 bg-[#ffd87a] text-black font-semibold
                hover:opacity-90 transition"
       >
-        See Pro plans
+        {$t('schools.plans')}
       </a>
       <button
         type="button"
         class="rounded-full px-5 py-2 border border-[#ffd87a]/40 text-[#F4E8C2]
                hover:border-[#ffd87a]/70 hover:bg-black/20 transition cursor-default"
       >
-        School Dashboard
+        {$t('schools.dashboard')}
       </button>
     </div>
   </section>
@@ -46,27 +45,27 @@
       <div class="rounded-3xl p-10 bg-[#020509] border border-[#1a3040]
                   hover:border-[#ffd87a]/60 hover:shadow-[0_0_60px_rgba(255,216,122,0.22)]
                   transition-all duration-500">
-        <h3 class="text-2xl text-[#ffd87a] mb-4 font-medium">Fleet view</h3>
+        <h3 class="text-2xl text-[#ffd87a] mb-4 font-medium">{$t('schools.fleet')}</h3>
         <p class="text-[#F4E8C2]/80 leading-relaxed">
-          See all instruments at a glance: status, last service, priority, and room/location.
+          {$t('schools.fleetText')}
         </p>
       </div>
 
       <div class="rounded-3xl p-10 bg-[#020509] border border-[#1a3040]
                   hover:border-[#ffd87a]/60 hover:shadow-[0_0_60px_rgba(255,216,122,0.22)]
                   transition-all duration-500">
-        <h3 class="text-2xl text-[#ffd87a] mb-4 font-medium">Scheduled reminders</h3>
+        <h3 class="text-2xl text-[#ffd87a] mb-4 font-medium">{$t('schools.reminders')}</h3>
         <p class="text-[#F4E8C2]/80 leading-relaxed">
-          Automatic follow-ups for tuning & maintenance cycles — per piano, per room, per semester.
+          {$t('schools.reminderText')}
         </p>
       </div>
 
       <div class="rounded-3xl p-10 bg-[#020509] border border-[#1a3040]
                   hover:border-[#ffd87a]/60 hover:shadow-[0_0_60px_rgba(255,216,122,0.22)]
                   transition-all duration-500">
-        <h3 class="text-2xl text-[#ffd87a] mb-4 font-medium">Reports & continuity</h3>
+        <h3 class="text-2xl text-[#ffd87a] mb-4 font-medium">{$t('schools.reports')}</h3>
         <p class="text-[#F4E8C2]/80 leading-relaxed">
-          Shareable service reports for administration and teachers, with measurable acoustic data.
+          {$t('schools.reportText')}
         </p>
       </div>
     </div>
@@ -76,28 +75,28 @@
  <section class="max-w-[1100px] mx-auto px-6 pt-10 pb-20">
     <div class="rounded-3xl p-10 bg-black/30 border border-[#1a3040]">
       <div class="text-xs tracking-[0.25em] uppercase text-[#ffd87a]/70 mb-3">
-        How it works
+        {$t('how.header.title')}
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
         <div>
-          <div class="text-[#F4E8C2] font-semibold mb-2">1) Register instruments</div>
+          <div class="text-[#F4E8C2] font-semibold mb-2">{$t('schools.register')}</div>
           <div class="text-[#F4E8C2]/75 leading-relaxed">
-            Identify pianos (photos + data) and build a clean inventory.
+            {$t('schools.registerText')}
           </div>
         </div>
 
         <div>
-          <div class="text-[#F4E8C2] font-semibold mb-2">2) Track service history</div>
+          <div class="text-[#F4E8C2] font-semibold mb-2">{$t('schools.history')}</div>
           <div class="text-[#F4E8C2]/75 leading-relaxed">
-            Attach diagnostics and tuning sessions, keep everything consistent year to year.
+            {$t('schools.historyText')}
           </div>
         </div>
 
         <div>
-          <div class="text-[#F4E8C2] font-semibold mb-2">3) Keep quality stable</div>
+          <div class="text-[#F4E8C2] font-semibold mb-2">{$t('schools.quality')}</div>
           <div class="text-[#F4E8C2]/75 leading-relaxed">
-            Reminders + prioritization so practice rooms stay reliable all semester.
+            {$t('schools.qualityText')}
           </div>
         </div>
       </div>
@@ -136,11 +135,10 @@
                 hover:border-[#ffd87a]/60 hover:shadow-[0_0_60px_rgba(255,216,122,0.18)]
                 transition-all duration-500 text-center">
       <h2 class="text-2xl md:text-3xl font-semibold text-[#F4E8C2] mb-4">
-        Ready to manage a piano fleet the pro way?
+        {$t('schools.ready')}
       </h2>
       <p class="text-[#F4E8C2]/80 max-w-[850px] mx-auto leading-relaxed mb-8">
-        Start with a few instruments, then scale to the whole school. We’ll add deeper features
-        (multi-user roles, room plans, budgeting reports) as the platform grows.
+        {$t('schools.readyText')}
       </p>
 
       <div class="flex flex-wrap items-center justify-center gap-3">
@@ -148,14 +146,14 @@
           href={$href('/plans?tab=pros')}
           class="rounded-full px-5 py-2 bg-[#ffd87a] text-black font-semibold hover:opacity-90 transition"
         >
-          Contact / Pricing
+          {$t('schools.contact')}
         </a>
         <button
           type="button"
           class="rounded-full px-5 py-2 border border-[#ffd87a]/40 text-[#F4E8C2]
                  hover:border-[#ffd87a]/70 hover:bg-black/20 transition cursor-default"
         >
-          Explore School Dashboard
+          {$t('schools.explore')}
         </button>
       </div>
     </div>

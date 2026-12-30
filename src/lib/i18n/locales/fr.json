@@ -1066,7 +1066,28 @@
         "title": "À distance",
         "body": "Un élève empêché, un intervenant extérieur, un second site : la séance se suit d’où que ce soit, sans rien installer."
       }
-    }
+    },
+    "label": "PYTUNE ™ · ENSEIGNEMENT",
+    "title": "Des pianos toujours prêts pour les élèves.",
+    "intro": "Suivi du parc, rappels programmés, critères d’accord communs et rapports à partager. Pour les écoles, les conservatoires et les départements de musique.",
+    "plans": "Voir les formules Pro",
+    "dashboard": "Tableau de bord de l’école",
+    "fleet": "Vue d’ensemble du parc",
+    "fleetText": "Retrouvez en un coup d’œil l’état, la dernière intervention, la priorité et l’emplacement de chaque piano.",
+    "reminders": "Rappels programmés",
+    "reminderText": "Relances automatiques pour l’accordage et l’entretien, par piano, par salle et par semestre.",
+    "reports": "Rapports et continuité du suivi",
+    "reportText": "Partagez avec la direction et les enseignants des rapports d’intervention fondés sur des mesures acoustiques.",
+    "register": "1) Enregistrez vos instruments",
+    "registerText": "Identifiez les pianos à partir de photos et de leurs caractéristiques pour dresser un inventaire précis.",
+    "history": "2) Suivez les interventions",
+    "historyText": "Conservez les diagnostics et les séances d’accordage pour comparer les résultats d’une année à l’autre.",
+    "quality": "3) Maintenez la qualité des instruments",
+    "qualityText": "Les rappels et l’ordre de priorité des interventions vous aident à garder des pianos fiables tout le semestre dans les salles de travail.",
+    "ready": "Prêt à gérer votre parc de pianos comme un professionnel ?",
+    "readyText": "Commencez par quelques instruments, puis étendez le suivi à toute l’école. Nous ajouterons progressivement la gestion des rôles, les plans des salles et les bilans budgétaires.",
+    "contact": "Contact et tarifs",
+    "explore": "Découvrir le tableau de bord de l’école"
   },
   "seo": {
     "home": {
