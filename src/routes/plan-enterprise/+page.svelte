@@ -12,10 +12,10 @@
     <main class="ent-page">
       <!-- HERO -->
       <header class="hero">
-        <p class="eyebrow">PYTUNE · ENTERPRISE</p>
-        <h1 class="title">PyTune for Enterprise</h1>
+        <p class="eyebrow">{$t('enterprisePage.label')}</p>
+        <h1 class="title">{$t('enterprisePage.title')}</h1>
         <p class="tagline">
-          Help your network deliver a more consistent, premium service experience around the instrument.
+          {$t('enterprisePage.intro')}
         </p>
       </header>
 
@@ -27,12 +27,12 @@
           price={$t('plans.pro.enterprise.price')}
 
           badge={{
-            label: 'ENTERPRISE',
-            pill: 'Manufacturers, distributors & service networks',
+            label: $t('plans.pro.enterprise.name'),
+            pill: $t('enterprisePage.pill'),
             accent: 'violet'
           }}
 
-          persona="🌍 You support a premium piano brand, a dealer network or institutional partners and want a more consistent service experience around the instrument."
+          persona={$t('plans.pro.enterprise.persona')}
           tagline={$t('plans.pro.enterprise.tagline')}
 
           features={[
@@ -53,18 +53,18 @@
       <!-- CONNECTED ECOSYSTEM -->
       <section class="ecosystem">
         <div class="eco-inner">
-          <h2>🎹 One platform for brands, partners and service networks</h2>
+          <h2>{$t('enterprisePage.partners')}</h2>
           <p class="intro">
-            PyTune helps manufacturers, importers and premium networks align reports, follow-up and service standards across dealers, technicians and institutional partners.
+            {$t('enterprisePage.partnersBody')}
           </p>
 
           <div class="eco-flow">
             <div class="eco-row">
               <div class="node">
-                <div class="node-label">🎼 Brand</div>
-                <h3>Service identity & standards</h3>
+                <div class="node-label">{$t('enterprisePage.brand')}</div>
+                <h3>{$t('enterprisePage.brandTitle')}</h3>
                 <p>
-                  Define a more consistent service presentation with shared reports, branded communication and network-wide quality expectations.
+                  {$t('enterprisePage.brandBody')}
                 </p>
               </div>
 
@@ -74,20 +74,20 @@
               </div>
 
               <div class="node">
-                <div class="node-label">🏪 Importer / Distributor</div>
-                <h3>Partner coordination</h3>
+                <div class="node-label">{$t('enterprisePage.distributor')}</div>
+                <h3>{$t('enterprisePage.distributorTitle')}</h3>
                 <p>
-                  Support dealers, showrooms and technical partners with a common service layer instead of disconnected tools and ad hoc reporting.
+                  {$t('enterprisePage.distributorBody')}
                 </p>
               </div>
             </div>
 
             <div class="eco-row eco-row-bottom">
               <div class="node">
-                <div class="node-label">🧑‍🔧 Technician / Dealer</div>
-                <h3>Guided service delivery</h3>
+                <div class="node-label">{$t('enterprisePage.dealer')}</div>
+                <h3>{$t('enterprisePage.dealerTitle')}</h3>
                 <p>
-                  Use PyTune workflows, diagnostics and reports to deliver a more professional, traceable and premium service experience.
+                  {$t('enterprisePage.dealerBody')}
                 </p>
               </div>
 
@@ -97,10 +97,10 @@
               </div>
 
               <div class="node">
-                <div class="node-label">🏫 Institution / Client</div>
-                <h3>Better continuity after the sale</h3>
+                <div class="node-label">{$t('enterprisePage.institution')}</div>
+                <h3>{$t('enterprisePage.institutionTitle')}</h3>
                 <p>
-                  Receive clearer reports, structured follow-up and a more coherent service relationship around the instrument over time.
+                  {$t('enterprisePage.institutionBody')}
                 </p>
               </div>
             </div>
@@ -111,30 +111,30 @@
       <!-- PLATFORM / DATA -->
       <section class="platform">
         <div class="platform-inner">
-          <h2>🔒 Enterprise deployment, support and brand-specific options</h2>
+          <h2>{$t('enterprisePage.support')}</h2>
           <p class="platform-intro">
-            Start with service consistency and partner support, then extend into dedicated deployment, security and brand-specific intelligence when needed.
+            {$t('enterprisePage.supportBody')}
           </p>
 
           <div class="platform-grid">
             <div class="item">
-              <h3>Dedicated Environment</h3>
+              <h3>{$t('enterprisePage.dedicated')}</h3>
               <p>
-                Dedicated deployment options are available for brands or networks that need stronger isolation, governance or rollout control.
+                {$t('enterprisePage.dedicatedBody')}
               </p>
             </div>
 
             <div class="item">
-              <h3>Brand-Specific AI</h3>
+              <h3>{$t('enterprisePage.ai')}</h3>
               <p>
-                Connect documentation, guidance and internal knowledge to support more tailored diagnostics, recommendations and service assistance.
+                {$t('enterprisePage.aiBody')}
               </p>
             </div>
 
             <div class="item">
-              <h3>Security & Support</h3>
+              <h3>{$t('enterprisePage.security')}</h3>
               <p>
-                Priority online support, enterprise-grade access policies and deployment options can be aligned with your internal requirements.
+                {$t('enterprisePage.securityBody')}
               </p>
             </div>
           </div>
@@ -144,12 +144,12 @@
       <!-- CTA -->
       <section class="ent-cta">
         <div class="ent-cta-inner">
-          <h2>Let’s build your piano ecosystem together</h2>
+          <h2>{$t('enterprisePage.collaborate')}</h2>
           <p>
-            We work with selected partners to design pilot programs, co-branded service experiences and long-term digital strategies around PyTune.
+            {$t('enterprisePage.collaborateBody')}
           </p>
           <a href={$href('/contacts/enterprise')} class="cta-main">
-            Contact sales
+            {$t('plans.conservatory.contact')}
           </a>
         </div>
       </section>
