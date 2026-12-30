@@ -538,7 +538,7 @@
   <!-- CTA BOTTOM -->
   <section class="relative max-w-[1100px] mx-auto px-6 pb-16 pt-6">
     <div class="relative">
-      <div class="absolute -inset-x-24 -inset-y-20 bg-[radial-gradient(ellipse_at_top_left,rgba(0,0,0,0.65),transparent_70%)] opacity-40 blur-2xl pointer-events-none"></div>
+      <div class="absolute -inset-x-6 xl:-inset-x-24 -inset-y-20 bg-[radial-gradient(ellipse_at_top_left,rgba(0,0,0,0.65),transparent_70%)] opacity-40 blur-2xl pointer-events-none"></div>
 
       <div class="relative z-10 text-left">
         <h2 class="text-2xl md:text-3xl font-light text-[#F4E8C2] mb-4">

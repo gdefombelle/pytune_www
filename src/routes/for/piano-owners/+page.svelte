@@ -247,7 +247,7 @@
     <div class="relative">
 
       <!-- Halo diffus centré sur le texte -->
-      <div class="absolute -inset-x-24 -inset-y-20 
+      <div class="absolute -inset-x-6 xl:-inset-x-24 -inset-y-20 
                   bg-[radial-gradient(ellipse_at_top_left,rgba(0,0,0,0.65),transparent_70%)]
                   opacity-40 blur-2xl pointer-events-none">
       </div>

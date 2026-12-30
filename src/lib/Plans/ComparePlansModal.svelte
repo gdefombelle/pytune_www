@@ -66,6 +66,11 @@
   .close-btn:hover {
     background: #29a856;
   }
+  @media (max-width: 480px) {
+    .modal { padding: 1rem; }
+    table { font-size: 0.8rem; }
+    th, td { padding: 0.5rem 0.25rem; overflow-wrap: anywhere; }
+  }
 </style>
 
 <div class="overlay">
