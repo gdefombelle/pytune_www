@@ -98,7 +98,7 @@
         <div class="flex flex-col sm:flex-row gap-4 pt-2 justify-center md:justify-start">
           <!-- svelte-ignore a11y_invalid_attribute -->
           <a
-            href={appHref('/get-started')}
+            href={appHref('/professionals/register')}
             target="_blank"
             rel="noopener noreferrer"
             class="px-10 py-4 rounded-md
@@ -551,7 +551,7 @@
 
         <div class="mt-8 flex flex-col sm:flex-row gap-4">
           <a
-            href={appHref('/get-started')}
+            href={appHref('/professionals/register')}
             target="_blank"
             rel="noopener noreferrer"
             class="px-8 py-3 rounded-md

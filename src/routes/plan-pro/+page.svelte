@@ -47,7 +47,7 @@
 
           cta={{
             label: $t('plans.pro.main.cta'),
-            href: appHref('/subscribe?plan=pro'),
+            href: appHref('/professionals/register'),
             primary: true
           }}
         />
@@ -154,7 +154,7 @@
           <p>
             {$t('proPage.joinBody')}
           </p>
-          <a href={appHref('/subscribe?plan=pro')} class="cta-main" target="_blank" rel="noopener noreferrer">
+          <a href={appHref('/professionals/register')} class="cta-main" target="_blank" rel="noopener noreferrer">
             {$t('proPage.cta')}
           </a>
         </div>

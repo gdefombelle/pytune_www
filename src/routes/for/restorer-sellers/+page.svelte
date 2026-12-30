@@ -42,7 +42,7 @@
       >
         <!-- svelte-ignore a11y_invalid_attribute -->
         <a
-          href={appHref('/get-started')}
+          href={appHref('/professionals/register')}
           target="_blank"
           rel="noopener noreferrer"
           class="px-10 py-3.5 rounded-xl w-full sm:w-auto
@@ -223,7 +223,7 @@
   <section class="text-center pb-32">
     <!-- svelte-ignore a11y_invalid_attribute -->
     <a
-      href={appHref('/get-started')}
+      href={appHref('/professionals/register')}
       target="_blank"
       rel="noopener noreferrer"
       class="px-12 py-4 rounded-xl bg-[#2dc34a]/15 border border-[#2dc34a]

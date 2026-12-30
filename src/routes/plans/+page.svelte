@@ -212,7 +212,7 @@
                         <li>{$t('plans.pro.starter.feat2')}</li>
                       </ul>
 
-                      <a href={appHref('/subscribe?plan=pro_starter')} class="cta" target="_blank" rel="noopener noreferrer">
+                      <a href={appHref('/professionals/register')} class="cta" target="_blank" rel="noopener noreferrer">
                         {$t('plans.pro.starter.cta')}
                       </a>
                     </div>
