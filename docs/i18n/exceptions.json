@@ -8,7 +8,9 @@
     "🏢 Education Enterprise": "Nom de formule Education Enterprise",
     "PYTUNE ™ · PRO": "Marque PyTune Pro",
     "PYTUNE · INDY": "Marque PyTune Indy",
-    "INDY MULTI": "Nom de formule Indy Multi"
+    "INDY MULTI": "Nom de formule Indy Multi",
+    "PYTUNE · PRO": "Marque PyTune Pro",
+    "PRO+": "Nom de formule Pro+"
   },
   "same": {
     "plans.indy.solo.name": "Nom de formule",

@@ -14,9 +14,9 @@
       <!-- HERO -->
       <header class="hero">
         <p class="eyebrow">PYTUNE · PRO</p>
-        <h1 class="title">The full workspace for piano professionals</h1>
+        <h1 class="title">{$t('proPage.title')}</h1>
         <p class="tagline">
-          Tune, diagnose, report and follow up — with no reduced version and no device lock.
+          {$t('proPage.intro')}
         </p>
       </header>
       
@@ -26,15 +26,15 @@
         <PlanCard
           variant="pricing"
           title={$t('plans.pro.main.name')}
-          price="€5/month or €45/year"
+          price={$t('plans.pro.main.price')}
 
           badge={{
             label: $t('plans.pro.main.badge'),
-            pill: 'Full version · 1 user · all devices',
+            pill: $t('proPage.main'),
             accent: 'gold'
           }}
 
-          persona="🧰 You are a piano technician, teacher or independent professional who wants the full PyTune workspace from day one."
+          persona={$t('proPage.persona')}
           tagline={$t('plans.pro.main.tagline')}
 
           features={[
@@ -55,30 +55,30 @@
         <PlanCard
           variant="pricing"
           title="Pro+"
-          price="From €10/month"
+          price={$t('proPage.price')}
 
           badge={{
             label: 'PRO+',
-            pill: 'Team workspace · seats · shared follow-up',
+            pill: $t('proPage.team'),
             accent: 'violet'
           }}
 
-          persona="🏢 You manage a workshop, studio, shop or school and need shared access, team roles and structured follow-up."
-          tagline="Everything in Pro, built for multiple users."
+          persona={$t('proPage.manager')}
+          tagline={$t('proPage.tagline')}
 
           features={[
-            'Everything in Pro',
-            'Additional users / seats',
-            'Team workspace with role-based permissions',
-            'Shared customer and instrument follow-up',
-            'Organization dashboard and collaborator visibility',
-            'Multi-site / workshop-ready evolution',
-            'Progressive pricing for larger teams',
-            'Priority support'
+            $t('proPage.included'),
+            $t('proPage.seats'),
+            $t('proPage.permissions'),
+            $t('proPage.follow'),
+            $t('proPage.dashboard'),
+            $t('proPage.sites'),
+            $t('proPage.pricing'),
+            $t('indyPage.priority')
           ]}
 
           cta={{
-            label: 'Talk to us',
+            label: $t('plans.school.contact'),
             href: $href('/contacts/enterprise'),
             primary: false
           }}
@@ -88,19 +88,16 @@
       <!-- GROWTH FLOW -->
       <section class="lead-flow">
         <div class="lead-flow-inner">
-          <h2>🚀 More than tuning: PyTune helps you win and keep customers</h2>
+          <h2>{$t('proPage.why')}</h2>
           <p class="flow-intro">
-            PyTune is not just a tuner. It helps you get discovered, build trust, deliver beautiful reports, and create long-term relationships with piano owners.
+            {$t('proPage.whyBody')}
           </p>
 
           <div class="flow-steps">
             <div class="step-card">
-              <div class="step-badge">1️⃣ Owners start with PyTune</div>
-              <h3>Piano owners identify, check or diagnose their instrument</h3>
-              <p>
-                Individuals use <strong>PyTune</strong> to identify their piano, explore its condition,
-                and start understanding tuning or maintenance needs.
-              </p>
+              <div class="step-badge">{$t('proPage.step1')}</div>
+              <h3>{$t('proPage.title1')}</h3>
+              <p>{@html $t('proPage.body1')}</p>
             </div>
 
             <div class="connector">
@@ -109,12 +106,9 @@
             </div>
 
             <div class="step-card">
-              <div class="step-badge">2️⃣ Your expertise becomes visible</div>
-              <h3>Get discovered by relevant piano owners</h3>
-              <p>
-                PyTune can surface your <strong>professional profile, services and listings</strong>
-                to owners looking for help nearby or searching for the right professional.
-              </p>
+              <div class="step-badge">{$t('proPage.step2')}</div>
+              <h3>{$t('proPage.title2')}</h3>
+              <p>{@html $t('proPage.body2')}</p>
             </div>
 
             <div class="connector">
@@ -123,12 +117,9 @@
             </div>
 
             <div class="step-card">
-              <div class="step-badge">3️⃣ You receive qualified context</div>
-              <h3>Better than a simple contact request</h3>
-              <p>
-                Instead of a vague message, you may receive <strong>useful piano context</strong>:
-                identification details, condition clues, diagnostics, and owner intent.
-              </p>
+              <div class="step-badge">{$t('proPage.step3')}</div>
+              <h3>{$t('proPage.title3')}</h3>
+              <p>{@html $t('proPage.body3')}</p>
             </div>
 
             <div class="connector">
@@ -137,12 +128,9 @@
             </div>
 
             <div class="step-card">
-              <div class="step-badge">4️⃣ Deliver a premium customer experience</div>
-              <h3>Beautiful reports, follow-up and trust</h3>
-              <p>
-                Send <strong>clear PDF reports, tuning summaries, piano identification emails,
-                and professional follow-up messages</strong> that strengthen trust and elevate your image.
-              </p>
+              <div class="step-badge">{$t('proPage.step4')}</div>
+              <h3>{$t('proPage.title4')}</h3>
+              <p>{@html $t('proPage.body4')}</p>
             </div>
 
             <div class="connector">
@@ -151,13 +139,9 @@
             </div>
 
             <div class="step-card">
-              <div class="step-badge">5️⃣ Build lasting client relationships</div>
-              <h3>Turn one intervention into long-term care</h3>
-              <p>
-                With reminders, instrument history and structured follow-up, PyTune helps you
-                transform one appointment into an ongoing customer relationship —
-                <strong>without commission, without marketplace dependency</strong>.
-              </p>
+              <div class="step-badge">{$t('proPage.step5')}</div>
+              <h3>{$t('proPage.title5')}</h3>
+              <p>{@html $t('proPage.body5')}</p>
             </div>
           </div>
         </div>
@@ -166,13 +150,12 @@
       <!-- FINAL CTA -->
       <section class="pro-cta">
         <div class="pro-cta-inner">
-          <h2>Start with the full version — grow when your team grows</h2>
+          <h2>{$t('proPage.join')}</h2>
           <p>
-            Join PyTune Pro for full tuning, diagnosis, reports and customer follow-up,
-            then scale to Pro+ when you need more users and shared organization tools.
+            {$t('proPage.joinBody')}
           </p>
           <a href={appHref('/subscribe?plan=pro')} class="cta-main" target="_blank" rel="noopener noreferrer">
-            Join PyTune Pro
+            {$t('proPage.cta')}
           </a>
         </div>
       </section>
