@@ -1268,5 +1268,30 @@
     "securityBody": "Priority online support, enterprise-grade access policies and deployment options can be aligned with your internal requirements.",
     "collaborate": "Let’s build your piano ecosystem together",
     "collaborateBody": "We work with selected partners to design pilot programs, co-branded service experiences and long-term digital strategies around PyTune."
+  },
+  "faithPage": {
+    "edition": "Faith & Harmony Edition",
+    "intro": "Supporting music in your community — free for churches and non-profits.",
+    "pill": "Churches, non-profits & community groups",
+    "support": "Priority support for events and recitals",
+    "request": "Request access",
+    "care": "🎶 A spirit of care and connection",
+    "careBody": "PyTune believes that music brings people together — in faith, in art, and in kindness. The Faith & Harmony Edition helps you take care of your instruments so they can continue inspiring worship, learning, and harmony for generations.",
+    "benefits": "🌿 What you receive",
+    "access": "Unlimited access",
+    "accessBody": "Track maintenance and tuning for every piano in your church, school, or community center.",
+    "team": "Community collaboration",
+    "teamBody": "Share access with multiple members — choirs, teachers, organists, and caretakers.",
+    "guidance": "AI guidance, simply",
+    "guidanceBody": "Use PyTune AI to guide your volunteers with clear care tips and diagnostics.",
+    "data": "Respectful data policy",
+    "dataBody": "No ads, no selling data. Just your community and your music — safely stored.",
+    "join": "Join Faith & Harmony",
+    "joinBody": "Let’s make your music ministry even more inspiring.",
+    "cta": "Request free access",
+    "persona": "⛪ You are a church, school, or community organization caring for shared instruments.",
+    "tagline": "Supporting music in your community — respectfully, freely, and sustainably.",
+    "directors": "Shared access for music directors & volunteers",
+    "privacy": "No ads · respectful data policy · optional faith branding"
   }
 }

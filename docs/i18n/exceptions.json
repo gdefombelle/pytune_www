@@ -10,7 +10,9 @@
     "PYTUNE · INDY": "Marque PyTune Indy",
     "INDY MULTI": "Nom de formule Indy Multi",
     "PYTUNE · PRO": "Marque PyTune Pro",
-    "PRO+": "Nom de formule Pro+"
+    "PRO+": "Nom de formule Pro+",
+    "PYTUNE · FAITH & HARMONY": "Marque et nom de formule Faith & Harmony",
+    "Faith & Harmony": "Nom de formule Faith & Harmony"
   },
   "same": {
     "plans.indy.solo.name": "Nom de formule",

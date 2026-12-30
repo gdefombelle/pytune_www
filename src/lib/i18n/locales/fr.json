@@ -1268,5 +1268,30 @@
     "securityBody": "Adaptez l’assistance en ligne prioritaire, les règles d’accès et la mise en service à vos exigences internes.",
     "collaborate": "Construisons ensemble votre réseau autour du piano",
     "collaborateBody": "Nous travaillons avec des partenaires sélectionnés sur des projets pilotes, des services à nos deux marques et des stratégies numériques à long terme autour de PyTune."
+  },
+  "faithPage": {
+    "edition": "Édition Faith & Harmony",
+    "intro": "Pour faire vivre la musique dans votre communauté. Gratuit pour les églises et les associations à but non lucratif.",
+    "pill": "Églises, associations et groupes locaux",
+    "support": "Assistance prioritaire pour vos événements et récitals",
+    "request": "Demander un accès",
+    "care": "🎶 Prendre soin des instruments qui nous rassemblent",
+    "careBody": "Chez PyTune, nous croyons que la musique rassemble autour de la foi, de l’art et du partage. L’édition Faith & Harmony vous aide à entretenir les instruments qui accompagnent les offices, l’apprentissage et la pratique collective de génération en génération.",
+    "benefits": "🌿 Ce que comprend la formule",
+    "access": "Accès illimité",
+    "accessBody": "Suivez l’entretien et les accordages de tous les pianos de votre église, de votre école ou de votre centre associatif.",
+    "team": "Un travail collectif",
+    "teamBody": "Partagez l’accès avec les choristes, les professeurs, les organistes et les personnes chargées de l’entretien.",
+    "guidance": "L’aide de l’IA, en toute simplicité",
+    "guidanceBody": "L’IA de PyTune guide vos bénévoles avec des conseils d’entretien et des diagnostics clairs.",
+    "data": "Le respect de vos données",
+    "dataBody": "Aucune publicité ni vente de données. Les informations de votre communauté et votre musique sont conservées en sécurité.",
+    "join": "Rejoindre Faith & Harmony",
+    "joinBody": "Donnons encore plus de place à la musique dans votre communauté.",
+    "cta": "Demander un accès gratuit",
+    "persona": "⛪ Votre église, votre école ou votre association veille sur des instruments partagés.",
+    "tagline": "Un soutien gratuit et durable à la musique, dans le respect de votre communauté.",
+    "directors": "Accès partagé pour les responsables musicaux et les bénévoles",
+    "privacy": "Sans publicité · Respect de vos données · Personnalisation aux couleurs de votre communauté en option"
   }
 }

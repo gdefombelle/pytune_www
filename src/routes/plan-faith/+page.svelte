@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '$lib/i18n/langStore';
   import { href } from '$lib/i18n/langStore';
   import PlanCard from '$lib/Plans/PlanCard.svelte';
 </script>
@@ -12,9 +13,9 @@
       <!-- HERO -->
       <header class="hero">
         <p class="eyebrow">PYTUNE · FAITH &amp; HARMONY</p>
-        <h1 class="title">Faith &amp; Harmony Edition</h1>
+        <h1 class="title">{$t('faithPage.edition')}</h1>
         <p class="tagline">
-          Supporting music in your community — free for churches and non-profits.
+          {$t('faithPage.intro')}
         </p>
       </header>
 
@@ -23,27 +24,27 @@
         <PlanCard
           variant="pricing"
           title="Faith & Harmony"
-          price="Free (upon approval)"
+          price={$t('plans.community.price')}
 
           badge={{
-            label: 'COMMUNITY',
-            pill: 'Churches, non-profits & community groups',
+            label: $t('plans.community.strip'),
+            pill: $t('faithPage.pill'),
             accent: 'emerald'
           }}
 
-          persona="⛪ You are a church, school, or community organization caring for shared instruments."
-          tagline="Supporting music in your community — respectfully, freely, and sustainably."
+          persona={$t('faithPage.persona')}
+          tagline={$t('faithPage.tagline')}
 
           features={[
-            'Unlimited pianos within your venue or organization',
-            'All Pro tools (diagnosis, reports & dashboard)',
-            'Shared access for music directors & volunteers',
-            'Priority support for events and recitals',
-            'No ads · respectful data policy · optional faith branding'
+            $t('plans.community.pianos'),
+            $t('plans.community.pro'),
+            $t('faithPage.directors'),
+            $t('faithPage.support'),
+            $t('faithPage.privacy')
           ]}
 
           cta={{
-            label: 'Request access',
+            label: $t('faithPage.request'),
             href: $href('/contacts/community'),
             primary: true
           }}
@@ -53,12 +54,9 @@
       <!-- VALUES -->
       <section class="values">
         <div class="values-inner">
-          <h2>🎶 A spirit of care and connection</h2>
+          <h2>{$t('faithPage.care')}</h2>
           <p>
-            PyTune believes that music brings people together — in faith, in art, and in
-            kindness. The Faith &amp; Harmony Edition helps you take care of your
-            instruments so they can continue inspiring worship, learning, and harmony
-            for generations.
+            {$t('faithPage.careBody')}
           </p>
         </div>
       </section>
@@ -66,34 +64,30 @@
       <!-- FEATURES -->
       <section class="features">
         <div class="features-inner">
-          <h2>🌿 What you receive</h2>
+          <h2>{$t('faithPage.benefits')}</h2>
           <div class="grid">
             <div class="item">
-              <h3>Unlimited access</h3>
+              <h3>{$t('faithPage.access')}</h3>
               <p>
-                Maintain and tune every piano in your church, school, or community
-                center.
+                {$t('faithPage.accessBody')}
               </p>
             </div>
             <div class="item">
-              <h3>Community collaboration</h3>
+              <h3>{$t('faithPage.team')}</h3>
               <p>
-                Share access with multiple members — choirs, teachers, organists,
-                and caretakers.
+                {$t('faithPage.teamBody')}
               </p>
             </div>
             <div class="item">
-              <h3>AI guidance, simply</h3>
+              <h3>{$t('faithPage.guidance')}</h3>
               <p>
-                Use PyTune AI to guide your volunteers with clear care tips and
-                diagnostics.
+                {$t('faithPage.guidanceBody')}
               </p>
             </div>
             <div class="item">
-              <h3>Respectful data policy</h3>
+              <h3>{$t('faithPage.data')}</h3>
               <p>
-                No ads, no selling data. Just your community and your music —
-                safely stored.
+                {$t('faithPage.dataBody')}
               </p>
             </div>
           </div>
@@ -103,10 +97,10 @@
       <!-- CTA -->
       <section class="fh-cta">
         <div class="fh-cta-inner">
-          <h2>Join Faith &amp; Harmony</h2>
-          <p>Let’s make your music ministry even more inspiring.</p>
+          <h2>{$t('faithPage.join')}</h2>
+          <p>{$t('faithPage.joinBody')}</p>
           <a href={$href('/contacts/community')} class="cta-main">
-            Request free access
+            {$t('faithPage.cta')}
           </a>
         </div>
       </section>
