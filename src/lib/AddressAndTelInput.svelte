@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { lang, t } from '$lib/i18n/langStore';
   import AddressInput from '$lib/AddressInput.svelte';
   import TelInput from '$lib/TelInput.svelte';
 
@@ -10,7 +11,7 @@
   export let showPhone: boolean = true;      
   export let phoneRequired: boolean = false; 
   
-  export let addressPlaceholder: string = "Enter full address";
+  export let addressPlaceholder: string = '';
 
   // --- PROPS SORTANTES (Bind) ---
   export let addressDetails: any = {};
@@ -50,16 +51,18 @@
 
   {#if showPhone}
     <div class="tel-container">
+      {#key $lang}
       <TelInput
         bind:value={phone}
         countryFromAddress={selectedCountryCode}
         required={phoneRequired}
         onPhoneDetails={handlePhoneDetails}
       />
+      {/key}
       
       {#if phone && !isPhoneValid}
         <div class="validation-error">
-          Invalid number for this country
+          {$t('fields.invalid')}
         </div>
       {/if}
     </div>

@@ -1,9 +1,10 @@
 <script lang="ts">
+  import { t, lang } from '$lib/i18n/langStore';
  
   import { onMount } from 'svelte';
   import { browser } from '$app/environment';
 
-  export let placeholder = 'Enter full address';
+  export let placeholder = '';
   export let value: string = '';
   export let required: boolean = false;
 
@@ -69,7 +70,7 @@
       }
 
       const script = document.createElement('script');
-      script.src = `https://maps.googleapis.com/maps/api/js?key=${GOOGLE_API_KEY}&libraries=places`;
+      script.src = `https://maps.googleapis.com/maps/api/js?key=${GOOGLE_API_KEY}&libraries=places&language=${$lang}`;
       script.async = true;
       script.onload = () => resolve();
       document.head.appendChild(script);
@@ -86,7 +87,7 @@
 <input
   bind:this={inputElement}
   bind:value
-  placeholder={placeholder}
+  placeholder={placeholder || $t('fields.address')}
   class="pytune-input"
   {required}
 />

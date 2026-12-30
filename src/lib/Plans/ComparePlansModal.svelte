@@ -75,9 +75,9 @@
     <table>
       <thead>
         <tr>
-          <th>Feature</th>
-          <th>Indy Solo</th>
-          <th>Indy Multi</th>
+          <th>{$t('plans.compare.feature')}</th>
+          <th>{$t('plans.indy.solo.name')}</th>
+          <th>{$t('plans.indy.multi.name')}</th>
           <th>Pro</th>
           <th>Pro++</th>
         </tr>
@@ -85,35 +85,35 @@
 
       <tbody>
         <tr>
-          <td>Pianos included</td>
+          <td>{$t('plans.compare.pianos')}</td>
           <td>1</td>
           <td>3</td>
-          <td>Unlimited</td>
-          <td>Unlimited</td>
+          <td>{$t('plans.compare.unlimited')}</td>
+          <td>{$t('plans.compare.unlimited')}</td>
         </tr>
         <tr>
-          <td>AI Diagnostics</td>
+          <td>{$t('plans.compare.diagnostics')}</td>
           <td>✅</td>
           <td>✅</td>
           <td>✅</td>
           <td>✅</td>
         </tr>
         <tr>
-          <td>PDF Reports</td>
+          <td>{$t('plans.compare.pdf')}</td>
           <td>❌</td>
           <td>✅</td>
           <td>✅</td>
           <td>✅</td>
         </tr>
         <tr>
-          <td>Pro Dashboard</td>
+          <td>{$t('plans.compare.dashboard')}</td>
           <td>❌</td>
           <td>❌</td>
           <td>✅</td>
           <td>✅</td>
         </tr>
         <tr>
-          <td>White Label / API</td>
+          <td>{$t('plans.compare.api')}</td>
           <td>❌</td>
           <td>❌</td>
           <td>❌</td>
@@ -122,6 +122,6 @@
       </tbody>
     </table>
 
-    <button class="close-btn" on:click={() => dispatch('close')}>Close</button>
+    <button class="close-btn" on:click={() => dispatch('close')}>{$t('common.close')}</button>
   </div>
 </div>

@@ -16,10 +16,10 @@
 
   <!-- 🔗 liens importants -->
   <div class="links">
-    <a href={$href('/about')}>About</a>
-    <a href={$href('/legal')}>Legal</a>
-    <a href={$href('/privacy')}>Privacy</a>
-    <a href={$href('/terms')}>Terms</a>
+    <a href={$href('/about')}>{$t('footer.about')}</a>
+    <a href={$href('/legal')}>{$t('footer.legal')}</a>
+    <a href={$href('/privacy')}>{$t('footer.privacy')}</a>
+    <a href={$href('/terms')}>{$t('footer.terms')}</a>
     <a href={$href('/for/investors')}>{$t('footer.investors_link')}</a>
   </div>
 

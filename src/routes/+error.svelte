@@ -1,26 +1,20 @@
-<script>
-  import { href } from '$lib/i18n/langStore';
- export const error = null;
- export let status;
+<script lang="ts">
+  import { page } from '$app/stores';
+  import { href, t } from '$lib/i18n/langStore';
 
-  // Choix de l'image et du message selon le code
-  let imageSrc = '/assets/dog_500-2.webp';
-  let message = "Something went wrong on our end.";
+  $: status = $page.status;
+  $: imageSrc = status === 404 ? '/assets/dog_404-1.webp'
+    : status === 403 ? '/assets/dog_403-2.webp' : '/assets/dog_500-2.webp';
+  $: message = $t(status === 404 ? 'errors.notFound' : status === 403 ? 'errors.denied' : 'errors.other');
 
-  if (status === 404) {
-    imageSrc = '/assets/dog_404-1.webp';
-    message = "Oops! The page you're looking for doesn't exist.";
-  } else if (status === 403) {
-    imageSrc = '/assets/dog_403-2.webp';
-    message = "Access denied. You're not allowed to see this page.";
-  }
+
 </script>
 
 <div class="error-container" style="background-image: url({imageSrc});">
   <div class="error-overlay">
     <h1>{status}</h1>
     <p>{message}</p>
-    <a href={$href('/')} class="btn">Go Back Home</a>
+    <a href={$href('/')} class="btn">{$t('errors.home')}</a>
 
   </div>
 </div>

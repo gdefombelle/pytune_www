@@ -1,7 +1,6 @@
 <script lang="ts">
   import { onMount, onDestroy } from "svelte";
-  import { lang } from '$lib/i18n/langStore';
-  import { get } from "svelte/store";
+  import { lang, intl, t } from '$lib/i18n/langStore';
 
   // --- PROPS ---
   export let countryFromAddress: string = '';
@@ -10,7 +9,6 @@
   
   export let onPhoneDetails: ((details: any) => void) | undefined = undefined;
 
-  const currentLang = get(lang) || 'en';
 
   let inputElement: HTMLInputElement;
   let iti: any;
@@ -35,7 +33,17 @@
       const intlTelInput = (window as any).intlTelInput;
       if (!intlTelInput) return;
 
+      const names = new Intl.DisplayNames([$lang], { type: 'region' });
+      const countries = intlTelInput.getCountryData().map(({ iso2 }: { iso2: string }) =>
+        [iso2, names.of(iso2.toUpperCase())]);
       iti = intlTelInput(inputElement, {
+        i18n: {
+          ...Object.fromEntries(countries),
+          searchPlaceholder: $t('fields.search'),
+          countryListAriaLabel: $t('fields.select'),
+          noCountrySelected: $t('fields.select'),
+          noResultsFound: $t('fields.none')
+        },
         initialCountry: "auto",
         separateDialCode: true,
         strictMode: false,
@@ -45,7 +53,7 @@
              fetch("https://ipapi.co/json")
             .then((res) => res.json())
             .then((data) => callback(data.country_code))
-            .catch(() => callback(currentLang));
+            .catch(() => callback($intl.split('-')[1].toLowerCase()));
         }
       });
 
@@ -135,7 +143,7 @@
   <input
     bind:this={inputElement}
     type="tel"
-    placeholder="Numéro de téléphone"
+    placeholder={$t('fields.phone')}
     {required}
   />
 </div>

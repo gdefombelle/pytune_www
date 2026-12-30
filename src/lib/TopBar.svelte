@@ -97,7 +97,7 @@
     <button
       class="hamburger-btn show-sm"
       on:click|stopPropagation={toggleMobileMenu}
-      aria-label="Open navigation menu"
+      aria-label={$t('navbar.menu')}
       aria-expanded={showMobileMenu}
     >
       <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -112,7 +112,7 @@
         transition:scale|local={{ duration: 150, start: 0.9, opacity: 0.9 }}
       >
         <a href={$href('/')} class="mobile-item" on:click={() => (showMobileMenu = false)}>
-          Home
+          {$t('navbar.mobileHome')}
         </a>
 
         <a
@@ -124,7 +124,7 @@
         </a>
 
         <a href={$href('/plans')} class="mobile-item" on:click={() => (showMobileMenu = false)}>
-          Pricing
+          {$t('navbar.mobilePricing')}
         </a>
       </div>
     {/if}
@@ -150,7 +150,7 @@
         <circle cx="12" cy="8" r="4" />
         <path d="M4.5 20c.8-4 3.3-6 7.5-6s6.7 2 7.5 6" />
       </svg>
-      <span class="user-firstname hide-xs">Sign in</span>
+      <span class="user-firstname hide-xs">{$t('navbar.login')}</span>
     </a>
 
 

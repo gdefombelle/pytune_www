@@ -1,6 +1,9 @@
 {
   "ignore": {},
-  "texts": {},
+  "texts": {
+    "Accept-Language, Cookie": "Valeur technique de l’en-tête Vary",
+    "private, no-store": "Directives HTTP Cache-Control"
+  },
   "same": {
     "plans.indy.solo.name": "Nom de formule",
     "plans.indy.multi.name": "Nom de formule",

@@ -10,7 +10,11 @@
     "upgrade": "Mettre à niveau",
     "change_language": "Changer de langue",
     "dashboard": "Atelier",
-    "pricing": "Plans"
+    "pricing": "Formules",
+    "menu": "Ouvrir le menu de navigation",
+    "mobileHome": "Accueil",
+    "mobilePricing": "Tarifs",
+    "login": "Se connecter"
   },
   "footer": {
     "support_message": "Vous aimez PyTune ? Pensez à soutenir le projet.",
@@ -22,7 +26,11 @@
       "schools": "Écoles et conservatoires",
       "manufacturers": "Fabricants et distributeurs",
       "restorers": "Restaurateurs et revendeurs"
-    }
+    },
+    "about": "À propos",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité",
+    "terms": "Conditions"
   },
   "landing": {
     "hero": {
@@ -780,7 +788,14 @@
       }
     },
     "compare": {
-      "cta": "Comparer toutes les formules"
+      "cta": "Comparer toutes les formules",
+      "feature": "Fonction",
+      "pianos": "Pianos inclus",
+      "unlimited": "Illimité",
+      "diagnostics": "Diagnostic par IA",
+      "pdf": "Rapports PDF",
+      "dashboard": "Tableau de bord Pro",
+      "api": "Marque blanche / API"
     },
     "footer": {
       "title": "Plus qu’un accordage — PyTune veille sur votre piano.",
@@ -990,5 +1005,19 @@
       "title": "Conditions d’utilisation",
       "description": "Consultez les conditions qui régissent l’utilisation des services de PyTune."
     }
+  },
+  "fields": {
+    "address": "Saisissez votre adresse complète",
+    "phone": "Numéro de téléphone",
+    "invalid": "Numéro incorrect pour ce pays",
+    "search": "Rechercher un pays",
+    "select": "Choisir un pays",
+    "none": "Aucun pays trouvé"
+  },
+  "errors": {
+    "other": "Une erreur est survenue de notre côté.",
+    "notFound": "Cette page n’existe pas.",
+    "denied": "Vous n’avez pas accès à cette page.",
+    "home": "Retour à l’accueil"
   }
 }

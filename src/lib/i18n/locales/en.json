@@ -10,7 +10,11 @@
     "upgrade": "Upgrade Plan",
     "change_language": "Change language",
     "dashboard": "Studio",
-    "pricing": "Plans"
+    "pricing": "Plans",
+    "menu": "Open navigation menu",
+    "mobileHome": "Home",
+    "mobilePricing": "Pricing",
+    "login": "Sign in"
   },
   "footer": {
     "support_message": "Enjoying PyTune? Consider supporting the project.",
@@ -22,7 +26,11 @@
       "schools": "Schools and conservatories",
       "manufacturers": "Manufacturers and distributors",
       "restorers": "Restorers and resellers"
-    }
+    },
+    "about": "About",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms"
   },
   "landing": {
     "hero": {
@@ -780,7 +788,14 @@
       }
     },
     "compare": {
-      "cta": "Compare all plans"
+      "cta": "Compare all plans",
+      "feature": "Feature",
+      "pianos": "Pianos included",
+      "unlimited": "Unlimited",
+      "diagnostics": "AI Diagnostics",
+      "pdf": "PDF Reports",
+      "dashboard": "Pro Dashboard",
+      "api": "White Label / API"
     },
     "footer": {
       "title": "More than tuning — PyTune looks after your piano.",
@@ -990,5 +1005,19 @@
       "title": "Terms of service",
       "description": "Read the terms of service that apply when you use PyTune."
     }
+  },
+  "fields": {
+    "address": "Enter full address",
+    "phone": "Phone number",
+    "invalid": "Invalid number for this country",
+    "search": "Search",
+    "select": "Select a country",
+    "none": "No results found"
+  },
+  "errors": {
+    "other": "Something went wrong on our end.",
+    "notFound": "Oops! The page you're looking for doesn't exist.",
+    "denied": "Access denied. You're not allowed to see this page.",
+    "home": "Go Back Home"
   }
 }
