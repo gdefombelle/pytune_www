@@ -862,7 +862,7 @@
       "strip": "VIE ASSOCIATIVE",
       "name": "⛪ Églises et associations",
       "persona": "🎵 Votre église, votre chorale ou votre association entretient des pianos pour les offices et la pratique musicale.",
-      "price": "Gratuit sur demande, après accord",
+      "price": "Gratuit sur étude de dossier",
       "tagline": "L’édition Faith & Harmony soutient la musique dans votre communauté.",
       "pianos": "Pianos illimités dans votre établissement ou association",
       "pro": "Tous les outils Pro (diagnostic, rapports, tableau de bord)",
@@ -903,8 +903,8 @@
       },
       "community": {
         "title": "La communauté",
-        "intro": "Un piano partagé, un piano pour apprendre. Pour les lieux de culte et les associations, PyTune peut être gratuit.",
-        "free": "Gratuit sur demande, selon votre situation",
+        "intro": "Un piano partagé, un piano pour apprendre. Gratuit pour les associations et les lieux de culte, sur étude de dossier.",
+        "free": "Gratuit sur étude de dossier",
         "cards": {
           "church": {
             "title": "Église",
@@ -1201,7 +1201,7 @@
   },
   "faithPage": {
     "edition": "Édition Faith & Harmony",
-    "intro": "Pour faire vivre la musique dans votre communauté. Gratuit pour les églises et les associations à but non lucratif.",
+    "intro": "Pour faire vivre la musique dans votre communauté. Gratuit pour les associations et les lieux de culte, sur étude de dossier.",
     "pill": "Églises, associations et groupes locaux",
     "support": "Assistance prioritaire pour vos événements et récitals",
     "request": "Demander un accès",
@@ -1220,7 +1220,7 @@
     "joinBody": "Donnons encore plus de place à la musique dans votre communauté.",
     "cta": "Demander un accès gratuit",
     "persona": "⛪ Votre église, votre école ou votre association veille sur des instruments partagés.",
-    "tagline": "Un soutien gratuit et durable à la musique, dans le respect de votre communauté.",
+    "tagline": "Un soutien durable à la musique, dans le respect de votre communauté.",
     "directors": "Accès partagé pour les responsables musicaux et les bénévoles",
     "privacy": "Sans publicité · Respect de vos données · Personnalisation aux couleurs de votre communauté en option"
   },
@@ -1262,7 +1262,7 @@
     "error": "Une erreur est survenue.",
     "community": {
       "title": "Soutenir la musique dans votre communauté",
-      "intro": "PyTune met gratuitement ses principales fonctions professionnelles à la disposition des églises, des chorales et des associations à but non lucratif, dans la limite des besoins raisonnables de la communauté.",
+      "intro": "PyTune est gratuit pour les associations et les lieux de culte, sur étude de dossier. Votre dossier, c’est ce formulaire : présentez-nous votre lieu, vos pianos et ce que vous en faites. Nous étudions chaque demande.",
       "events": "Si l’occasion s’y prête, nous pouvons aussi présenter vos concerts ou vos initiatives sur notre page communautaire.",
       "optional": "Vous êtes libre d’accepter ou de refuser.",
       "belief": "Pour nous, la musique dans les lieux de vie collective mérite le plus grand soin et le plus grand respect.",
@@ -1473,10 +1473,10 @@
         "text": "Église, synagogue, chœur, association : PyTune vous dit comment va votre piano, et garde la mémoire de ce qu’on a fait pour lui."
       },
       "action": "Demander un accès gratuit",
-      "note": "Gratuit sur demande pour les lieux de culte et les associations, selon votre situation",
+      "note": "Gratuit pour les associations et les lieux de culte, sur étude de dossier",
       "free": {
-        "title": "Votre piano rassemble. PyTune peut être gratuit.",
-        "text": "Églises, synagogues, associations à but non lucratif : dans certains cas, nous vous offrons PyTune. Présentez-nous votre lieu et vos pianos, nous étudions chaque demande."
+        "title": "Gratuit pour les associations et les lieux de culte",
+        "text": "Votre piano rassemble, PyTune vous soutient. L’accès gratuit est accordé sur étude de dossier : présentez-nous votre lieu et vos pianos en quelques lignes, nous étudions chaque demande."
       },
       "church": {
         "alt": "Une chorale d’adultes chante dans une église, autour d’un piano à queue couvert de partitions",
@@ -1519,7 +1519,7 @@
       },
       "closing": {
         "title": "La musique rassemble. Prenons soin du piano.",
-        "text": "Parlez‑nous de votre lieu, de vos musiciens et de vos pianos. Selon votre situation, l’accès est gratuit."
+        "text": "Parlez‑nous de votre lieu, de vos musiciens et de vos pianos. Nous étudions chaque demande."
       }
     },
     "training": {

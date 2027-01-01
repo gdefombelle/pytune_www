@@ -862,7 +862,7 @@
       "strip": "COMMUNITY",
       "name": "⛪ Church & Community",
       "persona": "🎵 You are a church, choir, or community group keeping pianos alive for worship and harmony.",
-      "price": "Free (upon approval)",
+      "price": "Free, subject to application review",
       "tagline": "Faith & Harmony Edition — supporting music in your community.",
       "pianos": "Unlimited pianos within your venue or organization",
       "pro": "All Pro tools (diagnosis, reports, dashboard)",
@@ -903,8 +903,8 @@
       },
       "community": {
         "title": "The community",
-        "intro": "A shared piano, a piano to learn on. For places of worship and nonprofits, PyTune can be free.",
-        "free": "Free on request, depending on your situation",
+        "intro": "A shared piano, a piano to learn on. Free for nonprofits and places of worship, subject to application review.",
+        "free": "Free, subject to application review",
         "cards": {
           "church": {
             "title": "Church",
@@ -1201,7 +1201,7 @@
   },
   "faithPage": {
     "edition": "Faith & Harmony Edition",
-    "intro": "Supporting music in your community — free for churches and non-profits.",
+    "intro": "Supporting music in your community. Free for nonprofits and places of worship, subject to application review.",
     "pill": "Churches, non-profits & community groups",
     "support": "Priority support for events and recitals",
     "request": "Request access",
@@ -1220,7 +1220,7 @@
     "joinBody": "Let’s make your music ministry even more inspiring.",
     "cta": "Request free access",
     "persona": "⛪ You are a church, school, or community organization caring for shared instruments.",
-    "tagline": "Supporting music in your community — respectfully, freely, and sustainably.",
+    "tagline": "Supporting music in your community, respectfully and sustainably.",
     "directors": "Shared access for music directors & volunteers",
     "privacy": "No ads · respectful data policy · optional faith branding"
   },
@@ -1262,7 +1262,7 @@
     "error": "Something went wrong.",
     "community": {
       "title": "Supporting Music in Communities",
-      "intro": "PyTune offers churches, choirs and nonprofit organizations access to all major professional features — freely provided for community use, within reasonable needs.",
+      "intro": "PyTune is free for nonprofits and places of worship, subject to application review. This form is your application: tell us about your venue, your pianos and how you use them. We review every request.",
       "events": "We are also happy, if appropriate, to reference your concerts or initiatives on our community page.",
       "optional": "Entirely optional — never required.",
       "belief": "We believe that music in communities deserves the highest level of care and respect.",
@@ -1473,10 +1473,10 @@
         "text": "Church, synagogue, choir, community group: PyTune tells you how your piano is doing, and remembers what has been done for it."
       },
       "action": "Request free access",
-      "note": "Free on request for places of worship and nonprofits, depending on your situation",
+      "note": "Free for nonprofits and places of worship, subject to application review",
       "free": {
-        "title": "Your piano brings people together. PyTune can be free.",
-        "text": "Churches, synagogues, nonprofits: in some cases, PyTune is on us. Tell us about your venue and your pianos, and we will review every request."
+        "title": "Free for nonprofits and places of worship",
+        "text": "Your piano brings people together, and PyTune supports you. Free access is granted after we review your application: tell us about your venue and your pianos in a few lines, and we review every request."
       },
       "church": {
         "alt": "An adult choir sings in a church around a grand piano covered with sheet music",
@@ -1519,7 +1519,7 @@
       },
       "closing": {
         "title": "Music brings us together. Let’s care for the piano.",
-        "text": "Tell us about your venue, your musicians and your pianos. Depending on your situation, access is free."
+        "text": "Tell us about your venue, your musicians and your pianos. We review every request."
       }
     },
     "training": {
