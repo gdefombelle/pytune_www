@@ -903,7 +903,8 @@
       },
       "community": {
         "title": "The community",
-        "intro": "A shared piano, a piano to learn on.",
+        "intro": "A shared piano, a piano to learn on. For places of worship and nonprofits, PyTune can be free.",
+        "free": "Free on request, depending on your situation",
         "cards": {
           "church": {
             "title": "Church",
@@ -1472,7 +1473,11 @@
         "text": "Church, synagogue, choir, community group: PyTune tells you how your piano is doing, and remembers what has been done for it."
       },
       "action": "Request free access",
-      "note": "Free for places of worship and nonprofits, on request",
+      "note": "Free on request for places of worship and nonprofits, depending on your situation",
+      "free": {
+        "title": "Your piano brings people together. PyTune can be free.",
+        "text": "Churches, synagogues, nonprofits: in some cases, PyTune is on us. Tell us about your venue and your pianos, and we will review every request."
+      },
       "church": {
         "alt": "An adult choir sings in a church around a grand piano covered with sheet music",
         "title": "At church, before the choir arrives",
@@ -1514,7 +1519,7 @@
       },
       "closing": {
         "title": "Music brings us together. Let’s care for the piano.",
-        "text": "Tell us about your venue, your musicians and your pianos."
+        "text": "Tell us about your venue, your musicians and your pianos. Depending on your situation, access is free."
       }
     },
     "training": {

@@ -82,7 +82,7 @@
         {:else if audience === 'pro'}
           <a class="pocket" href={pocketOrigin}>{photo.pro.pocket}</a>
         {:else}
-          <span>{photo[audience === 'training' ? 'training' : 'community'].note}</span>
+          <span class:free={audience === 'community'}>{photo[audience === 'training' ? 'training' : 'community'].note}</span>
         {/if}
       </div>
     </div>
@@ -110,6 +110,11 @@
     {@render wide(owner.tuning, 'chevilles', '21/9', 'soon')}
   {:else if audience === 'community'}
     {@const place = photo.community}
+    <section class="centered gift inset">
+      <h2>{place.free.title}</h2>
+      <p>{place.free.text}</p>
+      {@render action()}
+    </section>
     <section id="church">{@render split(place.church, 'eglise-chorale', '4/3', '60% 50%')}</section>
     <div id="synagogue">{@render wide(place.synagogue, 'synagogue-piano', '16/10', undefined, '50% 60%')}</div>
     <section>{@render split(place.choir, 'synagogue-choeur', '4/3', '35% 50%', undefined, true)}</section>
@@ -236,6 +241,8 @@
   li > span:first-of-type { font-size: 17px; line-height: 1.5; color: #bdbab2; }
   .centered { align-items: center; gap: 22px; text-align: center; }
   .centered h2 { max-width: 17em; font-size: clamp(36px, 4.6vw, 64px); letter-spacing: -.03em; }
+  .free { color: #8ff0cb; font-size: 19px; font-weight: 600; line-height: 1.4; }
+  .gift h2 { color: #8ff0cb; }
   .closing { padding-block: 120px 128px; }
   .closing h2 { font-size: clamp(38px, 5vw, 68px); line-height: 1.04; }
   .credit {

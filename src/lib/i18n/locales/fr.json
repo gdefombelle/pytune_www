@@ -903,7 +903,8 @@
       },
       "community": {
         "title": "La communauté",
-        "intro": "Un piano partagé, un piano pour apprendre.",
+        "intro": "Un piano partagé, un piano pour apprendre. Pour les lieux de culte et les associations, PyTune peut être gratuit.",
+        "free": "Gratuit sur demande, selon votre situation",
         "cards": {
           "church": {
             "title": "Église",
@@ -1472,7 +1473,11 @@
         "text": "Église, synagogue, chœur, association : PyTune vous dit comment va votre piano, et garde la mémoire de ce qu’on a fait pour lui."
       },
       "action": "Demander un accès gratuit",
-      "note": "Gratuit pour les lieux de culte et les associations, sur demande",
+      "note": "Gratuit sur demande pour les lieux de culte et les associations, selon votre situation",
+      "free": {
+        "title": "Votre piano rassemble. PyTune peut être gratuit.",
+        "text": "Églises, synagogues, associations à but non lucratif : dans certains cas, nous vous offrons PyTune. Présentez-nous votre lieu et vos pianos, nous étudions chaque demande."
+      },
       "church": {
         "alt": "Une chorale d’adultes chante dans une église, autour d’un piano à queue couvert de partitions",
         "title": "À l’église, avant que la chorale arrive",
@@ -1514,7 +1519,7 @@
       },
       "closing": {
         "title": "La musique rassemble. Prenons soin du piano.",
-        "text": "Parlez‑nous de votre lieu, de vos musiciens et de vos pianos."
+        "text": "Parlez‑nous de votre lieu, de vos musiciens et de vos pianos. Selon votre situation, l’accès est gratuit."
       }
     },
     "training": {

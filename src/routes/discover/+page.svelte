@@ -157,6 +157,9 @@
             <p class="text-[#F4E8C2]/80 text-[15px]">
               {$t(`discover.routing.community.cards.${card.key}.text`)} <span class="text-[#ffd87a]">→</span>
             </p>
+            {#if card.key === 'church' || card.key === 'synagogue'}
+              <p class="mt-3 text-[#a3ffb8] text-[17px] font-semibold">{$t('discover.routing.community.free')}</p>
+            {/if}
           </div>
         </a>
       {/each}
