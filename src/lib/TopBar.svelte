@@ -9,6 +9,9 @@
   import { appHref } from '$lib/navigation/origins';
   import { publicPageKey } from '$lib/navigation/publicRoutes';
 
+  $: path = withoutLanguage($page.url.pathname);
+  $: photoPage = path === '/for/piano-owners' || path === '/for/technicians-workshops';
+
   const studioHref = appHref('/');
   const accountHref = appHref('/user');
 
@@ -132,11 +135,11 @@
   </div>
 
   <!-- CENTER -->
-  <div class="nav-center">
-    <h1 class="welcome">
-      {$t(publicPageKey(withoutLanguage($page.url.pathname)) + '.title')}
-    </h1>
-  </div>
+  {#if !photoPage}
+    <div class="nav-center">
+      <h1 class="welcome">{$t(publicPageKey(path) + '.title')}</h1>
+    </div>
+  {/if}
 
   <!-- RIGHT -->
   <div class="nav-right">

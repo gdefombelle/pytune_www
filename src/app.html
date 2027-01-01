@@ -17,7 +17,7 @@
 
     var analyticsLoaded = false;
     function loadAnalyticsOnce() {
-      if (analyticsLoaded) return;
+      if (analyticsLoaded || /^\/(?:fr|en)\/for\/(?:piano-owners|technicians-workshops)\/?$/.test(location.pathname)) return;
       analyticsLoaded = true;
       loadAnalytics();
       ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (eventName) {

@@ -1146,7 +1146,7 @@
     },
     "for-technicians-workshops": {
       "title": "PyTune Pro — Technicians & Workshops",
-      "description": "Receive requests from owners with a piano diagnosis and track your work."
+      "description": "Measure a piano, keep a record of every instrument and show your clients the work you do."
     },
     "for-restorer-sellers": {
       "title": "PyTune for Restorers & Sellers",
@@ -1436,5 +1436,134 @@
       "language": "Document in English"
     },
     "sending": "Sending..."
+  },
+  "photo": {
+    "common": {
+      "credit": "Illustrative images, most of them created with AI. Screens adapted from PyTune.",
+      "available": "Available",
+      "soon": "Coming soon",
+      "testing": "In testing"
+    },
+    "indy": {
+      "hero": {
+        "alt": "A lit window on a rainy night: someone plays the piano in front of a tablet",
+        "title": "Your piano has something to say.",
+        "text": "A few photos, a few notes: PyTune tells you where it comes from and how it is doing."
+      },
+      "action": "Start with my piano",
+      "closing": {
+        "title": "Free, for good",
+        "text": "Your first piano is free forever: unlimited diagnoses, no credit card."
+      },
+      "free": "Free, no credit card",
+      "story": {
+        "alt": "An old hand and a child’s hand on the same worn keyboard, a phone on the music desk",
+        "title": "Find its story",
+        "text": "Send a few photos and describe it, in writing or out loud. Add its serial number if you can find it.",
+        "portrait": "PyTune builds its record: make, model, period, dimensions. It can also paint its portrait."
+      },
+      "diagnostic": {
+        "title": "Play, PyTune listens",
+        "text": "The screen shows the key, you play it, and it is measured by itself. Under five minutes in Standard mode, on a phone, tablet or computer.",
+        "playingAlt": "A man plays one key; the phone on his sheet music shows the note",
+        "phoneAlt": "A phone held in one hand shows the piano’s curve and average deviation",
+        "report": "The report shows how your piano is tuned, note by note. Ask PyTune AI to explain it, or keep it for your technician."
+      },
+      "airpods": {
+        "alt": "A man at the piano, an earbud in his ear, looks at his phone",
+        "title": "Keep your eyes on the keys",
+        "text": "With AirPods in, PyTune tells you which note to play."
+      },
+      "questions": {
+        "title": "Ask it anything",
+        "text": "PyTune AI answers from your piano’s record. Ask whether it is serious, whether it can be heard, or when to call a technician.",
+        "alt": "Someone smiles at their phone, leaning on an open upright piano"
+      },
+      "expert": {
+        "alt": "A tuner with an earbud in his ear listens, leaning over an open upright piano",
+        "title": "A professional can listen too",
+        "text": "If you like, a professional near you listens to your diagnosis and gives you an opinion. It is free, and what happens next is up to you."
+      },
+      "tuning": {
+        "alt": "Tuning pins and strings of a grand piano",
+        "title": "And soon, tune it yourself",
+        "text": "PyTune will suggest the A4 pitch and the stretch curve that suit your piano, then a work plan, step by step."
+      }
+    },
+    "pro": {
+      "hero": {
+        "alt": "On an empty concert stage, under one lamp, a tuner leans into a grand piano",
+        "title": "Your hands, your ear, your piano.",
+        "text": "PyTune measures, remembers every piano and shows your clients the work you do."
+      },
+      "action": "Create a Pro account",
+      "closing": {
+        "title": "Start with one piano",
+        "text": "Create your account, add a piano and run its first diagnosis."
+      },
+      "pocket": "Open Pocket",
+      "clients": {
+        "alt": "Someone smiles at their phone, leaning on an open upright piano",
+        "title": "Clients who call you with their piano already diagnosed",
+        "text": "Behind every diagnosis is an owner who would like a professional’s opinion. PyTune will introduce you, if they are near you.",
+        "steps": [
+          {
+            "title": "1. An owner measures their piano",
+            "text": "A few minutes with their phone, and the state of the tuning is known, note by note."
+          },
+          {
+            "title": "2. You listen to it",
+            "text": "If they agree, you hear the whole piano: the attack, the release, the noises of the action. You give a first opinion, free of charge."
+          },
+          {
+            "title": "3. They call you",
+            "text": "They already know you a little. And you know which piano is waiting before you set off."
+          }
+        ]
+      },
+      "value": {
+        "title": "A few more visits, and the subscription pays for itself",
+        "text": "PyTune should bring in more than it costs you."
+      },
+      "visits": {
+        "title": "Visits they remember",
+        "text": "You work the way you always do. After you leave, PyTune gives your client something to keep, with nothing more to ask of you.",
+        "alt": "A phone held in one hand shows a piano’s curve, someone at the keyboard behind",
+        "steps": [
+          {
+            "title": "The written diagnosis",
+            "text": "The state of the piano, note by note, in a PDF report."
+          },
+          {
+            "title": "The recorded visit",
+            "text": "With the client’s consent, what was said around the piano is kept."
+          },
+          {
+            "title": "The summary",
+            "text": "What you found, what you did, and what to keep an eye on."
+          }
+        ]
+      },
+      "history": {
+        "alt": "An old hand and a child’s hand on the same worn keyboard",
+        "title": "Every piano has its service book",
+        "text": "Diagnoses, tunings, visits: it all goes in, year after year. When the piano needs you, its story is there, and so is your name."
+      },
+      "measure": {
+        "alt": "A tuner in profile, an earbud in his ear, leaning over an open upright piano",
+        "title": "You listen, PyTune measures",
+        "text": "Every note gives its deviation and its inharmonicity. The next note is spoken in your AirPods, so your eyes stay on the piano. In the workshop, the session also shows on the TV or computer."
+      },
+      "tuning": {
+        "alt": "A tuner’s hand on the lever; watch, iPhone and tablet show the same note",
+        "title": "Tuning is coming to Pocket",
+        "text": "The iPhone listens. The same note shows on the watch and the tablet, wherever you look."
+      },
+      "watch": {
+        "alt": "A tuner with his eyes closed, an earbud in his ear and a watch on his wrist",
+        "title": "The note on your wrist",
+        "text": "PyTune Watch follows the session on your iPhone. You look up only when you want to."
+      }
+    }
   }
 }

@@ -1146,7 +1146,7 @@
     },
     "for-technicians-workshops": {
       "title": "PyTune Pro — Techniciens et ateliers",
-      "description": "Recevez des demandes de propriétaires avec le diagnostic de leur piano et suivez vos interventions."
+      "description": "Mesurez un piano, gardez la mémoire de chaque instrument et montrez votre travail à vos clients."
     },
     "for-restorer-sellers": {
       "title": "PyTune pour les restaurateurs et revendeurs",
@@ -1436,5 +1436,134 @@
       "language": "Document en anglais"
     },
     "sending": "Envoi en cours…"
+  },
+  "photo": {
+    "common": {
+      "credit": "Images d’illustration, la plupart créées avec une IA. Écrans adaptés de PyTune.",
+      "available": "Disponible",
+      "soon": "Bientôt",
+      "testing": "En essai"
+    },
+    "indy": {
+      "hero": {
+        "alt": "La nuit, sous la pluie, une fenêtre éclairée : quelqu’un joue du piano devant une tablette",
+        "title": "Votre piano a quelque chose à dire.",
+        "text": "Quelques photos, quelques notes : PyTune vous dit d’où il vient et comment il va."
+      },
+      "action": "Commencer avec mon piano",
+      "closing": {
+        "title": "Gratuit, pour toujours",
+        "text": "Votre premier piano est gratuit à vie : diagnostics sans limite, sans carte bancaire."
+      },
+      "free": "Gratuit, sans carte bancaire",
+      "story": {
+        "alt": "Une main âgée et une main d’enfant sur le même clavier ancien, un téléphone sur le pupitre",
+        "title": "Retrouvez son histoire",
+        "text": "Envoyez quelques photos et décrivez‑le, par écrit ou à la voix. Ajoutez son numéro de série si vous le trouvez.",
+        "portrait": "PyTune prépare sa fiche : la marque, le modèle, l’époque, les dimensions. Il peut aussi en faire le portrait."
+      },
+      "diagnostic": {
+        "title": "Jouez, PyTune écoute",
+        "text": "L’écran indique la touche, vous la jouez, la mesure se fait toute seule. Moins de cinq minutes en mode Standard, sur téléphone, tablette ou ordinateur.",
+        "playingAlt": "Un homme joue une touche, son téléphone posé sur la partition affiche la note",
+        "phoneAlt": "Un téléphone tenu en main montre la courbe du piano et son écart moyen",
+        "report": "Le bilan montre l’accord de votre piano, note par note. Demandez à PyTune AI de vous l’expliquer, ou gardez‑le pour votre technicien."
+      },
+      "airpods": {
+        "alt": "Un homme au piano, un écouteur à l’oreille, regarde son téléphone",
+        "title": "Gardez les yeux sur le clavier",
+        "text": "Avec des AirPods, PyTune vous dit à l’oreille la note à jouer."
+      },
+      "questions": {
+        "title": "Posez-lui vos questions",
+        "text": "PyTune AI répond à partir de la fiche de votre piano. Demandez-lui si c’est grave, si cela s’entend, ou quand appeler un technicien.",
+        "alt": "Une personne sourit en lisant son téléphone, accoudée à son piano droit ouvert"
+      },
+      "expert": {
+        "alt": "Un accordeur, un écouteur à l’oreille, écoute, penché sur un piano droit ouvert",
+        "title": "Un professionnel peut l’écouter aussi",
+        "text": "Si vous le voulez, un professionnel proche de chez vous écoute votre diagnostic et vous donne son avis. C’est gratuit, et vous décidez de la suite."
+      },
+      "tuning": {
+        "alt": "Les chevilles et les cordes d’un piano à queue",
+        "title": "Et demain, accordez‑le vous-même",
+        "text": "PyTune vous conseillera la hauteur du La4 et la courbe d’étirement qui conviennent à votre piano, puis un plan de travail, étape par étape."
+      }
+    },
+    "pro": {
+      "hero": {
+        "alt": "Sur la scène d’une salle vide, sous une lampe, un accordeur penché dans un piano à queue",
+        "title": "Vos mains, votre oreille, votre piano.",
+        "text": "PyTune mesure, garde la mémoire de chaque piano et montre votre travail à vos clients."
+      },
+      "action": "Créer un compte Pro",
+      "closing": {
+        "title": "Commencez par un piano",
+        "text": "Créez votre compte, ajoutez un piano et faites son premier diagnostic."
+      },
+      "pocket": "Ouvrir Pocket",
+      "clients": {
+        "alt": "Une personne sourit en lisant son téléphone, accoudée à son piano droit ouvert",
+        "title": "Des clients qui vous appellent avec le diagnostic de leur piano déjà fait",
+        "text": "Derrière chaque diagnostic, il y a un propriétaire qui aimerait l’avis d’un professionnel. PyTune vous le présentera, s’il est près de chez vous.",
+        "steps": [
+          {
+            "title": "1. Un propriétaire mesure son piano",
+            "text": "Quelques minutes avec son téléphone, et l’état de l’accord est connu, note par note."
+          },
+          {
+            "title": "2. Vous l’écoutez",
+            "text": "S’il est d’accord, vous entendez son piano en entier : l’attaque, le relâchement, les bruits de mécanique. Vous lui donnez un premier avis, gratuit."
+          },
+          {
+            "title": "3. Il vous appelle",
+            "text": "Il vous connaît déjà un peu. Et vous savez quel piano vous attend avant de prendre la route."
+          }
+        ]
+      },
+      "value": {
+        "title": "Quelques visites de plus, et l’abonnement est payé",
+        "text": "PyTune doit vous rapporter plus qu’il ne vous coûte."
+      },
+      "visits": {
+        "title": "Des visites dont on se souvient",
+        "text": "Vous travaillez comme d’habitude. Après votre passage, PyTune laisse une trace à votre client, sans rien vous demander de plus.",
+        "alt": "Un téléphone tenu en main montre la courbe d’un piano, une personne au clavier derrière",
+        "steps": [
+          {
+            "title": "Le diagnostic écrit",
+            "text": "L’état du piano, note par note, dans un rapport PDF."
+          },
+          {
+            "title": "La visite enregistrée",
+            "text": "Avec l’accord du client, ce qui s’est dit autour du piano est gardé."
+          },
+          {
+            "title": "La synthèse",
+            "text": "Ce que vous avez constaté, ce que vous avez fait, ce qu’il faudra surveiller."
+          }
+        ]
+      },
+      "history": {
+        "alt": "Une main âgée et une main d’enfant sur le même clavier ancien",
+        "title": "Chaque piano a son carnet d’entretien",
+        "text": "Diagnostics, accordages, visites : tout s’y inscrit, année après année. Quand le piano a besoin de vous, son histoire est là, et votre nom aussi."
+      },
+      "measure": {
+        "alt": "Un accordeur de profil, un écouteur à l’oreille, penché sur un piano droit ouvert",
+        "title": "Vous écoutez, PyTune mesure",
+        "text": "Chaque note donne son écart et son inharmonicité. La note suivante est dite dans vos AirPods : vos yeux restent sur le piano. À l’atelier, la séance s’affiche aussi sur la télévision ou l’ordinateur."
+      },
+      "tuning": {
+        "alt": "La main d’un accordeur sur sa clé ; la montre, l’iPhone et la tablette affichent la même note",
+        "title": "L’accordage arrive dans Pocket",
+        "text": "L’iPhone écoute. La même note s’affiche sur la montre et sur la tablette, là où vous regardez."
+      },
+      "watch": {
+        "alt": "Un accordeur, les yeux fermés, un écouteur à l’oreille et une montre au poignet",
+        "title": "La note au poignet",
+        "text": "PyTune Watch suit la séance de votre iPhone. Vous levez les yeux quand vous le voulez."
+      }
+    }
   }
 }
