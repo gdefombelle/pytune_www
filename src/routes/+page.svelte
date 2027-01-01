@@ -9,12 +9,12 @@
 <TuningDial />
 
 <div
-  class="min-h-screen w-full bg-cover bg-center bg-no-repeat text-[#F4E8C2]
+  class="min-h-[calc(100svh-44px)] w-full bg-cover bg-center bg-no-repeat text-[#F4E8C2]
          flex items-center justify-center"
   style="background-image: url('/assets/fond-5.webp');"
 >
   <section
-    class="max-w-[1200px] w-full px-6
+    class="max-w-[1200px] w-full px-6 py-12 md:py-14
            flex flex-col items-center text-center space-y-11 md:space-y-12"
   >
 
@@ -39,7 +39,7 @@
           fetchpriority="high"
           decoding="async"
           alt="PyTune"
-          class="w-[300px] md:w-[360px] lg:w-[420px]
+          class="w-[300px] md:w-[360px] lg:w-[420px] max-h-[max(220px,38svh)] object-contain
                  drop-shadow-xl select-none"
         />
       </picture>

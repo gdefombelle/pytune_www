@@ -15,9 +15,11 @@ const COLORS: Record<string, Vec> = {
 };
 // [instant, cible en cents, corde frappée]
 const SCORE: [number, number, boolean][] = [
-  [0, -13.5, true], [3.1, -7.2, true], [5.2, -2.4, true], [7, 1.3, true], [8.8, 0, true], [14.2, -23, false]
+  [0, -13.5, true], [1.9, -6.5, true], [3.3, -2.2, true], [4.5, 1.3, true], [5.7, 0, true], [10.7, -23, false]
 ];
-const LOOP = 15.8;
+const LOOP = 12.2;
+const SETTLED = 7.8; // l'aiguille est posée, la zone juste allumée
+const LISTENING = 0.65; // plus lent avec le son, pour entendre les battements
 const LIMIT = 22;
 
 const VERTEX = `#version 300 es
@@ -121,7 +123,8 @@ export class Dial {
   private target = 0;
   private glow = 1;
   // La page s'ouvre sur la note juste, comme l'image d'attente, puis la séance recommence.
-  private clock = 11.6;
+  private clock = 10;
+  private runs = 0;
   private step = SCORE.length - 2;
   private held: number | null = null;
   private pause = 0;
@@ -137,7 +140,8 @@ export class Dial {
     private text: HTMLElement,
     private still: boolean,
     private read: (reading: Reading) => void,
-    private shown: (ready: boolean) => void
+    private shown: (ready: boolean) => void,
+    private finished: () => void
   ) {
     this.watcher = new IntersectionObserver(([entry]) => {
       this.visible = entry.isIntersecting;
@@ -223,7 +227,7 @@ export class Dial {
   }
   get cents() { return this.position; }
 
-  private replay() { this.clock = 0; this.step = -1; this.pause = 0; }
+  private replay() { this.clock = 0; this.step = -1; this.pause = 0; this.runs++; }
   private strike() { if (this.sound) this.strings?.strike(); }
   private hidden = () => { if (document.hidden) this.strings?.mute(); };
   private lost = (event: Event) => {
@@ -251,7 +255,9 @@ export class Dial {
     if (this.held !== null) this.target = this.held;
     else if (this.pause > 0) { if ((this.pause -= elapsed) <= 0 && !this.still) this.replay(); }
     else if (!this.still) {
-      this.clock += elapsed;
+      const before = this.clock;
+      this.clock += elapsed * (this.sound ? LISTENING : 1);
+      if (this.runs === 1 && before < SETTLED && this.clock >= SETTLED) this.finished();
       if (this.clock >= LOOP) this.replay();
       while (this.step + 1 < SCORE.length && this.clock >= SCORE[this.step + 1][0]) {
         const [, target, struck] = SCORE[++this.step];

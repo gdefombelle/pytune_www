@@ -8,8 +8,10 @@
   let canvas: HTMLCanvasElement;
   let dial: Dial | undefined;
   let ready = $state(false);
+  let away = $state(false);
   let sound = $state(false);
   let reading = $state<Reading>({ cents: 0, hertz: 440, inTune: true });
+  let touched = false;
   let grip: { x: number; cents: number } | null = null;
 
   const format = (value: number, digits: number) =>
@@ -20,10 +22,39 @@
 
   onMount(() => {
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    dial = new Dial(canvas, text, still, (next) => (reading = next), (shown) => (ready = shown));
+    dial = new Dial(canvas, text, still, (next) => (reading = next), (shown) => (ready = shown), descend);
     dial.start().catch(() => (ready = false));
-    return () => dial?.stop();
+    // Sous la barre du haut, à demi transparente, les textes ne doivent pas rester visibles.
+    const edge = new IntersectionObserver(([entry]) => (away = entry.intersectionRatio < 0.2), { threshold: 0.2 });
+    edge.observe(section);
+    // Le moindre geste rend la main au visiteur : la page ne bouge plus toute seule.
+    const gestures = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+    const touch = () => (touched = true);
+    for (const gesture of gestures) addEventListener(gesture, touch, { passive: true });
+    return () => {
+      touched = true;
+      edge.disconnect();
+      for (const gesture of gestures) removeEventListener(gesture, touch);
+      dial?.stop();
+    };
   });
+
+  /** La note est juste : la page descend doucement jusqu'à la section suivante. */
+  function descend() {
+    const next = section.nextElementSibling;
+    if (touched || scrollY > 4 || !next) return;
+    const from = scrollY, distance = next.getBoundingClientRect().top - 44, start = performance.now();
+    let expected = from;
+    const step = (now: number) => {
+      if (touched || Math.abs(scrollY - expected) > 4) return;
+      const x = Math.min(1, Math.max(0, (now - start) / 1400));
+      expected = Math.round(from + distance * (x < 0.5 ? 4 * x ** 3 : 1 - (2 - 2 * x) ** 3 / 2));
+      scrollTo({ top: expected, behavior: 'instant' });
+      expected = scrollY;
+      if (x < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
 
   function listen() {
     sound = !sound;
@@ -45,7 +76,7 @@
 </script>
 
 <!-- svelte-ignore a11y_no_static_element_interactions -->
-<section class="dial" class:ready bind:this={section}
+<section class="dial" class:ready class:away bind:this={section}
   onpointerdown={grab} onpointermove={turn} onpointerup={release} onpointercancel={release}>
   <picture>
     <source media="(max-aspect-ratio: 95/100)" srcset="/assets/dial/attente-haut.webp" />
@@ -88,6 +119,8 @@
   canvas { opacity: 0; transition: opacity .6s; }
   .ready canvas { opacity: 1; }
   .text { position: absolute; left: var(--edge); bottom: clamp(32px, 6vh, 72px); max-width: calc(100% - 2 * var(--edge)); }
+  .text, .reading { transition: opacity .3s; }
+  .away .text, .away .reading { opacity: 0; }
   .title {
     margin: 0 0 26px;
     font-size: clamp(42px, min(5.2vw, 9vh), 80px);
