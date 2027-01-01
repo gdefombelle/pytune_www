@@ -57,9 +57,7 @@
 
       <!-- Primary -->
       <a
-        href={appHref('/piano-identify')}
-        target="_blank"
-        rel="noopener noreferrer"
+        href={$href('/discover')}
         class="px-14 py-4 rounded-full
                bg-[#2dc34a]/15 border border-[#2dc34a]
                text-[#a3ffb8] text-lg font-medium
@@ -72,7 +70,9 @@
 
       <!-- Secondary -->
       <a
-        href={$href('/discover')}
+        href={appHref('/piano-identify')}
+        target="_blank"
+        rel="noopener noreferrer"
         class="px-10 py-2.5 rounded-full
                border border-[#5fd4ff]/40
                text-[#7ee6ff] text-sm font-medium
