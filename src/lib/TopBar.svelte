@@ -12,6 +12,12 @@
   $: path = withoutLanguage($page.url.pathname);
   $: photoPage = path === '/for/piano-owners' || path === '/for/technicians-workshops';
 
+  const audiences = [
+    { path: '/for/piano-owners', label: 'photo.common.indy' },
+    { path: '/for/technicians-workshops', label: 'photo.common.pro' },
+    { path: '/for/schools', label: 'photo.common.training' }
+  ];
+
   const studioHref = appHref('/');
   const accountHref = appHref('/user');
 
@@ -62,7 +68,10 @@
   }
   function onLangKeydown(e: KeyboardEvent) {
     if (e.target !== e.currentTarget) return;
-    if (e.key === 'Enter' || e.key === ' ') toggleLangMenu(e);
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      toggleLangMenu(e);
+    }
     else if (e.key === 'Escape') showLangMenu = false;
   }
 
@@ -73,7 +82,7 @@
 
 </script>
 
-<nav class="navbar">
+<nav class="navbar" class:photo={photoPage}>
   <!-- LEFT -->
   <div class="nav-left">
     <a
@@ -83,15 +92,15 @@
     >
       {$t('navbar.home')}
     </a>
-    <!-- Desktop / tablette -->
-   <a
-      href={studioHref}
-      class="nav-link nav-secondary hide-sm"
-    >
-      Studio
+    <a href={studioHref} class="nav-link nav-secondary hide-sm">
+      {$t('photo.common.studio')}
     </a>
-
-
+    {#each audiences as link}
+      <a href={$href(link.path)} class="nav-link nav-secondary hide-sm"
+        class:active={path === link.path} aria-current={path === link.path ? 'page' : undefined}>
+        {$t(link.label)}
+      </a>
+    {/each}
     <a href={$href('/plans')} class="nav-link nav-secondary hide-sm" class:active={isActive('/plans')}>
       {$t('navbar.pricing')}
     </a>
@@ -123,11 +132,17 @@
           class="mobile-item"
           on:click={() => (showMobileMenu = false)}
         >
-          Studio
+          {$t('photo.common.studio')}
         </a>
+        {#each audiences as link}
+          <a href={$href(link.path)} class="mobile-item" aria-current={path === link.path ? 'page' : undefined}
+            on:click={() => (showMobileMenu = false)}>
+            {$t(link.label)}
+          </a>
+        {/each}
 
         <a href={$href('/plans')} class="mobile-item" on:click={() => (showMobileMenu = false)}>
-          {$t('navbar.mobilePricing')}
+          {$t('navbar.pricing')}
         </a>
       </div>
     {/if}
@@ -146,6 +161,7 @@
     <a
       href={accountHref}
       class="user-link"
+      aria-label={$t('navbar.login')}
       target="_blank"
       rel="noopener noreferrer"
     >
@@ -209,7 +225,7 @@
   }
   .navbar {
     display: grid;
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     align-items: center;
     padding: 0 18px;
     background: rgba(0, 0, 0, 0.92);
@@ -224,18 +240,19 @@
     box-sizing: border-box;
   }
 
+  .navbar.photo { grid-template-columns: minmax(0, 1fr) 0 auto; }
+
   .nav-left {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 8px;
     position: relative;
     min-width: 0;
   }
 
   .nav-center {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
+    grid-column: 2;
+    min-width: 0;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -243,6 +260,7 @@
   }
 
   .nav-right {
+    grid-column: 3;
     display: flex;
     align-items: center;
     gap: 10px;
@@ -284,22 +302,30 @@
 
   /* USER */
   .user-link {
+    position: relative;
     display: flex;
     align-items: center;
     text-decoration: none;
     padding: 2px 6px;
     border-radius: 999px;
-    background: rgba(15, 23, 42, 0.85);
-    border: 1px solid var(--pytune-blue);
     gap: 4px;
     transition: background 0.18s ease, border-color 0.18s ease;
     flex-shrink: 0;
     color: var(--pytune-blue);
   }
 
-  .user-link:hover {
+  .user-link::before {
+    content: '';
+    position: absolute;
+    inset: 9px 0;
+    z-index: -1;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, .85);
+    border: 1px solid var(--pytune-blue);
+  }
+
+  .user-link:hover::before {
     background: rgba(15, 23, 42, 1);
-     border-color: var(--pytune-blue);
   }
 
   .user-icon {
@@ -347,7 +373,7 @@
   .lang-menu {
     position: absolute;
     right: 0;
-    top: 38px;
+    top: 44px;
     background: rgba(0, 0, 0, 0.95);
     border: 1px solid rgba(31, 182, 255, 0.55);
     border-radius: 6px;
@@ -377,7 +403,7 @@
   /* HAMBURGER + MOBILE MENU */
 
   .hamburger-btn {
-    display: none; /* shown only on small devices */
+    display: none;
     background: none;
     border: none;
     padding: 2px 4px;
@@ -396,6 +422,8 @@
   }
 
   .mobile-menu {
+    max-height: calc(100dvh - 44px);
+    overflow-y: auto;
     position: fixed;
     top: 44px;
     left: 0;
@@ -410,6 +438,9 @@
   }
 
   .mobile-item {
+    flex: none;
+    display: flex;
+    align-items: center;
     color: #e5e7eb;
     text-decoration: none;
     font-size: 0.95rem;
@@ -425,49 +456,31 @@
 
   .show-sm { display: none; }
 
-  /* --------- Responsive --------- */
-  @media (max-width: 640px) {
-    .navbar {
-      padding: 0 10px;
-      height: 40px;
-    }
-
-    .nav-left {
-      gap: 6px;
-    }
-
-    .nav-right {
-      gap: 6px;
-    }
-
-    .nav-link.nav-secondary {
-      display: none;
-    }
-
-    .welcome {
-      font-size: 0.9rem;
-    }
-
-    .user-firstname {
-      display: none;
-    }
-
-    .hide-xs {
-      display: none;
-    }
-
-    .show-sm {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .mobile-menu {
-      top: 40px;
-    }
-     .hide-sm {
-      display: none;
-    }
+  .nav-link, .hamburger-btn, .mobile-item, .user-link, .lang-container, .flag-btn {
+    min-height: 44px;
+    min-width: 44px;
   }
+  .nav-link, .user-link, .lang-container, .flag-btn {
+    align-items: center;
+    justify-content: center;
+  }
+  .flag-btn { display: flex; }
+  .navbar :focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
+  .mobile-item[aria-current] { color: #3fcf8e; }
 
+  /* Reserve equal space on both sides of the title. The two photo
+     pages have no title in the bar and can keep their links longer. */
+  @media (max-width: 1239px) {
+    .navbar:not(.photo) .hide-sm { display: none; }
+    .navbar:not(.photo) .show-sm { display: inline-flex; align-items: center; justify-content: center; }
+  }
+  @media (max-width: 740px) {
+    .navbar { padding-inline: 8px; }
+    .nav-right { gap: 0; }
+    .user-link::before { inset-inline: 5px; }
+    .navbar .hide-sm, .hide-xs { display: none; }
+    .navbar .show-sm { display: inline-flex; align-items: center; justify-content: center; }
+    .welcome { font-size: .9rem; }
+    .nav-center { max-width: calc(100vw - 200px); }
+  }
 </style>

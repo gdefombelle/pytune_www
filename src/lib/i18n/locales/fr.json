@@ -1439,6 +1439,10 @@
   },
   "photo": {
     "common": {
+      "studio": "Studio",
+      "indy": "Indy",
+      "pro": "Pro",
+      "training": "Formation",
       "credit": "Images d’illustration, la plupart créées avec une IA. Écrans adaptés de PyTune.",
       "available": "Disponible",
       "soon": "Bientôt",
