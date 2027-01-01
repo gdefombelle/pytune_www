@@ -33,6 +33,14 @@
     "terms": "Conditions"
   },
   "landing": {
+    "dial": {
+      "title": "Chaque note a sa place.",
+      "listen": "Écouter",
+      "mute": "Couper le son",
+      "note": "La4",
+      "unit": "cents",
+      "alt": "Grand cadran d’accordeur vert, l’aiguille rouge posée sur zéro"
+    },
     "hero": {
       "eyebrow": "Présentation de PyTune",
       "title": "Conçu pour les pianos acoustiques.",

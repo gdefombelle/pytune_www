@@ -3,7 +3,10 @@
   import { href } from '$lib/i18n/langStore';
   import { t } from '$lib/i18n/langStore';
   import { appHref } from '$lib/navigation/origins';
+  import TuningDial from '$lib/dial/TuningDial.svelte';
 </script>
+
+<TuningDial />
 
 <div
   class="min-h-screen w-full bg-cover bg-center bg-no-repeat text-[#F4E8C2]

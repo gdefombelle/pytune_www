@@ -16,6 +16,14 @@
     "rights": "Alle Rechte vorbehalten."
   },
   "landing": {
+    "dial": {
+      "title": "Jeder Ton hat seinen Platz.",
+      "listen": "Anhören",
+      "mute": "Ton aus",
+      "note": "A4",
+      "unit": "Cent",
+      "alt": "Große grüne Stimmanzeige, die rote Nadel steht auf null"
+    },
     "hero": {
       "eyebrow": "PyTune vorgestellt",
       "title": "Entwickelt für akustische Klaviere.",

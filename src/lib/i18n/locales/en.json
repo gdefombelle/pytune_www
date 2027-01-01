@@ -33,6 +33,14 @@
     "terms": "Terms"
   },
   "landing": {
+    "dial": {
+      "title": "Every note has its place.",
+      "listen": "Listen",
+      "mute": "Mute",
+      "note": "A4",
+      "unit": "cents",
+      "alt": "Large green tuning dial with its red needle resting on zero"
+    },
     "hero": {
       "eyebrow": "Introducing PyTune",
       "title": "Built for acoustic pianos.",
