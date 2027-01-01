@@ -2,7 +2,14 @@
   import { href } from '$lib/i18n/langStore';
   import { t } from '$lib/i18n/langStore';
   import { appHref } from '$lib/navigation/origins';
-  import Photo from '$lib/photo/Photo.svelte';
+  import Photo, { type PhotoName } from '$lib/photo/Photo.svelte';
+
+  const community: { key: string; path: string; photo: PhotoName; alt: string }[] = [
+    { key: 'church', path: '/for/churches-community#church', photo: 'eglise-nef', alt: 'photo.community.hero.alt' },
+    { key: 'synagogue', path: '/for/churches-community#synagogue', photo: 'synagogue-piano', alt: 'photo.community.synagogue.alt' },
+    { key: 'conservatory', path: '/for/schools#conservatory', photo: 'conservatoire-pianos', alt: 'photo.training.fleet.alt' },
+    { key: 'training', path: '/for/schools', photo: 'formation-salle', alt: 'photo.training.hero.alt' }
+  ];
 </script>
 
 <div
@@ -121,29 +128,38 @@
           </div>
         </div>
       </a>
+    </div>
+  </section>
 
-      <a
-        href={$href('/for/churches-community')}
-        class="group h-full md:col-span-2 flex flex-col rounded-3xl p-8 bg-[#020509]
-               border border-[#0c141b]
-               hover:border-[#aaf0c1]/60
-               hover:shadow-[0_0_40px_rgba(170,240,193,0.2)]
-               transition-all duration-500 text-left"
-      >
-        <h3 class="text-xl text-[#aaf0c1] mb-4 font-medium">
-          {$t('discover.routing.card3.title')}
-        </h3>
+  <!-- COMMUNAUTÉ -->
+  <section class="max-w-[1300px] mx-auto px-6 pb-20 text-center">
+    <h2 class="text-3xl md:text-4xl font-light tracking-wide mb-4 text-[#F4E8C2]">
+      {$t('discover.routing.community.title')}
+    </h2>
+    <p class="text-[#F4E8C2]/70 mb-12 text-[15px]">{$t('discover.routing.community.intro')}</p>
 
-        <p class="text-[#F4E8C2]/80 mb-6 leading-relaxed text-[15px]">
-          {#each $t('discover.routing.card3.lines') as line}
-            {line}<br />
-          {/each}
-        </p>
-
-        <div class="mt-auto uppercase text-[12px] tracking-[0.2em] text-[#aaf0c1]">
-          {$t('discover.routing.card3.cta')} →
-        </div>
-      </a>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+      {#each community as card}
+        <a
+          href={$href(card.path)}
+          class="group h-full flex flex-col overflow-hidden rounded-3xl bg-[#020509] text-left
+                 border border-[#2a2416] hover:border-[#ffd87a]/60
+                 hover:shadow-[0_0_50px_rgba(255,216,122,0.2)] transition-all duration-500"
+        >
+          <div class="thumb {card.key}">
+            <Photo name={card.photo} alt={$t(card.alt)}
+              sizes="(max-width: 639px) 120vw, 780px" />
+          </div>
+          <div class="px-8 pb-8 pt-5">
+            <h3 class="text-3xl text-[#ffd87a] mb-3 font-semibold">
+              {$t(`discover.routing.community.cards.${card.key}.title`)}
+            </h3>
+            <p class="text-[#F4E8C2]/80 text-[15px]">
+              {$t(`discover.routing.community.cards.${card.key}.text`)} <span class="text-[#ffd87a]">→</span>
+            </p>
+          </div>
+        </a>
+      {/each}
     </div>
   </section>
 
@@ -200,18 +216,24 @@
   .thumb { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #000; }
   .thumb :global(img) {
     height: 100%;
+    object-position: var(--at, center) !important;
     transform: scale(var(--zoom));
     transform-origin: var(--focus);
     transition: transform 0.7s ease;
   }
   .indy { --zoom: 1.5; --focus: 78% 70%; }
   .pro { --zoom: 1.6; --focus: 52% 62%; }
+  /* Communauté : photo presque entière, pour garder les écrans en couleur. */
+  .church, .synagogue, .conservatory, .training { --zoom: 1; --focus: center; aspect-ratio: 4 / 3; }
+  .church { --zoom: 1.15; --focus: 80% 100%; --at: 50% 100%; }
+  .synagogue { --at: 50% 70%; }
   .thumb::after {
     content: '';
     position: absolute;
     inset: 50% 0 0;
     background: linear-gradient(transparent, #020509);
   }
+  .church::after, .synagogue::after, .conservatory::after, .training::after { inset: 92% 0 0; }
   .audience {
     position: absolute;
     z-index: 1;

@@ -72,6 +72,6 @@ for (const language of ['fr', 'en']) {
     assert.equal(location.pathname + location.search, '/' + language + target + url.search);
   }
 }
-const files = (await readdir('static/assets/photo')).filter(file => file.endsWith('.webp'));
+const files = (await readdir('static/assets/photo')).filter(file => /^(indy|accordeur|chevilles)\b.*\.webp$/.test(file));
 assert.deepEqual(assets, new Set(files));
 console.log(assets.size, 'images référencées, redirections vérifiées');

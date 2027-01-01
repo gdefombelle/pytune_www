@@ -460,89 +460,6 @@
         "note": "We adapt the deployment to your reality: boutique maker, global brand or distributor group."
       }
     },
-    "churches": {
-      "hero": {
-        "badge": "PyTune · For churches, schools & community spaces",
-        "title": "Keep your community piano\nsounding its best — for free.",
-        "subtitle": "Whether it’s in a church, school, community hall, or rehearsal room, PyTune helps you care for a shared piano with clear diagnostics, simple language, and tools that respect limited budgets.",
-        "bullets": [
-          "PyTune Free is enough for most single community pianos.",
-          "No installation required — runs in your browser or app on phone, tablet, or computer.",
-          "Designed for real acoustic pianos: upright, grand, modern, or vintage."
-        ],
-        "cta_primary": "Create your free community account",
-        "cta_secondary": "See how PyTune works",
-        "footnote": "Your first piano is free — forever. Community plans for multiple pianos are available if you need them, but you never have to upgrade just to care for one instrument."
-      },
-      "what": {
-        "title": "What PyTune does for your community piano",
-        "cards": [
-          {
-            "title": "Keep the ministry piano ready for every service",
-            "text": "PyTune helps you monitor how far the piano has drifted, which areas need attention, and when it is time to call a technician — so worship, rehearsals, and concerts can rely on a stable instrument."
-          },
-          {
-            "title": "Simple health checks any volunteer can run",
-            "text": "With a phone, tablet, or laptop, a volunteer can play a short guided sequence or take a few photos. PyTune turns this into a clear “health snapshot” without needing technical knowledge."
-          },
-          {
-            "title": "Shareable reports for your tuner or donor board",
-            "text": "Generate a friendly report that explains the current state, recent changes, and priorities. You can send it to your tuner, leadership team, or donors to support maintenance decisions."
-          },
-          {
-            "title": "A digital history for your community piano",
-            "text": "Keep a record of tunings, technician visits, major work, and events. Over time, you build a simple digital history that proves how you’ve cared for the instrument entrusted to your community."
-          }
-        ]
-      },
-      "team": {
-        "title": "Made for teams, volunteers, and partners",
-        "subtitle": "PyTune is simple enough for volunteers and powerful enough for professionals. You decide who has access: music leaders, administrators, outside technicians, or donors.",
-        "cards": [
-          {
-            "title": "Music leaders & worship teams",
-            "text": "Know in advance if the piano is ready for Sunday, for choir rehearsal, or for a special concert — instead of discovering problems at the last minute."
-          },
-          {
-            "title": "Volunteers & administrators",
-            "text": "Even without musical training, volunteers can run checkups, store pictures, and send reports, making communication with technicians easier and more precise."
-          },
-          {
-            "title": "Technicians & partners",
-            "text": "Your regular tuner can use PyTune diagnostics to prepare visits, prioritise work, and explain what is realistically possible within your budget."
-          }
-        ]
-      },
-      "steps": {
-        "title": "How it feels as a church or community user",
-        "items": [
-          {
-            "number": "01",
-            "title": "Tell PyTune about your piano",
-            "text": "Share what you know: brand, approximate age, location (sanctuary, chapel, hall), and a few photos. PyTune creates a digital profile that can follow the instrument over the years."
-          },
-          {
-            "number": "02",
-            "title": "Run a quick free diagnosis",
-            "text": "Play a short guided sequence or a few test notes. PyTune listens and measures tuning drift, stability hints, and key indicators — using the microphone you already have."
-          },
-          {
-            "number": "03",
-            "title": "See what needs attention — in plain language",
-            "text": "You get a clear summary: which areas are most out of tune, whether the piano is serviceable for now, and when it would be wise to schedule professional work."
-          },
-          {
-            "number": "04",
-            "title": "Share the report if you want",
-            "text": "You can keep the results private, or send a report link to your tuner, pastor, board, or donors. Everyone sees the same facts, which makes decisions and funding conversations easier."
-          }
-        ]
-      },
-      "cta": {
-        "primary": "Start PyTune for your church or community",
-        "footnote": "Use PyTune Free as long as you need it. When you have several pianos or campuses, you can grow into community and Pro plans — without losing any history."
-      }
-    },
     "investors": {
       "hero": {
         "badge": "PyTune · For investors & strategic partners",
@@ -984,13 +901,27 @@
         ],
         "cta": "Explore the Pro offer"
       },
-      "card3": {
-        "title": "You look after several pianos",
-        "lines": [
-          "Music schools, conservatories, parishes, community venues.",
-          "Track each instrument, share access with your team."
-        ],
-        "cta": "Learn more"
+      "community": {
+        "title": "The community",
+        "intro": "A shared piano, a piano to learn on.",
+        "cards": {
+          "church": {
+            "title": "Church",
+            "text": "Ready before the choir."
+          },
+          "synagogue": {
+            "title": "Synagogue",
+            "text": "A piano with a story."
+          },
+          "conservatory": {
+            "title": "Conservatory",
+            "text": "The whole fleet, piano by piano."
+          },
+          "training": {
+            "title": "Training",
+            "text": "The class follows live, in the room or remotely."
+          }
+        }
       }
     },
     "proof": {
@@ -1066,42 +997,6 @@
       "original7": "L’art de l’accordage"
     }
   },
-  "schools": {
-    "livesync": {
-      "title": "One gesture shown, ten students seeing the same thing",
-      "subtitle": "The teacher’s screen, streamed live to every station.",
-      "body": "Teaching tuning means getting several people to look at the same place at the same moment. With LiveSync, the teacher measures and everyone follows the curves on their own screen. No other tool on the market allows it.",
-      "case1": {
-        "title": "In the workshop",
-        "body": "The instructor works on the instrument while the class watches the readings in real time, rather than over their shoulder."
-      },
-      "case2": {
-        "title": "Remotely",
-        "body": "An absent student, a visiting expert, a second site: the session can be followed from anywhere, with nothing to install."
-      }
-    },
-    "label": "PYTUNE ™ · EDUCATION",
-    "title": "Keep every piano ready for students.",
-    "intro": "Fleet monitoring, scheduled reminders, consistent tuning standards and shareable reports — built for schools, conservatories and music departments.",
-    "plans": "See Pro plans",
-    "dashboard": "School Dashboard",
-    "fleet": "Fleet view",
-    "fleetText": "See all instruments at a glance: status, last service, priority, and room/location.",
-    "reminders": "Scheduled reminders",
-    "reminderText": "Automatic follow-ups for tuning & maintenance cycles — per piano, per room, per semester.",
-    "reports": "Reports & continuity",
-    "reportText": "Shareable service reports for administration and teachers, with measurable acoustic data.",
-    "register": "1) Register instruments",
-    "registerText": "Identify pianos (photos + data) and build a clean inventory.",
-    "history": "2) Track service history",
-    "historyText": "Attach diagnostics and tuning sessions, keep everything consistent year to year.",
-    "quality": "3) Keep quality stable",
-    "qualityText": "Reminders + prioritization so practice rooms stay reliable all semester.",
-    "ready": "Ready to manage a piano fleet the pro way?",
-    "readyText": "Start with a few instruments, then scale to the whole school. We’ll add deeper features (multi-user roles, room plans, budgeting reports) as the platform grows.",
-    "contact": "Contact / Pricing",
-    "explore": "Explore School Dashboard"
-  },
   "seo": {
     "home": {
       "document": "PyTune — Piano intelligence for acoustic pianos",
@@ -1157,12 +1052,12 @@
       "description": "See how PyTune works with acoustic piano manufacturers and distributors."
     },
     "for-churches-community": {
-      "title": "PyTune for Churches & Community",
-      "description": "Check the pianos at your church or community venue and plan their care."
+      "title": "PyTune for Churches, Synagogues & Community",
+      "description": "Follow the condition of the piano at your church, synagogue or community venue and plan its care."
     },
     "for-schools": {
-      "title": "PyTune for Schools & Conservatories",
-      "description": "Track the condition of pianos at your school or conservatory and plan maintenance."
+      "title": "Tuning Training & Conservatories",
+      "description": "Live measurements on every student’s screen, in the room or remotely, and your whole piano fleet followed one by one."
     },
     "for-investors": {
       "title": "PyTune for Investors",
@@ -1446,7 +1341,8 @@
       "credit": "Illustrative images, most of them created with AI. Screens adapted from PyTune.",
       "available": "Available",
       "soon": "Coming soon",
-      "testing": "In testing"
+      "testing": "In testing",
+      "community": "Community"
     },
     "indy": {
       "hero": {
@@ -1567,6 +1463,120 @@
         "alt": "A tuner with his eyes closed, an earbud in his ear and a watch on his wrist",
         "title": "The note on your wrist",
         "text": "PyTune Watch follows the session on your iPhone. You look up only when you want to."
+      }
+    },
+    "community": {
+      "hero": {
+        "alt": "In the nave of an empty church, a ray of light; a woman plays an upright piano with a phone on top",
+        "title": "A piano for everyone, and someone looking after it.",
+        "text": "Church, synagogue, choir, community group: PyTune tells you how your piano is doing, and remembers what has been done for it."
+      },
+      "action": "Request free access",
+      "note": "Free for places of worship and nonprofits, on request",
+      "church": {
+        "alt": "An adult choir sings in a church around a grand piano covered with sheet music",
+        "title": "At church, before the choir arrives",
+        "text": "A volunteer plays a few notes with a phone on the piano. In under five minutes, you know how well it is holding its tune."
+      },
+      "synagogue": {
+        "alt": "In an empty synagogue, a man plays a grand piano with a tablet on the music desk",
+        "title": "At the synagogue, a piano with a story",
+        "text": "It accompanies the choir, the celebrations and the concerts, and passes from hand to hand. PyTune keeps its file, its measurements and the story of its care."
+      },
+      "choir": {
+        "alt": "A choir rehearses around a grand piano lit by a small lamp",
+        "title": "The choir takes its pitch from it",
+        "text": "If the piano has gone flat, everyone goes flat with it. PyTune measures its A4 and how far each note has drifted, and tells you in plain words."
+      },
+      "listen": {
+        "alt": "A man in a dark kippah listens to a note, his phone resting on the upright piano",
+        "title": "No need to know how to tune",
+        "text": "The screen shows the key, you play it, and the measurement takes care of itself. All you have to do is listen."
+      },
+      "steps": [
+        {
+          "title": "1. Someone measures",
+          "text": "A volunteer, a musician, a caretaker: a phone and a few minutes are enough."
+        },
+        {
+          "title": "2. Everyone follows",
+          "text": "The manager, the pianist and the choir director see the same report, in the same words."
+        },
+        {
+          "title": "3. The tuner comes prepared",
+          "text": "They know which piano is waiting, what has been done, and what has moved since."
+        }
+      ],
+      "more": {
+        "title": "Do you teach?",
+        "text": "Conservatories, music schools, tuning courses: follow the session live, in the room or remotely.",
+        "link": "Explore training"
+      },
+      "closing": {
+        "title": "Music brings us together. Let’s care for the piano.",
+        "text": "Tell us about your venue, your musicians and your pianos."
+      }
+    },
+    "training": {
+      "hero": {
+        "alt": "An instructor tunes a grand piano in front of her students; the big screen, laptops and tablets show the same measurement",
+        "title": "One gesture. The whole class sees it.",
+        "text": "The instructor tunes. The measurement appears live on the big screen, and on each student’s tablet or laptop, in the room or remotely."
+      },
+      "action": "Tell us about your school",
+      "note": "With LiveSync",
+      "seat": {
+        "alt": "From a student’s seat: the laptop and the big screen show the same measurement while the instructor works at the piano",
+        "title": "From the back row or the front",
+        "text": "No more leaning over someone’s shoulder. Every student has the measurement in front of them, at the moment the note sounds."
+      },
+      "gesture": {
+        "alt": "A hand on the tuning lever; a phone on its tripod and the big screen show the same note",
+        "title": "The phone listens, the screens follow",
+        "text": "One iPhone at the edge of the piano is enough. With LiveSync, the note, its deviation and its curve arrive live on every screen in the session."
+      },
+      "home": {
+        "alt": "In the evening, at home, a student follows the session on her laptop beside her open upright piano",
+        "title": "And at home, the same lesson",
+        "text": "Invite the student who could not come, a colleague, another school. They follow the session live, wherever they are, on their own screen."
+      },
+      "screen": {
+        "alt": "An instructor explains, her hand on the tuning lever, in front of a very large screen",
+        "title": "You show, they understand",
+        "text": "The pin barely moves, and the needle responds. The link between hand, ear and measurement becomes visible to everyone."
+      },
+      "steps": [
+        {
+          "title": "1. Open the session",
+          "text": "Choose the piano, set down the iPhone: it is the microphone for the class."
+        },
+        {
+          "title": "2. Invite your students",
+          "text": "Each one joins on a tablet, a laptop or the TV, in the room or remotely."
+        },
+        {
+          "title": "3. Tune",
+          "text": "Everyone follows the same note, the same needle, the same curve."
+        }
+      ],
+      "corridor": {
+        "alt": "A conservatory corridor in the evening; a man listens to a student behind a glass door",
+        "title": "At the conservatory, pianos that play all day",
+        "text": "Practice rooms, classrooms, the stage: each one ages at its own pace. PyTune listens to them one by one, and remembers them all."
+      },
+      "fleet": {
+        "alt": "Five grand pianos lined up under their lamps; a woman holds a tablet showing the curve of the first one",
+        "title": "The whole fleet, piano by piano",
+        "text": "Every instrument has its file, its diagnoses and its visits. You can see which one needs you most."
+      },
+      "lesson": {
+        "alt": "A student and her teacher listen to a note fade, a tablet on the music desk",
+        "title": "Learning to listen",
+        "text": "The student plays, the teacher stays silent, the note fades. The measurement comes afterwards, to confirm what the ear heard."
+      },
+      "closing": {
+        "title": "What if your next lesson were live?",
+        "text": "Tell us about your school, your students and your pianos."
       }
     }
   }

@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { t } from '$lib/i18n/langStore';
+  import { href, t } from '$lib/i18n/langStore';
   import type fr from '$lib/i18n/locales/fr.json';
   import { appHref, pocketOrigin } from '$lib/navigation/origins';
   import Photo, { type PhotoName } from './Photo.svelte';
 
-  type Audience = 'indy' | 'pro';
+  type Audience = 'indy' | 'pro' | 'community' | 'training';
   type Status = 'available' | 'soon' | 'testing';
   type Copy = { title: string; text: string };
   type Feature = Copy & { alt: string; portrait?: string };
@@ -12,7 +12,15 @@
   const photo: typeof fr.photo = $derived($t('photo'));
   const content = $derived(photo[audience]);
   const indy = $derived(audience === 'indy');
-  const signup = $derived(appHref(indy ? '/get-started' : '/professionals/register'));
+  const signup = $derived(indy ? appHref('/get-started')
+    : audience === 'pro' ? appHref('/professionals/register') : $href('/contacts/community'));
+  const openings: Record<Audience, [PhotoName, string]> = {
+    indy: ['indy-fenetre', '72% 50%'],
+    pro: ['accordeur-scene', '50% 62%'],
+    community: ['eglise-nef', '50% 88%'],
+    training: ['formation-salle', 'center']
+  };
+  const opening = $derived(openings[audience]);
 </script>
 
 {#snippet status(label: Status)}
@@ -31,26 +39,26 @@
   </div>
 {/snippet}
 
-{#snippet wide(copy: Feature, name: PhotoName, ratio: string, label: Status, position = 'center')}
+{#snippet wide(copy: Feature, name: PhotoName, ratio: string, label?: Status, position = 'center')}
   <section class="wide" class:monochrome={name === 'chevilles'}>
     <Photo {name} alt={copy.alt} {ratio} {position} />
     <div class="columns inset">
       <h2>{copy.title}</h2>
       <div class="caption">
         <p>{copy.text}</p>
-        {@render status(label)}
+        {#if label}{@render status(label)}{/if}
       </div>
     </div>
   </section>
 {/snippet}
 
-{#snippet details(items: Copy[], ordered: boolean)}
+{#snippet details(items: Copy[], ordered: boolean, labelled = true)}
   <svelte:element this={ordered ? 'ol' : 'ul'} class="details inset">
     {#each items as item, i}
       <li>
         <h3>{item.title}</h3>
         <span>{item.text}</span>
-        {@render status(i === 0 ? 'available' : 'soon')}
+        {#if labelled}{@render status(i === 0 ? 'available' : 'soon')}{/if}
       </li>
     {/each}
   </svelte:element>
@@ -61,9 +69,9 @@
 {/snippet}
 
 <article class="photo-page">
-  <section class="opening">
-    <Photo name={indy ? 'indy-fenetre' : 'accordeur-scene'} alt={content.hero.alt}
-      position={indy ? '72% 50%' : '50% 62%'} priority />
+  <section class="opening" class:beside={audience === 'training'}>
+    <Photo name={opening[0]} alt={content.hero.alt} position={opening[1]} priority
+      sizes={audience === 'training' ? '(max-width: 860px) 100vw, 62vw' : '100vw'} />
     <div class="intro inset">
       <h1>{content.hero.title}</h1>
       <p>{content.hero.text}</p>
@@ -71,8 +79,10 @@
         {@render action()}
         {#if indy}
           <span>{photo.indy.free}</span>
-        {:else}
+        {:else if audience === 'pro'}
           <a class="pocket" href={pocketOrigin}>{photo.pro.pocket}</a>
+        {:else}
+          <span>{photo[audience === 'training' ? 'training' : 'community'].note}</span>
         {/if}
       </div>
     </div>
@@ -98,6 +108,32 @@
     <section>{@render split(owner.questions, 'indy-lecture', '6/5', '50% 40%', undefined, true)}</section>
     <section>{@render split(owner.expert, 'accordeur-profil', '6/5', '88% 20%', 'soon')}</section>
     {@render wide(owner.tuning, 'chevilles', '21/9', 'soon')}
+  {:else if audience === 'community'}
+    {@const place = photo.community}
+    <section id="church">{@render split(place.church, 'eglise-chorale', '4/3', '60% 50%')}</section>
+    <div id="synagogue">{@render wide(place.synagogue, 'synagogue-piano', '16/10', undefined, '50% 60%')}</div>
+    <section>{@render split(place.choir, 'synagogue-choeur', '4/3', '35% 50%', undefined, true)}</section>
+    <section class="grouped">
+      {@render split(place.listen, 'synagogue-ecoute', '1')}
+      {@render details(place.steps, true, false)}
+    </section>
+    <section class="centered inset">
+      <h2>{place.more.title}</h2>
+      <p>{place.more.text}</p>
+      <a class="pocket" href={$href('/for/schools')}>{place.more.link}</a>
+    </section>
+  {:else if audience === 'training'}
+    {@const school = photo.training}
+    <section>{@render split(school.seat, 'formation-place', '1')}</section>
+    {@render wide(school.gesture, 'formation-geste', '3/2', undefined, '50% 40%')}
+    <section>{@render split(school.home, 'formation-maison', '4/3', '45% 50%', undefined, true)}</section>
+    <section class="grouped">
+      {@render split(school.screen, 'formation-ecran', '4/3')}
+      {@render details(school.steps, true, false)}
+    </section>
+    <div id="conservatory">{@render wide(school.corridor, 'conservatoire-couloir', '16/10', undefined, '50% 70%')}</div>
+    <section>{@render split(school.fleet, 'conservatoire-pianos', '4/3')}</section>
+    <section>{@render split(school.lesson, 'conservatoire-lecon', '4/3', '60% 50%', undefined, true)}</section>
   {:else}
     {@const pro = photo.pro}
     <section class="grouped">
@@ -155,6 +191,11 @@
     inset: 0;
     background: linear-gradient(90deg, rgb(6 6 6 / 82%), rgb(6 6 6 / 60%) 32%, transparent 48%);
   }
+  .beside { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 5fr); align-items: center; min-height: 0; }
+  .beside::after { display: none; }
+  .beside > :global(img) { position: static; order: 1; height: auto; }
+  .beside .intro { width: auto; padding-right: 48px; }
+  [id] { scroll-margin-top: 72px; }
   .intro { position: relative; z-index: 1; width: min(41%, 560px); padding-block: 40px 72px; gap: 24px; }
   .intro p { color: #dcd9d0; font-size: 20px; line-height: 1.5; }
   .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 18px; color: #dcd9d0; }
@@ -208,6 +249,8 @@
   @media (max-width: 860px) {
     article, .credit { --edge: 20px; }
     .opening { display: block; min-height: 0; }
+    .opening.beside > :global(img) { aspect-ratio: auto; }
+    .beside .intro { padding-right: var(--edge); }
     .opening::after { display: none; }
     .opening > :global(img), .pair :global(img) { position: static; height: auto; aspect-ratio: 1; }
     .intro { width: auto; }

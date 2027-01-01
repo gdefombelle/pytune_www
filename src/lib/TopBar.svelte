@@ -10,7 +10,7 @@
   import { publicPageKey } from '$lib/navigation/publicRoutes';
 
   $: path = withoutLanguage($page.url.pathname);
-  $: photoPage = path === '/for/piano-owners' || path === '/for/technicians-workshops';
+  $: photoPage = ['/for/piano-owners', '/for/technicians-workshops', '/for/churches-community', '/for/schools'].includes(path);
 
   const audiences = [
     { path: '/for/piano-owners', label: 'photo.common.indy' },
@@ -468,7 +468,7 @@
   .navbar :focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
   .mobile-item[aria-current] { color: #3fcf8e; }
 
-  /* Reserve equal space on both sides of the title. The two photo
+  /* Reserve equal space on both sides of the title. The photo
      pages have no title in the bar and can keep their links longer. */
   @media (max-width: 1239px) {
     .navbar:not(.photo) .hide-sm { display: none; }
