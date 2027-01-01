@@ -2,6 +2,7 @@
   import { href } from '$lib/i18n/langStore';
   import { t } from '$lib/i18n/langStore';
   import { appHref } from '$lib/navigation/origins';
+  import Photo from '$lib/photo/Photo.svelte';
 </script>
 
 <div
@@ -58,56 +59,72 @@
       {$t('discover.routing.intro')}
     </p>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
       <a
         href={$href('/for/piano-owners')}
-        class="group h-full flex flex-col rounded-3xl p-8 bg-[#020509]
+        class="group h-full flex flex-col overflow-hidden rounded-3xl bg-[#020509]
                border border-[#0f1d15]
                hover:border-[#2dc34a]/70
                hover:shadow-[0_0_50px_rgba(45,195,74,0.25)]
                transition-all duration-500 text-left"
       >
-        <h3 class="text-xl text-[#a3ffb8] mb-4 font-medium">
-          {$t('discover.routing.card1.title')}
-        </h3>
+        <div class="thumb indy">
+          <Photo name="indy-fenetre" alt={$t('photo.indy.hero.alt')}
+            sizes="(max-width: 767px) 160vw, 1000px" />
+          <span class="audience text-[#a3ffb8]">Indy</span>
+        </div>
 
-        <p class="text-[#F4E8C2]/80 mb-6 leading-relaxed text-[15px]">
-          {#each $t('discover.routing.card1.lines') as line}
-            {line}<br />
-          {/each}
-        </p>
+        <div class="flex flex-col grow p-8">
+          <h3 class="text-2xl text-[#a3ffb8] mb-4 font-medium">
+            {$t('discover.routing.card1.title')}
+          </h3>
 
-        <div class="mt-auto uppercase text-[12px] tracking-[0.2em] text-[#2dc34a]">
-          {$t('discover.routing.card1.cta')} →
+          <p class="text-[#F4E8C2]/80 mb-6 leading-relaxed text-[15px]">
+            {#each $t('discover.routing.card1.lines') as line}
+              {line}<br />
+            {/each}
+          </p>
+
+          <div class="mt-auto uppercase text-[12px] tracking-[0.2em] text-[#2dc34a]">
+            {$t('discover.routing.card1.cta')} →
+          </div>
         </div>
       </a>
 
       <a
         href={$href('/for/technicians-workshops')}
-        class="group h-full flex flex-col rounded-3xl p-8 bg-[#020509]
+        class="group h-full flex flex-col overflow-hidden rounded-3xl bg-[#020509]
                border border-[#1a3040]
                hover:border-[#1fb6ff]/70
                hover:shadow-[0_0_60px_rgba(31,182,255,0.3)]
                transition-all duration-500 text-left"
       >
-        <h3 class="text-xl text-[#5fd4ff] mb-4 font-medium">
-          {$t('discover.routing.card2.title')}
-        </h3>
+        <div class="thumb pro">
+          <Photo name="accordeur-scene" alt={$t('photo.pro.hero.alt')}
+            sizes="(max-width: 767px) 160vw, 1000px" />
+          <span class="audience text-[#5fd4ff]">Pro</span>
+        </div>
 
-        <p class="text-[#F4E8C2]/80 mb-6 leading-relaxed text-[15px]">
-          {#each $t('discover.routing.card2.lines') as line}
-            {line}<br />
-          {/each}
-        </p>
+        <div class="flex flex-col grow p-8">
+          <h3 class="text-2xl text-[#5fd4ff] mb-4 font-medium">
+            {$t('discover.routing.card2.title')}
+          </h3>
 
-        <div class="mt-auto uppercase text-[12px] tracking-[0.2em] text-[#1fb6ff]">
-          {$t('discover.routing.card2.cta')} →
+          <p class="text-[#F4E8C2]/80 mb-6 leading-relaxed text-[15px]">
+            {#each $t('discover.routing.card2.lines') as line}
+              {line}<br />
+            {/each}
+          </p>
+
+          <div class="mt-auto uppercase text-[12px] tracking-[0.2em] text-[#1fb6ff]">
+            {$t('discover.routing.card2.cta')} →
+          </div>
         </div>
       </a>
 
       <a
         href={$href('/for/churches-community')}
-        class="group h-full flex flex-col rounded-3xl p-8 bg-[#020509]
+        class="group h-full md:col-span-2 flex flex-col rounded-3xl p-8 bg-[#020509]
                border border-[#0c141b]
                hover:border-[#aaf0c1]/60
                hover:shadow-[0_0_40px_rgba(170,240,193,0.2)]
@@ -177,3 +194,34 @@
     </a>
   </section>
 </div>
+
+<style>
+  /* Les photos sont larges : on resserre sur le pianiste et sur l'accordeur. */
+  .thumb { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #000; }
+  .thumb :global(img) {
+    height: 100%;
+    transform: scale(var(--zoom));
+    transform-origin: var(--focus);
+    transition: transform 0.7s ease;
+  }
+  .indy { --zoom: 1.5; --focus: 78% 70%; }
+  .pro { --zoom: 1.6; --focus: 52% 62%; }
+  .thumb::after {
+    content: '';
+    position: absolute;
+    inset: 50% 0 0;
+    background: linear-gradient(transparent, #020509);
+  }
+  .audience {
+    position: absolute;
+    z-index: 1;
+    left: 2rem;
+    bottom: 0.25rem;
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 600;
+    line-height: 1.1;
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    :global(a:hover) > .thumb :global(img) { transform: scale(calc(var(--zoom) * 1.04)); }
+  }
+</style>
