@@ -914,6 +914,10 @@
         "intro": "A shared piano, a piano to learn on. Free for nonprofits and places of worship, subject to application review.",
         "free": "Free, subject to application review",
         "cards": {
+          "association": {
+            "title": "Cultural association",
+            "text": "An old piano, and children who listen."
+          },
           "church": {
             "title": "Church",
             "text": "Ready before the choir."
@@ -1476,9 +1480,9 @@
     },
     "community": {
       "hero": {
-        "alt": "In the nave of an empty church, a ray of light; a woman plays an upright piano with a phone on top",
+        "alt": "In a community hall, a child plays one note on an old upright piano; five children and a group leader listen, a tablet on the music desk",
         "title": "A piano for everyone, and someone looking after it.",
-        "text": "Church, synagogue, choir, community group: PyTune tells you how your piano is doing, and remembers what has been done for it."
+        "text": "Community group, choir, church, synagogue: PyTune tells you how your piano is doing, and remembers what has been done for it."
       },
       "action": "Request free access",
       "note": "Free for nonprofits and places of worship, subject to application review",
@@ -1487,9 +1491,14 @@
         "text": "Your piano brings people together, and PyTune supports you. Free access is granted after we review your application: tell us about your venue and your pianos in a few lines, and we review every request."
       },
       "church": {
-        "alt": "An adult choir sings in a church around a grand piano covered with sheet music",
-        "title": "At church, before the choir arrives",
-        "text": "A volunteer plays a few notes with a phone on the piano. In under five minutes, you know how well it is holding its tune."
+        "alt": "In a gospel church, a pianist leads a choir singing and clapping, a tablet on the music desk",
+        "title": "At church, the piano leads the voices",
+        "text": "Before rehearsal, a musician plays a few notes with a tablet on the music desk. In under five minutes, you know how well the piano is holding its tune."
+      },
+      "band": {
+        "alt": "A gospel band rehearses: grand piano, organ, drums, bass and singers around two microphones",
+        "title": "The organ stays put. The piano drifts.",
+        "text": "Drums, bass, organ, voices: the piano has to stay at the same pitch as the band. PyTune tells you before rehearsal whether it has moved, and by how much."
       },
       "synagogue": {
         "alt": "In an empty synagogue, a man plays a grand piano with a tablet on the music desk",

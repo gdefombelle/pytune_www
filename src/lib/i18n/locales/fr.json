@@ -914,6 +914,10 @@
         "intro": "Un piano partagé, un piano pour apprendre. Gratuit pour les associations et les lieux de culte, sur étude de dossier.",
         "free": "Gratuit sur étude de dossier",
         "cards": {
+          "association": {
+            "title": "Association culturelle",
+            "text": "Un vieux piano, et des enfants qui écoutent."
+          },
           "church": {
             "title": "Église",
             "text": "Prêt avant la chorale."
@@ -1476,9 +1480,9 @@
     },
     "community": {
       "hero": {
-        "alt": "Dans la nef d’une église vide, un rayon de lumière ; une femme joue d’un piano droit, un téléphone posé dessus",
+        "alt": "Dans la salle d’une association, une enfant joue une note sur un vieux piano droit ; cinq enfants et une animatrice écoutent, une tablette sur le pupitre",
         "title": "Un piano pour tous, et quelqu’un qui veille sur lui.",
-        "text": "Église, synagogue, chœur, association : PyTune vous dit comment va votre piano, et garde la mémoire de ce qu’on a fait pour lui."
+        "text": "Association, chœur, église, synagogue : PyTune vous dit comment va votre piano, et garde la mémoire de ce qu’on a fait pour lui."
       },
       "action": "Demander un accès gratuit",
       "note": "Gratuit pour les associations et les lieux de culte, sur étude de dossier",
@@ -1487,9 +1491,14 @@
         "text": "Votre piano rassemble, PyTune vous soutient. L’accès gratuit est accordé sur étude de dossier : présentez-nous votre lieu et vos pianos en quelques lignes, nous étudions chaque demande."
       },
       "church": {
-        "alt": "Une chorale d’adultes chante dans une église, autour d’un piano à queue couvert de partitions",
-        "title": "À l’église, avant que la chorale arrive",
-        "text": "Un bénévole joue quelques notes, le téléphone posé sur le piano. En moins de cinq minutes, vous savez où en est son accord."
+        "alt": "Dans une église gospel, un pianiste mène une chorale qui chante en frappant dans ses mains, une tablette sur le pupitre",
+        "title": "À l’église, le piano mène les voix",
+        "text": "Avant la répétition, un musicien joue quelques notes, la tablette sur le pupitre. En moins de cinq minutes, vous savez où en est son accord."
+      },
+      "band": {
+        "alt": "Un groupe gospel répète : piano à queue, orgue, batterie, basse et chanteurs autour de deux micros",
+        "title": "L’orgue ne bouge pas. Le piano, si.",
+        "text": "Batterie, basse, orgue, voix : le piano doit rester à la même hauteur que le groupe. PyTune vous dit avant la répétition s’il a bougé, et de combien."
       },
       "synagogue": {
         "alt": "Dans une synagogue vide, un homme joue d’un piano à queue, une tablette sur le pupitre",

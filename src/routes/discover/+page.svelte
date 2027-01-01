@@ -5,7 +5,7 @@
   import Photo, { type PhotoName } from '$lib/photo/Photo.svelte';
 
   const community: { key: string; path: string; photo: PhotoName; alt: string }[] = [
-    { key: 'church', path: '/for/churches-community#church', photo: 'eglise-nef', alt: 'photo.community.hero.alt' },
+    { key: 'church', path: '/for/churches-community#church', photo: 'gospel-chorale', alt: 'photo.community.church.alt' },
     { key: 'synagogue', path: '/for/churches-community#synagogue', photo: 'synagogue-piano', alt: 'photo.community.synagogue.alt' },
     { key: 'conservatory', path: '/for/schools#conservatory', photo: 'conservatoire-pianos', alt: 'photo.training.fleet.alt' },
     { key: 'training', path: '/for/schools', photo: 'formation-salle', alt: 'photo.training.hero.alt' }
@@ -138,6 +138,27 @@
     </h2>
     <p class="text-[#F4E8C2]/70 mb-12 text-[15px]">{$t('discover.routing.community.intro')}</p>
 
+    <a
+      href={$href('/for/churches-community')}
+      class="association mb-8 block relative overflow-hidden rounded-3xl bg-[#020509] text-left
+             border border-[#2a2416] hover:border-[#ffd87a]/60
+             hover:shadow-[0_0_50px_rgba(255,216,122,0.2)] transition-all duration-500"
+    >
+      <div class="thumb wide">
+        <Photo name="association-enfants" alt={$t('photo.community.hero.alt')}
+          sizes="(max-width: 767px) 100vw, 860px" />
+      </div>
+      <div class="words px-8 pb-8 pt-5">
+        <h3 class="text-3xl md:text-4xl text-[#ffd87a] mb-3 font-semibold">
+          {$t('discover.routing.community.cards.association.title')}
+        </h3>
+        <p class="text-[#F4E8C2]/80 text-[15px] md:text-[17px]">
+          {$t('discover.routing.community.cards.association.text')} <span class="text-[#ffd87a]">→</span>
+        </p>
+        <p class="mt-3 text-[#a3ffb8] text-[17px] font-semibold">{$t('discover.routing.community.free')}</p>
+      </div>
+    </a>
+
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
       {#each community as card}
         <a
@@ -228,8 +249,14 @@
   .pro { --zoom: 1.6; --focus: 52% 62%; }
   /* Communauté : photo presque entière, pour garder les écrans en couleur. */
   .church, .synagogue, .conservatory, .training { --zoom: 1; --focus: center; aspect-ratio: 4 / 3; }
-  .church { --zoom: 1.15; --focus: 80% 100%; --at: 50% 100%; }
+  .church { --at: 50% 88%; }
   .synagogue { --at: 50% 70%; }
+  /* Association : photo à droite, textes à gauche, fondus l'un dans l'autre. */
+  .wide { --zoom: 1; --focus: 70% 60%; --at: 50% 60%; aspect-ratio: 1; }
+  @media (min-width: 768px) {
+    .wide { width: 68%; margin-left: auto; aspect-ratio: 17 / 10; }
+    .words { position: absolute; inset: 0 62% 0 0; display: flex; flex-direction: column; justify-content: center; }
+  }
   .thumb::after {
     content: '';
     position: absolute;
@@ -237,6 +264,10 @@
     background: linear-gradient(transparent, #020509);
   }
   .church::after, .synagogue::after, .conservatory::after, .training::after { inset: 92% 0 0; }
+  .wide::after { inset: 92% 0 0; }
+  @media (min-width: 768px) {
+    .wide::after { inset: 0 60% 0 0; background: linear-gradient(90deg, #020509, transparent); }
+  }
   .audience {
     position: absolute;
     z-index: 1;

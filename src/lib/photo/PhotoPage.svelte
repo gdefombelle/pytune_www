@@ -17,7 +17,7 @@
   const openings: Record<Audience, [PhotoName, string]> = {
     indy: ['indy-fenetre', '72% 50%'],
     pro: ['accordeur-scene', '50% 62%'],
-    community: ['eglise-nef', '50% 88%'],
+    community: ['association-enfants', '50% 50%'],
     training: ['formation-salle', 'center']
   };
   const opening = $derived(openings[audience]);
@@ -115,11 +115,12 @@
       <p>{place.free.text}</p>
       {@render action()}
     </section>
-    <section id="church">{@render split(place.church, 'eglise-chorale', '4/3', '60% 50%')}</section>
-    <div id="synagogue">{@render wide(place.synagogue, 'synagogue-piano', '16/10', undefined, '50% 60%')}</div>
-    <section>{@render split(place.choir, 'synagogue-choeur', '4/3', '35% 50%', undefined, true)}</section>
+    <section id="church">{@render split(place.church, 'gospel-chorale', '1')}</section>
+    {@render wide(place.band, 'gospel-groupe', '16/9')}
+    <section id="synagogue">{@render split(place.synagogue, 'synagogue-piano', '5/4', '50% 60%', undefined, true)}</section>
+    <section>{@render split(place.choir, 'synagogue-choeur', '4/3', '35% 50%')}</section>
     <section class="grouped">
-      {@render split(place.listen, 'synagogue-ecoute', '1')}
+      {@render split(place.listen, 'synagogue-ecoute', '1', 'center', undefined, true)}
       {@render details(place.steps, true, false)}
     </section>
     <section class="centered inset">
