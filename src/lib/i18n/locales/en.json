@@ -3,7 +3,9 @@
     "close": "Close"
   },
   "navbar": {
-    "home": "PyTune",
+    "home": "Home",
+    "association": "Community",
+    "apps": "Apps",
     "back": "Back",
     "forward": "Forward",
     "refresh": "Refresh",
@@ -1010,10 +1012,82 @@
       "original7": "L’art de l’accordage"
     }
   },
+  "toolbox": {
+    "title": "PyTune everywhere",
+    "lead": "One account, the same pianos, on whichever screen is at hand.",
+    "all": "See them all",
+    "closing": {
+      "title": "Start with your piano",
+      "text": "Create your account once, and use it with every tool.",
+      "link": "Create my account"
+    },
+    "tools": {
+      "studio": {
+        "name": "Studio",
+        "what": "Know and follow your pianos",
+        "text": "Identify a piano from a few photos, then keep its record, its measurements and its story. Professionals also find their clients and their team here.",
+        "alt": "Studio shows the keyboard and curve of a measured piano",
+        "link": "Open Studio",
+        "places": {
+          "web": "Computer, tablet, phone"
+        }
+      },
+      "pocket": {
+        "name": "Pocket",
+        "what": "Measure a piano’s condition",
+        "text": "Play, and Pocket listens: you see how your piano is tuned, note by note. Everything is computed on the device, even offline.",
+        "alt": "Two phones: one note being measured, and a piano’s report",
+        "link": "Open Pocket",
+        "places": {
+          "web": "In the browser",
+          "ios": "iPhone and iPad app",
+          "android": "Android app"
+        }
+      },
+      "tuner": {
+        "name": "Tuner",
+        "what": "Tune, note by note",
+        "text": "The note, how far off it is, and what to do: raise, lower, leave it alone. The Tuner lives in Pocket, with nothing more to install.",
+        "alt": "The Tuner on a phone held sideways, needle in the centre",
+        "link": "Try it in Pocket",
+        "places": {
+          "web": "In the browser",
+          "ios": "iPhone and iPad app",
+          "android": "Android app"
+        }
+      },
+      "watch": {
+        "name": "Watch",
+        "what": "Keep your eyes on the piano",
+        "text": "The note on your wrist, on seven dials to choose from. Three pulses to raise, two to lower. The watch follows Pocket on your iPhone.",
+        "alt": "Three watches show PyTune Watch dials",
+        "places": {
+          "watch": "Apple Watch"
+        }
+      },
+      "ai": {
+        "name": "PyTune AI",
+        "what": "Ask your questions",
+        "text": "It will know your piano’s record, its measurements and its story, and answer in plain words.",
+        "questions": [
+          "My A4 has gone flat. Is it serious?",
+          "Can people hear it?",
+          "When should I call a technician?"
+        ],
+        "places": {
+          "web": "In Studio and Pocket"
+        }
+      }
+    }
+  },
   "seo": {
+    "apps": {
+      "title": "PyTune everywhere",
+      "description": "Studio, Pocket, Tuner, Watch and PyTune AI: what each PyTune tool is for and where it is available."
+    },
     "home": {
       "document": "PyTune — Piano intelligence for acoustic pianos",
-      "title": "PyTune",
+      "title": "Welcome to PyTune",
       "description": "Identify your piano, check its condition and track changes over time with PyTune."
     },
     "discover": {
@@ -1380,7 +1454,7 @@
         "text": "The screen shows the key, you play it, and it is measured by itself. Under five minutes in Standard mode, on a phone, tablet or computer.",
         "playingAlt": "A man plays one key; the phone on his sheet music shows the note",
         "phoneAlt": "A phone held in one hand shows the piano’s curve and average deviation",
-        "report": "The report shows how your piano is tuned, note by note. Ask PyTune AI to explain it, or keep it for your technician."
+        "report": "The report shows how your piano is tuned, note by note. Keep it for your technician. Soon, PyTune AI will be able to explain it too."
       },
       "airpods": {
         "alt": "A man at the piano, an earbud in his ear, looks at his phone",
@@ -1389,7 +1463,7 @@
       },
       "questions": {
         "title": "Ask it anything",
-        "text": "PyTune AI answers from your piano’s record. Ask whether it is serious, whether it can be heard, or when to call a technician.",
+        "text": "PyTune AI will answer from your piano’s record. You will be able to ask whether it is serious, whether it can be heard, or when to call a technician.",
         "alt": "Someone smiles at their phone, leaning on an open upright piano"
       },
       "expert": {

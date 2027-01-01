@@ -25,6 +25,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/discover" />
   </url>
   <url>
+    <loc>https://www.pytune.com/fr/apps</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/apps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/apps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/apps" />
+  </url>
+  <url>
+    <loc>https://www.pytune.com/en/apps</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/apps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/apps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pytune.com/apps" />
+  </url>
+  <url>
     <loc>https://www.pytune.com/fr/how-it-works</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.pytune.com/fr/how-it-works" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.pytune.com/en/how-it-works" />

@@ -8,21 +8,24 @@
   import { browser } from '$app/environment';
   import { appHref } from '$lib/navigation/origins';
   import { publicPageKey } from '$lib/navigation/publicRoutes';
+  import { tools } from '$lib/navigation/tools';
 
   $: path = withoutLanguage($page.url.pathname);
-  $: photoPage = ['/for/piano-owners', '/for/technicians-workshops', '/for/churches-community', '/for/schools'].includes(path);
+  $: photoPage = ['/for/piano-owners', '/for/technicians-workshops', '/for/churches-community', '/for/schools', '/apps'].includes(path);
 
   const audiences = [
     { path: '/for/piano-owners', label: 'photo.common.indy' },
     { path: '/for/technicians-workshops', label: 'photo.common.pro' },
-    { path: '/for/schools', label: 'photo.common.training' }
+    { path: '/for/churches-community', label: 'navbar.association' }
   ];
 
-  const studioHref = appHref('/');
   const accountHref = appHref('/user');
 
   let showLangMenu = false;
   let langContainerEl: HTMLElement | null = null;
+
+  let showApps = false;
+  let appsEl: HTMLElement | null = null;
 
   let showMobileMenu = false;
   let mobileMenuEl: HTMLElement | null = null;
@@ -37,6 +40,9 @@
     if (langContainerEl && !langContainerEl.contains(target)) {
       showLangMenu = false;
     }
+    if (appsEl && !appsEl.contains(target)) {
+      showApps = false;
+    }
     if (mobileMenuEl && !mobileMenuEl.contains(target)) {
       showMobileMenu = false;
     }
@@ -45,6 +51,7 @@
   const handleEsc = (e: KeyboardEvent) => {
     if (e.key === 'Escape') {
       showLangMenu = false;
+      showApps = false;
       showMobileMenu = false;
     }
   };
@@ -92,18 +99,31 @@
     >
       {$t('navbar.home')}
     </a>
-    <a href={studioHref} class="nav-link nav-secondary hide-sm">
-      {$t('photo.common.studio')}
-    </a>
     {#each audiences as link}
       <a href={$href(link.path)} class="nav-link nav-secondary hide-sm"
         class:active={path === link.path} aria-current={path === link.path ? 'page' : undefined}>
         {$t(link.label)}
       </a>
     {/each}
-    <a href={$href('/plans')} class="nav-link nav-secondary hide-sm" class:active={isActive('/plans')}>
-      {$t('navbar.pricing')}
-    </a>
+    <div class="apps hide-sm" bind:this={appsEl}>
+      <button type="button" class="nav-link" class:active={path === '/apps'} aria-expanded={showApps} aria-controls="apps-menu"
+        on:click={() => (showApps = !showApps)}>
+        {$t('navbar.apps')}
+        <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5" /></svg>
+      </button>
+      {#if showApps}
+        <div class="apps-menu" id="apps-menu" transition:scale|local={{ duration: 150, start: 0.97, opacity: 0 }}>
+          {#each tools as tool}
+            <a href={$href('/apps') + '#' + tool.id} on:click={() => (showApps = false)}>
+              <strong>{$t(`toolbox.tools.${tool.id}.name`)}</strong>
+              <em class={tool.status}>{$t('photo.common.' + tool.status)}</em>
+              <span>{$t(`toolbox.tools.${tool.id}.what`)}</span>
+            </a>
+          {/each}
+          <a class="all" href={$href('/apps')} on:click={() => (showApps = false)}>{$t('toolbox.all')} →</a>
+        </div>
+      {/if}
+    </div>
 
     <!-- Mobile hamburger -->
     <button
@@ -127,19 +147,17 @@
           {$t('navbar.mobileHome')}
         </a>
 
-        <a
-          href={studioHref}
-          class="mobile-item"
-          on:click={() => (showMobileMenu = false)}
-        >
-          {$t('photo.common.studio')}
-        </a>
         {#each audiences as link}
           <a href={$href(link.path)} class="mobile-item" aria-current={path === link.path ? 'page' : undefined}
             on:click={() => (showMobileMenu = false)}>
             {$t(link.label)}
           </a>
         {/each}
+
+        <a href={$href('/apps')} class="mobile-item" aria-current={path === '/apps' ? 'page' : undefined}
+          on:click={() => (showMobileMenu = false)}>
+          {$t('navbar.apps')}
+        </a>
 
         <a href={$href('/plans')} class="mobile-item" on:click={() => (showMobileMenu = false)}>
           {$t('navbar.pricing')}
@@ -158,6 +176,10 @@
 
   <!-- RIGHT -->
   <div class="nav-right">
+    <a href={$href('/plans')} class="nav-link nav-secondary hide-sm" class:active={isActive('/plans')}>
+      {$t('navbar.pricing')}
+    </a>
+
     <a
       href={accountHref}
       class="user-link"
@@ -288,6 +310,44 @@
     font-weight: 600;
     background: rgba(63, 207, 142, 0.18);
   }
+
+  /* APPS */
+  .apps button { display: inline-flex; gap: 5px; background: none; border: 0; font: inherit; font-size: 0.9rem; cursor: pointer; }
+  .apps button.active, .apps button[aria-expanded='true'] { color: #3fcf8e; }
+  .apps button.active { background: rgba(63, 207, 142, 0.18); }
+  .chevron { width: 11px; height: 11px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.18s ease; }
+  [aria-expanded='true'] .chevron { transform: rotate(180deg); }
+  .apps { position: relative; }
+  .apps-menu {
+    position: absolute;
+    top: 44px;
+    left: -10px;
+    width: 340px;
+    padding: 8px;
+    background: rgba(6, 8, 8, 0.98);
+    border: 1px solid #24463a;
+    border-top: 0;
+    border-radius: 0 0 14px 14px;
+    box-shadow: 0 22px 50px rgba(0, 0, 0, 0.7);
+    transform-origin: top left;
+  }
+  .apps-menu a {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+    gap: 1px 12px;
+    padding: 9px 12px;
+    border-radius: 9px;
+    color: #f2f0ea;
+    text-decoration: none;
+  }
+  .apps-menu a:hover { background: rgba(63, 207, 142, 0.12); }
+  .apps-menu strong { font-size: 0.98rem; font-weight: 600; }
+  .apps-menu span { grid-column: 1 / -1; color: #aeb4b1; font-size: 0.84rem; }
+  .apps-menu em { font-size: 0.76rem; font-style: normal; color: #8ff0cb; }
+  .apps-menu em.soon { color: #c9d6ff; }
+  .apps-menu em.testing { color: #ffd58a; }
+  .apps-menu .all { margin-top: 4px; color: #8ff0cb; font-size: 0.9rem; font-weight: 600; }
 
   .welcome {
     color: var(--pytune-gold);
@@ -470,7 +530,7 @@
 
   /* Reserve equal space on both sides of the title. The photo
      pages have no title in the bar and can keep their links longer. */
-  @media (max-width: 1239px) {
+  @media (max-width: 1139px) {
     .navbar:not(.photo) .hide-sm { display: none; }
     .navbar:not(.photo) .show-sm { display: inline-flex; align-items: center; justify-content: center; }
   }

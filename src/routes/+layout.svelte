@@ -31,6 +31,7 @@
   const COMPACT_FOOTER_ROUTES = [
     '/',
     '/discover',
+    '/apps',
     '/for/piano-owners',
     '/for/technicians-workshops',
     '/for/churches-community',

@@ -1,6 +1,7 @@
 const pageKeys: Record<string, string> = {
   "/": "home",
   "/discover": "discover",
+  "/apps": "apps",
   "/about": "about",
   "/how-it-works": "how-it-works",
   "/plans": "plans",

@@ -34,7 +34,7 @@
   </div>
 
   <p class="copyright">
-    &copy; 2025 PyTune. {$t('footer.rights')}
+    &copy; {new Date().getFullYear()} PyTune. {$t('footer.rights')}
   </p>
 </footer>
 

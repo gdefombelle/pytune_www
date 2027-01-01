@@ -105,7 +105,7 @@
       <div class="columns"><p class="report">{owner.diagnostic.report}</p></div>
     </section>
     {@render wide(owner.airpods, 'indy-airpods', '16/9', 'available')}
-    <section>{@render split(owner.questions, 'indy-lecture', '6/5', '50% 40%', undefined, true)}</section>
+    <section>{@render split(owner.questions, 'indy-lecture', '6/5', '50% 40%', 'soon', true)}</section>
     <section>{@render split(owner.expert, 'accordeur-profil', '6/5', '88% 20%', 'soon')}</section>
     {@render wide(owner.tuning, 'chevilles', '21/9', 'soon')}
   {:else if audience === 'community'}
