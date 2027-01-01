@@ -1570,7 +1570,7 @@
         "text": "Before rehearsal, a musician plays a few notes with a tablet on the music desk. In under five minutes, you know how well the piano is holding its tune."
       },
       "band": {
-        "alt": "A gospel band rehearses: grand piano, organ, drums, bass and singers around two microphones",
+        "alt": "A gospel band rehearses: grand piano, organ, drums, bass and singers around two microphones, the PyTune medallion projected on the curtain",
         "title": "The organ stays put. The piano drifts.",
         "text": "Drums, bass, organ, voices: the piano has to stay at the same pitch as the band. PyTune tells you before rehearsal whether it has moved, and by how much."
       },
